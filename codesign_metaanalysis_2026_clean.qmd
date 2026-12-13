@@ -1,0 +1,1514 @@
+---
+title: "Codesign meta-analysis"
+format: html
+date: July 2026
+---
+
+# Resources
+
+https://cran.r-project.org/web/packages/clubSandwich/vignettes/meta-analysis-with-CRVE.html
+
+# Workspace set up
+
+```{r include=FALSE}
+# https://statsandr.com/blog/an-efficient-way-to-install-and-load-r-packages/
+
+set.seed(20260418)
+
+packages <- c("tidyverse", "metafor", "rstudioapi", "clubSandwich", "robumeta", "esc", "robvis")
+
+# Install packages not yet installed
+installed_packages <- packages %in% rownames(installed.packages())
+if (any(installed_packages == FALSE)) {
+  install.packages(packages[!installed_packages])
+}
+
+# load packages
+invisible(lapply(packages, library, character.only = TRUE))
+
+# set the working directory with the source file
+if (interactive() && rstudioapi::isAvailable()) {
+  setwd(dirname(rstudioapi::getActiveDocumentContext()$path))
+}
+
+sessionInfo()
+```
+
+## Insert datafile
+
+```{r include=FALSE}
+df1 <- read.csv("df_raw.csv")
+```
+
+## Data cleaning
+
+```{r include=FALSE}
+df2 <- df1 %>%
+  mutate(across(c(Meta_Year, Meta_Res_IntFUM, Meta_Res_CompFUM, Meta_Res_IntFUSD, Meta_Res_CompFUSD, Meta_Res_IntFUN, Meta_Res_CompFUN, Meta_Stage_TotalN, Meta_Activity_TotalN, Meta_Int_Duration, Meta_Progress, Meta_Int_ClinicalYN, Meta_Int_Gender_clean, Meta_Int_Duration, Meta_Retention_Rate_Com, Meta_Retention_Rate_Int, Meta_Converted_SMD_number, Meta_Res_IntBaseM, Meta_Res_CompBaseM, Meta_Res_IntBaseSD, Meta_Res_CompBaseSD, Meta_Res_IntBaseN, Meta_Res_CompBaseN, Meta_Codesign_Participant_N_clean, Meta_Activity_Survey, Meta_Activity_IntFocus, Meta_Activity_Advisory, Meta_Activity_Other_Combined, Meta_Stage_Problem,	Meta_Stage_Needs,	Meta_Stage_Idea, Meta_Stage_Intervention, Meta_ImpStage_YN), as.numeric)) %>%
+  mutate(Meta_ChildYN = ifelse(Meta_Child== "Y", 1, 0))
+
+df3 <- df2 %>%
+  filter(!is.na(Meta_Res_IntFUSD) | !is.na(Meta_Converted_SMD_number)) 
+
+df_complete <- df3 %>%
+  filter(!is.na(Meta_Res_IntFUSD))
+
+df_calculated <- df3 %>%
+  filter(!is.na(Meta_Converted_SMD_number))
+
+```
+
+# Calculate effect size for studies with known M, SD and N
+
+```{r}
+df_known <- escalc(
+  measure = "SMD",
+  m1i = Meta_Res_IntFUM,
+  m2i = Meta_Res_CompFUM,
+  sd1i = Meta_Res_IntFUSD,
+  sd2i = Meta_Res_CompFUSD,
+  n1i = Meta_Res_IntFUN,
+  n2i = Meta_Res_CompFUN,
+  data = df_complete,
+  slab=paste("Study", Meta_Paper_ID, " Estimate", Meta_Effect_Size_ID)) %>%
+  mutate(estimand_source = "computed_from_means")
+```
+
+# Calculate variance for studies pre-calculated SMD
+
+```{r}
+df_manual <- escalc(
+  measure = "SMD",
+  di  = Meta_Converted_SMD_number,     # pre-computed effect size
+  n1i = Meta_Res_IntFUN,
+  n2i = Meta_Res_CompFUN,
+  data = df_calculated,
+  slab=paste("Study", Meta_Paper_ID, " Estimate", Meta_Effect_Size_ID)) %>%
+  mutate(estimand_source = "manual_conversion")
+
+n_es_converted <- n_distinct(df_manual$Meta_Effect_Size_ID)
+n_es_converted
+```
+
+# Combine df_smd and df_manual
+
+```{r}
+
+df_combined <- bind_rows(
+  df_known,
+  df_manual) %>%
+  arrange(Meta_Paper_ID, Meta_Effect_Size_ID)
+
+# Check distribution
+# df_combined %>% count(estimand_source)
+
+```
+
+## Remove codesigned trials (which are Ben-Zeev_2018 Kieffer_2013 Pedramrazi_2024 - only two trials)
+
+```{r}
+df_clean <- df_combined %>% 
+  filter(Meta_Comp_Codesign != "Yes") 
+```
+
+## Save cleaned data file
+
+```{r}
+write.csv(df_clean, "df_clean.csv")
+```
+
+# STUDY CHARACTERISTICS
+
+```{r}
+# Check actual counts before proceeding
+n_studies_actual <- n_distinct(df_clean$Meta_Paper_ID)
+n_outcomes_actual <- nrow(df_clean)
+
+n_studies_actual
+n_outcomes_actual
+```
+
+## Create study characteristics and codesign characteristics tables
+
+```{r}
+# ---------------------------------------------------------------------------
+# Helpers
+# ---------------------------------------------------------------------------
+
+# Collapse to unique values joined with "; " (for genuinely multi-valued cells)
+collapse_unique <- function(x, sep = "; ") {
+  x <- sort(unique(na.omit(x[x != "" & x != "NA"])))
+  if (length(x) == 0) return("NR")
+  paste(x, collapse = sep)
+}
+
+# For study-constant fields: take the single unique value
+# If a "constant" field unexpectedly varies across a study's effect sizes,
+# all distinct values are kept (joined with "; ") so the discrepancy is visible.
+one_value <- function(x) collapse_unique(x)
+
+# Display label "Author et al., Year" from Meta_Paper_ID (e.g. "Bench_2015").
+label_overrides <- c(
+  "Choi_Kim_2024"   = "Choi & Kim, 2024",
+  "Hammarberg_2022" = "af Winklerfelt Hammarberg et al., 2022"
+)
+make_label <- function(id) {
+  ifelse(id %in% names(label_overrides),
+         label_overrides[id],
+         str_replace(id, "^(.*)_(\\d{4})$", "\\1 et al., \\2") %>% str_replace_all("_", " "))
+}
+
+# Short display names for outcome categories
+outcome_recode <- c(
+  "Anxiety (inc GA, OCD, panic, separation anxiety)"  = "Anxiety",
+  "General mental illness and psychological distress" = "Psychological distress",
+  "Perinatal mental illness"                          = "Perinatal mental illness",
+  "Cultural specific distress"                        = "Cultural-specific distress",
+  "Chronic health distress"                           = "Chronic health distress",
+  "Emotional dysregulation"                           = "Emotional dysregulation",
+  "Sleep problems"                                    = "Sleep problems",
+  "Substance use"                                     = "Substance use",
+  "Depression"                                        = "Depression",
+  "Stress"                                            = "Stress",
+  "PTSD"                                              = "PTSD",
+  "Self-harm"                                         = "Self-harm"
+)
+
+# ---------------------------------------------------------------------------
+# Consistency audit: fields that must be constant within a study.
+# Any study listed here has contradictory values in the extraction data and
+# will show a ";"-joined cell in the table until the data file is fixed.
+# ---------------------------------------------------------------------------
+constant_cols <- c("Meta_Year", "Meta_Country", "Meta_Trial_Design", "Meta_Int_Nbase",
+                   "Meta_Int_Age", "Meta_Int_Gender_clean", "Meta_Int_ClinicalYN",
+                   "Meta_Int_Duration", "Meta_Int_Type_clean", "Meta_Int_IndGroupFam",
+                   "Meta_TF_Clean", "Meta_ROB_Overall", "Meta_TargetMatch",
+                   "Meta_Participant_Level", "Meta_Codesign_Participant_N_clean")
+
+audit <- df_clean %>%
+  group_by(Meta_Paper_ID) %>%
+  summarise(across(all_of(constant_cols), n_distinct), .groups = "drop") %>%
+  pivot_longer(-Meta_Paper_ID) %>%
+  filter(value > 1)
+if (nrow(audit) > 0) {
+  message("WARNING - fields varying within a study (fix in data or accept ';'-joined cells):")
+  print(audit)
+}
+
+```
+
+### Characteristics of included randomised controlled trials (N = 43)
+
+```{r}
+tab_studychar <- df_clean %>%
+  mutate(outcome_short = recode(Meta_MHOutcome_FINAL, !!!outcome_recode)) %>%
+  group_by(Meta_Paper_ID) %>%
+  summarise(
+    Country      = one_value(Meta_Country),
+    N            = one_value(as.character(Meta_Int_Nbase)),
+    Age          = one_value(Meta_Int_Age),
+    `F%`         = one_value(as.character(Meta_Int_Gender_clean)),
+    `Clin. Samp` = one_value(case_when(Meta_Int_ClinicalYN == 1 ~ "Y",
+                                       Meta_Int_ClinicalYN == 0 ~ "N",
+                                       TRUE ~ NA_character_)),
+    Design       = one_value(Meta_Trial_Design),
+    `Dur (wk)`   = one_value(as.character(Meta_Int_Duration)),
+    Modality     = one_value(Meta_Int_Type_clean),
+    Format       = one_value(Meta_Int_IndGroupFam),
+    `Therapeutic framework` = one_value(Meta_TF_Clean),
+    # multi-valued cells: unique values only, never repeated per effect size
+    Comparison   = collapse_unique(Meta_CompType_More),
+    `Mental Health measure(s)` = collapse_unique(Meta_Int_MHMeasure_clean),
+    `Outcome(s)` = collapse_unique(outcome_short),
+    `Overall RoB` = one_value(Meta_ROB_Overall),
+    .groups = "drop"
+  ) %>%
+  mutate(
+    `Study and Year` = paste0(make_label(Meta_Paper_ID)),
+    Design = recode(Design, "NR" = "NR", "NA" = "NR")
+  ) %>%
+  arrange(`Study and Year`) %>%
+  select(`Study and Year`, Country, N, Age, `F%`, `Clin. Samp`, Design, `Dur (wk)`,
+         Modality, Format, `Therapeutic framework`, Comparison,
+         `Mental Health measure(s)`, `Outcome(s)`, `Overall RoB`)
+
+# write.csv(tab_studychar, "tab_studychar.csv")
+```
+
+### Characteristics of the co-design process (N = 43)
+
+```{r}
+# Stakeholder abbreviations (Table 3 note): EU, CG, HP, RS, CM, PM, O
+stakeholder_string <- function(eu, cg, hp, rs, cm, pm, o) {
+  s <- c("EU", "CG", "HP", "RS", "CM", "PM", "O")[c(eu, cg, hp, rs, cm, pm, o) == 1]
+  if (length(s) == 0) "NR" else paste(s, collapse = ", ")
+}
+
+# Safe binary collapse across a study's effect-size rows: 1 if flagged on any
+# row, 0 otherwise (avoids max(..., na.rm) warnings on all-NA studies).
+flag <- function(x) as.integer(any(x == 1, na.rm = TRUE))
+
+tab_codesign_1 <- df_clean %>%
+  group_by(Meta_Paper_ID) %>%
+  summarise(
+    `Terminology used` = one_value(Meta_Codesign_Terminology),
+    Source             = one_value(Meta_Codesign_Source),
+    `Codesign N`       = one_value(Meta_Codesign_Participant_N_clean),
+    `Data to community` = one_value(case_when(
+      Meta_Data_Sovereignty %in% c("1", "Y", "Yes") ~ "Y",
+      Meta_Data_Sovereignty %in% c("0", "N", "No")  ~ "N",
+      TRUE ~ as.character(Meta_Data_Sovereignty))),
+    `Target match` = one_value(case_when(Meta_TargetMatch == 1 ~ "Y",
+                                         Meta_TargetMatch == 0 ~ "N",
+                                         TRUE ~ NA_character_)),
+    `Engagement level` = one_value(str_to_sentence(str_remove(Meta_Participant_Level, "^\\d+ "))),
+    who_eu = flag(Meta_Who_Enduser),
+    who_cg = flag(Meta_Who_Caregivers),
+    who_hp = flag(Meta_Who_Clinicians),
+    who_rs = flag(Meta_Who_Researchers),
+    who_cm = flag(Meta_Who_Community),
+    who_pm = flag(Meta_Who_Policy),
+    who_o  = as.integer(any(!Meta_Who_Other %in% c("0", "", NA), na.rm = TRUE)),
+    who_o_text = collapse_unique(Meta_Who_Other[!Meta_Who_Other %in% c("0", "1", "", NA)]),
+    stage_prob  = flag(Meta_Stage_Problem),
+    stage_needs = flag(Meta_Stage_Needs),
+    stage_idea  = flag(Meta_Stage_Idea),
+    stage_int   = flag(Meta_Stage_Intervention),
+    stage_imp   = flag(Meta_ImpStage_YN),
+    act_sv      = flag(Meta_Activity_Survey),
+    act_int     = flag(Meta_Activity_IntFocus),
+    act_ag      = flag(Meta_Activity_Advisory),
+    act_other   = flag(Meta_Activity_Other_Combined),
+    .groups = "drop"
+  ) %>%
+  mutate(
+    Stakeholders = pmap_chr(list(who_eu, who_cg, who_hp, who_rs, who_cm, who_pm, who_o),
+                            stakeholder_string),
+    `Co-design N` = if_else(
+      str_detect(`Codesign N`, "^\\d+$"),
+      format(as.numeric(`Codesign N`), big.mark = ",", trim = TRUE),
+      "NR"),
+    `Stages (from analysis flags)` = pmap_chr(
+      list(stage_prob, stage_needs, stage_idea, stage_int),
+      \(p, n, i, d) {
+        s <- c("Prob", "Needs", "Idea", "Design")[c(p, n, i, d) == 1]
+        if (length(s) == 0) "None coded" else paste(s, collapse = ", ")
+      }),
+    Activities = pmap_chr(
+      list(act_int, act_ag, act_sv, act_other),
+      \(fgiv, ag, sv, ot) {
+        a <- c("FG/IV", "AG", "SV", "Other")[c(fgiv, ag, sv, ot) == 1]
+        if (length(a) == 0) "NR/none" else paste(a, collapse = ", ")
+      })
+  )
+
+tab_codesign_2 <- tab_codesign_1 %>%
+  mutate(Study = paste0(make_label(Meta_Paper_ID))) %>%
+  arrange(Study) %>%
+  select(Study, `Terminology used`, Source, Stakeholders, `Co-design N`,
+         `Target match`, `Stages (from analysis flags)`, `Engagement level`,
+         Activities, `Data to community`)
+
+# write.csv(tab_codesign_2, "tab_codesign.csv")
+```
+
+# STEP 1: All studies after removal of codesigned comparators (43 studies, 113 effect sizes)
+
+## Calculate pooled effect sizes using random effects model for all outcomes
+
+```{r}
+# https://wviechtb.github.io/metafor/reference/robust.html
+# res_rma_all <- rma(yi, vi, method = "REML", data = df_clean) 
+
+# Stallard_2024_11 SCI - Higher is better
+df_clean <- df_clean %>%
+  mutate(yi = if_else(Meta_Effect_Size_ID == "Stallard_2024_11", -yi, yi))
+
+
+# using robust analysis
+res_robust_all <- robu(formula = yi ~  1, 
+                       data = df_clean, 
+                       studynum = Meta_Paper_ID, 
+                       var.eff.size = vi, 
+                       rho = 0.8, 
+                       small = TRUE, 
+                       modelweights = "CORR")  
+print(res_robust_all)
+sensitivity(res_robust_all)
+
+# Extract key statistics for reporting
+pooled_g <- res_robust_all$reg_table$b.r
+se_robust <- res_robust_all$reg_table$SE
+ci_lower <- res_robust_all$reg_table$CI.L
+ci_upper <- res_robust_all$reg_table$CI.U
+p_value <- res_robust_all$reg_table$prob
+tau_squared <- res_robust_all$mod_info$tau.sq
+I_squared <- res_robust_all$mod_info$I.2
+
+```
+
+## INFLUENCE DIAGNOSTICS: Leave-one-study-out
+
+```{r}
+cat("\n=== LEAVE-ONE-STUDY-OUT ANALYSIS ===\n")
+studies <- unique(df_clean$Meta_Paper_ID)
+loo_results <- tibble(
+  study_removed = studies,
+  estimate = NA_real_,
+  ci_lower = NA_real_,
+  ci_upper = NA_real_
+)
+
+for (i in seq_along(studies)) {
+  df_loo <- df_clean %>% filter(Meta_Paper_ID != studies[i])
+  
+  res_loo <- robu(
+    formula = yi ~ 1, 
+    data = df_loo, 
+    studynum = Meta_Paper_ID, 
+    var.eff.size = vi, 
+    rho = 0.8, 
+    small = TRUE, 
+    modelweights = "CORR"
+  )
+  
+  loo_results$estimate[i] <- res_loo$reg_table$b.r
+  loo_results$ci_lower[i] <- res_loo$reg_table$CI.L
+  loo_results$ci_upper[i] <- res_loo$reg_table$CI.U
+}
+
+# Identify influential studies (estimate changes by >10%)
+loo_results <- loo_results %>%
+  mutate(
+    deviation = abs(estimate - pooled_g),
+    pct_change = (deviation / abs(pooled_g)) * 100
+  ) %>%
+  arrange(desc(pct_change))
+
+print(loo_results, n = 20)  # Show top 20 most influential
+
+# Flag studies that change estimate by >10%
+influential <- loo_results %>% filter(pct_change > 10)
+if (nrow(influential) > 0) {
+  cat("\nWARNING: The following studies influence the pooled estimate by >10%:\n")
+  print(influential)
+} else {
+  cat("\nNo single study changes the pooled estimate by >10%.\n")
+}
+```
+
+## What's happening with these papers?
+
+Nguyen_2024, Karasz_2021, Possemato_2023 were checked and Possemato_2023 was corrected due to reporting of the SE as SD
+
+Analyses were re-run, Kieffer_2013 now shows up as outlier. Corrected due to reporting of the SE as SD
+
+Nguyen_2024 and Karasz_2021 were subsequently removed from the analysis
+
+# STEP 2: Remove Nguyen_2024 and Karasz_2021 (influential outliers)
+
+```{r}
+df_cleanv2 <- df_clean %>% 
+  filter(Meta_Paper_ID != "Nguyen_2024" &  Meta_Paper_ID != "Karasz_2021") 
+
+# Check actual counts before proceeding
+n_studies_actual <- n_distinct(df_cleanv2$Meta_Paper_ID)
+n_outcomes_actual <- nrow(df_cleanv2)
+
+n_studies_actual
+n_outcomes_actual
+```
+
+## Calculate pooled effect sizes using random effects model for all outcomes without outliers (41 studies 110 effect sizes)
+
+```{r}
+
+# using robust analysis
+res_robust_all_clean <- robu(formula = yi ~  1, 
+                       data = df_cleanv2, 
+                       studynum = Meta_Paper_ID, 
+                       var.eff.size = vi, 
+                       rho = 0.8, 
+                       small = TRUE, 
+                       modelweights = "CORR")  
+print(res_robust_all_clean)
+sensitivity(res_robust_all_clean)
+
+forest.robu(res_robust_all_clean,
+            es.lab    = "Meta_MH_Outcome_FINAL_short",   
+            study.lab = "Meta_Paper_ID",                  
+            "Effect size" = yi)
+
+cairo_pdf("forest_robu_all.pdf", width = 8, height = 41)
+forest.robu(res_robust_all_clean, es.lab = "Meta_MH_Outcome_FINAL_short",
+            study.lab = "Meta_Paper_ID", "Effect size" = yi)
+dev.off()
+
+# Extract key statistics for reporting
+pooled_g <- res_robust_all_clean$reg_table$b.r
+se_robust <- res_robust_all_clean$reg_table$SE
+ci_lower <- res_robust_all_clean$reg_table$CI.L
+ci_upper <- res_robust_all_clean$reg_table$CI.U
+p_value <- res_robust_all_clean$reg_table$prob
+tau_squared <- res_robust_all_clean$mod_info$tau.sq
+I_squared <- res_robust_all_clean$mod_info$I.2
+
+
+```
+
+
+# What is happening for those papers with positive effect sizes?
+
+Danieli_2022: Overall, there was a worsening trend in almost all scales across all groups (Tables 2 and 3) between T2 and T3, although it did not appear to be significant.
+
+# STEP 3: Risk of Bias
+
+## Create the dataset for RoB
+
+```{r}
+df_rob <- df_clean %>% # use the data before removal of the influential cases
+  select(
+    Meta_Paper_ID,
+    Meta_ROB_D1,
+    Meta_ROB_D2,
+    Meta_ROB_D3,
+    Meta_ROB_D4,
+    Meta_ROB_D5,
+    Meta_ROB_Overall
+  ) %>%
+  distinct(Meta_Paper_ID, .keep_all = TRUE) %>%
+  rename(
+    Study = Meta_Paper_ID,
+    D1 = Meta_ROB_D1,
+    D2 = Meta_ROB_D2,
+    D3 = Meta_ROB_D3,
+    D4 = Meta_ROB_D4,
+    D5 = Meta_ROB_D5,
+    Overall = Meta_ROB_Overall
+  ) %>%
+  mutate(across(
+    c(D1, D2, D3, D4, D5, Overall),
+    ~ dplyr::recode(.,
+      "Low risk" = "Low",
+      "low risk" = "Low",
+      "Low" = "Low",
+      "Some concerns" = "Some concerns",
+      "some concerns" = "Some concerns",
+      "Unclear" = "Some concerns",
+      "unclear" = "Some concerns",
+      "High risk" = "High",
+      "high risk" = "High",
+      "High" = "High",
+      .default = .
+    )
+  )) %>%
+  mutate(Weight = 1) %>%
+  select(Study, D1, D2, D3, D4, D5, Overall, Weight)
+
+print(df_rob)
+
+write.csv(df_rob, "df_rob.csv")
+```
+
+## Summary of RoB analysis
+
+```{r}
+
+summary_rob <- rob_summary(
+  data = df_rob,
+  tool = "ROB2"
+)
+
+summary_rob
+
+ggsave(
+  filename = "summary_rob.tiff",
+  plot = summary_rob,
+  width = 10,        
+  height = 4,  
+  units = "in",
+  dpi = 600,
+  device = "tiff",
+  compression = "lzw"
+)
+
+```
+
+## Sensitivity analyses for RoB
+
+```{r}
+
+# Check distribution at effect-size level
+df_clean %>%
+  count(Meta_ROB_Overall)
+
+# Check distribution at study level
+df_clean %>%
+  distinct(Meta_Paper_ID, Meta_ROB_Overall) %>%
+  count(Meta_ROB_Overall)
+
+
+# Helper function to run robust model safely
+
+run_robu_model <- function(data, label = "Model") {
+  
+  n_studies <- dplyr::n_distinct(data$Meta_Paper_ID)
+  n_effects <- nrow(data)
+  
+  cat("\n============================================================\n")
+  cat(label, "\n")
+  cat("Studies:", n_studies, "\n")
+  cat("Effect sizes:", n_effects, "\n")
+  cat("============================================================\n")
+  
+  if (n_studies < 2 || n_effects < 2) {
+    cat("Not enough data to fit model.\n")
+    return(NULL)
+  }
+  
+  model <- robu(
+    formula = yi ~ 1,
+    data = data,
+    studynum = Meta_Paper_ID,
+    var.eff.size = vi,
+    rho = 0.8,
+    small = TRUE,
+    modelweights = "CORR"
+  )
+  
+  print(model)
+  
+  cat("\nSensitivity to rho:\n")
+  print(sensitivity(model))
+  
+  return(model)
+}
+
+# Primary RoB sensitivity: exclude High RoB studies
+
+df_no_high_rob <- df_clean %>%
+  filter(Meta_ROB_Overall != "High" | is.na(Meta_ROB_Overall))
+
+res_no_high_rob <- run_robu_model(
+  data = df_no_high_rob,
+  label = "Sensitivity analysis: Excluding high risk-of-bias studies"
+)
+
+# Compare Low RoB vs Some concerns/High RoB separately
+
+df_nonlow_rob <- df_clean %>%
+  filter(Meta_ROB_Overall %in% c("Some concerns", "High"))
+
+res_nonlow_rob <- run_robu_model(
+  data = df_nonlow_rob,
+  label = "Sensitivity analysis: Some concerns/high risk-of-bias studies"
+)
+
+
+# Function to extract results into a summary table
+
+extract_robu_results <- function(model, data, label) {
+  
+  if (is.null(model)) {
+    return(
+      tibble(
+        analysis = label,
+        n_studies = dplyr::n_distinct(data$Meta_Paper_ID),
+        n_effects = nrow(data),
+        estimate = NA_real_,
+        se = NA_real_,
+        ci_lower = NA_real_,
+        ci_upper = NA_real_,
+        p_value = NA_real_,
+        tau_sq = NA_real_,
+        i_sq = NA_real_
+      )
+    )
+  }
+  
+  tibble(
+    analysis = label,
+    n_studies = dplyr::n_distinct(data$Meta_Paper_ID),
+    n_effects = nrow(data),
+    estimate = model$reg_table$b.r,
+    se = model$reg_table$SE,
+    ci_lower = model$reg_table$CI.L,
+    ci_upper = model$reg_table$CI.U,
+    p_value = model$reg_table$prob,
+    tau_sq = model$mod_info$tau.sq,
+    i_sq = model$mod_info$I.2
+  )
+}
+
+rob_sensitivity_summary <- bind_rows(
+  extract_robu_results(
+    res_robust_all_clean,
+    df_clean,
+    "Primary analysis"
+  ),
+  extract_robu_results(
+    res_no_high_rob,
+    df_no_high_rob,
+    "Excluding high RoB"
+  ),
+  extract_robu_results(
+    res_nonlow_rob,
+    df_nonlow_rob,
+    "Some concerns/high RoB"
+  )
+) %>%
+  mutate(
+    estimate = round(estimate, 3),
+    se = round(se, 3),
+    ci_lower = round(ci_lower, 3),
+    ci_upper = round(ci_upper, 3),
+    p_value = signif(p_value, 3),
+    tau_sq = round(tau_sq, 3),
+    i_sq = round(i_sq, 1)
+  )
+
+rob_sensitivity_summary
+
+write.csv(rob_sensitivity_summary, "risk_of_bias_sensitivity_summary.csv", row.names = FALSE)
+
+```
+
+# STEP 4: Moderator analysis
+
+## Pre-analysis before the meta-regression
+
+```{r}
+# Check distribution of studies across levels for each categorical variable
+categorical_vars <- c("Meta_Participant_Level", "Meta_Progress", "Meta_Child", 
+                      "Meta_Int_ClinicalYN", 
+                      "Meta_Int_MeasureRespondent", "Meta_CompType", 
+                      "Meta_TF_Clean", "Meta_Int_Type_clean", "Meta_TargetMatch", "Meta_ImpStage_YN", "Meta_Activity_Survey", "Meta_Activity_IntFocus", "Meta_Activity_Advisory", "Meta_Activity_Other_Combined")
+
+study_counts <- map_dfr(categorical_vars, function(var) {
+  df_cleanv2 %>%
+    group_by(across(all_of(var))) %>%
+    summarise(
+      n_studies = n_distinct(Meta_Paper_ID),
+      n_effects = n(),
+      .groups = "drop"
+    ) %>%
+    mutate(
+      variable = var,
+      level = as.character(.data[[var]])  # Convert to character
+    ) %>%
+    select(variable, level, n_studies, n_effects)
+})
+
+# Show all results
+cat("\n=== STUDY COUNTS BY VARIABLE LEVEL ===\n")
+print(study_counts, n = Inf)
+
+# Highlight problematic levels (≤3 studies)
+cat("\n=== PROBLEMATIC LEVELS (≤3 studies) ===\n")
+problematic <- study_counts %>% filter(n_studies <= 3)
+print(problematic, n = Inf)
+
+# Summary by variable
+cat("\n=== SUMMARY: Variables with problematic levels ===\n")
+problematic %>%
+  group_by(variable) %>%
+  summarise(
+    n_problematic_levels = n(),
+    min_studies = min(n_studies),
+    .groups = "drop"
+  ) %>%
+  print(n = Inf)
+```
+
+## Combine variables
+
+- **Meta_TF_Clean:** Third-wave psychotherapies with Cognitive-behavioural therapy
+
+- **Meta_Int_MeasureRespondent:** Interviewer / Researcher with Participant / Researcher
+
+```{r}
+df_cleanv2 <- df_cleanv2 %>%
+  mutate(
+    Meta_TF_Clean_v2 = case_when(
+      Meta_TF_Clean == "Cognitive-behavioural therapy" ~ "Psychotherapy",
+      Meta_TF_Clean == "Third-wave psychotherapies" ~ "Psychotherapy",
+      is.na(Meta_TF_Clean) ~ "Other/NA",
+      TRUE ~ Meta_TF_Clean
+    ),
+    Meta_Int_MeasureRespondent_v2 = case_when(
+      Meta_Int_MeasureRespondent == "Interviewer / Researcher" ~ "Mixed (includes interviewer or researcher)",
+      Meta_Int_MeasureRespondent == "Participant / Researcher" ~ "Mixed (includes interviewer or researcher)",
+      TRUE ~ "Participant only"
+    ),
+    Meta_Int_Delivery = case_when(
+      Meta_Int_IndGroupFam == "Individual" ~ "Individual only",
+      TRUE ~ "Group/Family/Mixed"
+    )
+  )
+```
+
+# Metaregression for all studies
+
+The negative degrees of freedom arise because the small-sampleapproximation implemented in clubSandwich can become overly conservativewhen testing a hypothesis with large numerator degrees of freedom and alimited number of studies. For instance, suppose you are testing fordifferences in average effects between categories A, B, C, D, E, F, G, H,and I, so the numerator degrees of freedom will be 8 (A = B, A = C, A = D,etc.). If one (or more) of the categories has results from only two orthree studies, then the denominator degrees of freedom can become negativeand the test result should not be trusted. On the other hand, the QM testreported in the standard output is based on large-sample asymptoticapproximations and should probably not be trusted either.
+
+Source: https://stat.ethz.ch/pipermail/r-sig-meta-analysis/2023-January/004373.html
+
+## Metaregression Model 1: Codesign characteristics
+
+```{r}
+res_robust_all_metareg_codesign <- robu(formula = yi ~ 
+                                 Meta_Participant_Level + 
+                                 Meta_TargetMatch + 
+                                 Meta_ImpStage_YN + 
+                                 Meta_Activity_Survey + 
+                                 Meta_Activity_IntFocus + 
+                                 Meta_Activity_Advisory + 
+                                 Meta_Activity_Other_Combined,
+                                 data = df_cleanv2,
+                                 studynum = Meta_Paper_ID, 
+                                 var.eff.size = vi,
+                                 rho = 0.8, small = TRUE,
+                                 modelweights = "CORR")
+print(res_robust_all_metareg_codesign)
+Wald_test(res_robust_all_metareg_codesign, 
+          constraints = constrain_zero(2:length(res_robust_all_metareg_codesign$reg_table$b.r)), 
+          vcov = "CR2")
+
+```
+
+## Metaregression Model 2: Participant characteristics
+
+```{r}
+res_robust_all_metareg_participants <- robu(formula = yi ~ 
+                                 Meta_Progress + # sample char
+                                 Meta_Child +  # sample char
+                                 Meta_Int_ClinicalYN +  # sample char
+                                 Meta_Int_Gender_clean,  # sample char
+                                 data = df_cleanv2,
+                                 studynum = Meta_Paper_ID, 
+                                 var.eff.size = vi,
+                                 rho = 0.8, small = TRUE,
+                                 modelweights = "CORR")
+print(res_robust_all_metareg_participants)
+Wald_test(res_robust_all_metareg_participants, 
+          constraints = constrain_zero(2:length(res_robust_all_metareg_participants$reg_table$b.r)), 
+          vcov = "CR2")
+
+```
+
+## Metaregression Model 3: Study characteristics
+
+```{r}
+res_robust_all_metareg_study <- robu(formula = yi ~ 
+                                Meta_Int_Duration + # study design
+                               Meta_Int_MeasureRespondent_v2 + 
+                                Meta_Year + # study design
+                                 Meta_CompType + # study design
+                                 Meta_TF_Clean_v2 + # study design
+                                 Meta_Int_Delivery +
+                                 Meta_Int_Type_clean, # study design
+                                 data = df_cleanv2,
+                                 studynum = Meta_Paper_ID, 
+                                 var.eff.size = vi,
+                                 rho = 0.8, small = TRUE,
+                                 modelweights = "CORR")
+
+print(res_robust_all_metareg_study)
+
+Wald_test(res_robust_all_metareg_study, 
+          constraints = constrain_zero(2:length(res_robust_all_metareg_study$reg_table$b.r)), 
+          vcov = "CR2")
+
+
+```
+
+# Let's look at publication bias for all outcomes
+
+Note from Viechtbauer: The presence of publication bias (or more accurately, funnel plot asymmetry or "small-study effects") and its potential impact on the results can be examined via a variety of methods, including: the rank correlation test (ranktest() function), Egger's regression test (regtest() function), the trim and fill method (trimfill() function)
+
+If you are trying to detect an association between the outcomes and sampling variances (or some other measure of the precision of the studies, such as their standard errors or sample sizes), then my suggestion would be to use some version of the regression test (often called Egger's test). There is the convenience function regtest() that carries out this test, but it currently will not do so for objects fitted with the rma.mv() function. However, it is easy to carry out a test in the same spirit by adding the sampling variances (or some other measure of the precision of the studies) as a moderator to the model (that is in essence all that the regtest() function does anyway). This way, you can obtain a test that accounts for any other moderators in the model and also properly accounts for non-independence (assuming that this is what the model fitted with rma.mv() is doing in the first place).
+
+Source: https://stats.stackexchange.com/questions/134768/metafor-package-in-r-ranktest-for-multivariate-meta-analysis
+
+```{r}
+
+# Construct V matrix 
+V_all <- vcalc(vi, cluster = Meta_Paper_ID, obs = Meta_Effect_Size_ID,
+               data = df_cleanv2, rho = 0.8)
+
+# Fiting rma.mv() for visualisation purposes ONLY
+
+res_funnel <- rma.mv(
+  yi, 
+  V = V_all, 
+  data = df_cleanv2, 
+  random = ~ 1 | Meta_Paper_ID / Meta_Effect_Size_ID, 
+  method = "REML",
+  sparse = TRUE
+)
+
+# Funnel plot with contour-enhanced regions
+tiff("funnel_plot.tiff", width = 8, height = 6, units = "in", res = 600, compression = "lzw")
+funnel(res_funnel, 
+       level = c(90, 95, 99),
+       shade = c("white", "gray55", "gray75"),
+       refline = 0,
+       legend = TRUE,
+       xlab = "Hedges' g", 
+       ylab = "Standard Error",
+       main = "Funnel Plot: All Mental Health Outcomes")
+dev.off()
+
+# Fiting rma.mv() for eggers test purposes ONLY
+egger_test <- rma.mv(
+  yi, 
+  V = V_all, 
+  mods = ~ vi,  # Moderator: sampling variance
+  data = df_cleanv2, 
+  random = ~ 1 | Meta_Paper_ID / Meta_Effect_Size_ID,
+  method = "REML",
+  sparse = TRUE
+)
+
+# Apply cluster-robust SEs to account for dependency
+egger_robust <- robust(egger_test, cluster = df_cleanv2$Meta_Paper_ID, clubSandwich = TRUE)
+print(egger_robust)
+
+# Interpretation:
+# If b_vi is negative & significant: smaller studies show larger effects 
+# → evidence of small-study effects (possible publication bias)
+# If b_vi is positive & significant: smaller studies show smaller effects
+# → potentially conservative publication bias (rare)
+
+# --- Alternative precision measure (sensitivity) ---------------------
+# Some argue sample size is more interpretable than variance.
+# sqrt(1/n_int + 1/n_comp) approximates the SE for SMD.
+# Report this as a sensitivity check, NOT as primary test.
+
+df_cleanv2$sqrt_ninv <- sqrt(1 / df_cleanv2$Meta_Res_IntFUN + 
+                                 1 / df_cleanv2$Meta_Res_CompFUN)
+
+egger_test_n <- rma.mv(
+  yi, 
+  V = V_all, 
+  mods = ~ sqrt_ninv,  # Moderator: precision based on sample size
+  data = df_cleanv2, 
+  random = ~ 1 | Meta_Paper_ID / Meta_Effect_Size_ID,
+  method = "REML",
+  sparse = TRUE
+)
+
+egger_robust_n <- robust(egger_test_n, cluster = df_cleanv2$Meta_Paper_ID, clubSandwich = TRUE)
+print(egger_robust_n)
+
+```
+
+
+# What are the MH outcomes that we can meta-analyse?
+
+```{r}
+df_cleanv2 %>%
+  distinct(Meta_Paper_ID, Meta_MHOutcome_FINAL) %>%
+  count(Meta_MHOutcome_FINAL, name = "n_papers") %>%
+    mutate(
+    Total = sum(n_papers),
+    Percentage = round(100 * n_papers / Total, 1)
+  ) 
+
+df_cleanv2 %>%
+  distinct(Meta_Paper_ID, Meta_MHOutcome_FINAL) %>%
+  count(Meta_MHOutcome_FINAL, name = "n_papers") %>%
+  mutate(
+    Total      = sum(n_papers),                            # total across all outcomes
+    Percentage = round(100 * n_papers / Total, 1)
+  ) %>%
+  filter(n_papers >= 2) %>%                               # filter those with at least 2 papers
+  arrange(desc(n_papers))
+  
+```
+
+# Subset the data into the different mental health outcomes
+
+```{r}
+
+df_depression <- df_cleanv2 %>%
+  filter(Meta_MHOutcome_FINAL == "Depression")
+
+df_anxiety <- df_cleanv2 %>%
+  filter(Meta_MHOutcome_FINAL == "Anxiety (inc GA, OCD, panic, separation anxiety)")
+
+# Combining General mental illness and psychological distress, stress and emotional dysregulation for distress
+df_distress <- df_cleanv2 %>%
+  filter(
+    Meta_MHOutcome_FINAL == "General mental illness and psychological distress" | 
+           Meta_MHOutcome_FINAL == "Stress" | 
+           Meta_MHOutcome_FINAL == "Emotional dysregulation")
+
+df_ptsd <- df_cleanv2 %>%
+  filter(Meta_MHOutcome_FINAL == "PTSD")
+
+df_perinatal <- df_cleanv2 %>%
+  filter(Meta_MHOutcome_FINAL == "Perinatal mental illness")
+
+df_sleep <- df_cleanv2 %>%
+  filter(Meta_MHOutcome_FINAL == "Sleep problems")
+
+df_substance <- df_cleanv2 %>%
+  filter(Meta_MHOutcome_FINAL == "Substance use")
+
+```
+
+# Using Robumeta
+
+https://cran.r-project.org/web/packages/clubSandwich/vignettes/meta-analysis-with-CRVE.html
+
+## Pre-analysis before the meta-regression - Depression
+
+```{r}
+# Check distribution of studies across levels for each categorical variable
+categorical_vars <- c("Meta_Participant_Level", "Meta_Progress", "Meta_Child", 
+                      "Meta_Int_ClinicalYN", "Meta_CompType", 
+                      "Meta_TF_Clean_v2", "Meta_Int_Type_clean")
+
+study_counts <- map_dfr(categorical_vars, function(var) {
+  df_depression %>%
+    group_by(across(all_of(var))) %>%
+    summarise(
+      n_studies = n_distinct(Meta_Paper_ID),
+      n_effects = n(),
+      .groups = "drop"
+    ) %>%
+    mutate(
+      variable = var,
+      level = as.character(.data[[var]])  # Convert to character
+    ) %>%
+    select(variable, level, n_studies, n_effects)
+})
+
+# Show all results
+cat("\n=== STUDY COUNTS BY VARIABLE LEVEL ===\n")
+print(study_counts, n = Inf)
+
+# Highlight problematic levels (≤3 studies)
+cat("\n=== PROBLEMATIC LEVELS (≤3 studies) ===\n")
+problematic <- study_counts %>% filter(n_studies <= 3)
+print(problematic, n = Inf)
+
+# Summary by variable
+cat("\n=== SUMMARY: Variables with problematic levels ===\n")
+problematic %>%
+  group_by(variable) %>%
+  summarise(
+    n_problematic_levels = n(),
+    min_studies = min(n_studies),
+    .groups = "drop"
+  ) %>%
+  print(n = Inf)
+```
+
+## Results for depression with meta-regression
+
+```{r}
+res_robust_dep <- robu(formula = yi ~  1, data = df_depression, studynum = Meta_Paper_ID, var.eff.size = vi, rho = 0.8, small = TRUE, modelweights = c("CORR"))  
+
+print(res_robust_dep)
+
+sensitivity(res_robust_dep)
+
+tiff("res_robust_dep.tiff", width = 15, height = 25, units = "in", res = 600, compression = "lzw")
+forest.robu(res_robust_dep, es.lab = "Meta_Relationship", study.lab = "Meta_Paper_ID", "SMD"  = effect.size)
+dev.off()
+
+# Tipton & Pustejovsky's guidance for CR2 CRVE is ≥ 40 clusters for reasonable small-sample performance
+
+```
+
+### Metaregression Model 1: Codesign characteristics
+
+```{r}
+res_robust_all_metareg_codesign_dep <- robu(formula = yi ~ 
+                                 Meta_Participant_Level + 
+                                 Meta_TargetMatch + 
+                                 Meta_ImpStage_YN + 
+                                 Meta_Activity_Survey + 
+                                 Meta_Activity_IntFocus + 
+                                 Meta_Activity_Advisory + 
+                                 Meta_Activity_Other_Combined,
+                                 data = df_depression,
+                                 studynum = Meta_Paper_ID, 
+                                 var.eff.size = vi,
+                                 rho = 0.8, small = TRUE,
+                                 modelweights = "CORR")
+
+print(res_robust_all_metareg_codesign_dep)
+
+Wald_test(res_robust_all_metareg_codesign_dep, 
+          constraints = constrain_zero(2:length(res_robust_all_metareg_codesign_dep$reg_table$b.r)), 
+          vcov = "CR2")
+
+```
+
+### Metaregression Model 2: Participant characteristics
+
+```{r}
+res_robust_all_metareg_participants_dep <- robu(formula = yi ~ 
+                                 Meta_Progress + # sample char
+                                 Meta_Child +  # sample char
+                                 Meta_Int_ClinicalYN +  # sample char
+                                 Meta_Int_Gender_clean,  # sample char
+                                 data = df_depression,
+                                 studynum = Meta_Paper_ID, 
+                                 var.eff.size = vi,
+                                 rho = 0.8, small = TRUE,
+                                 modelweights = "CORR")
+
+print(res_robust_all_metareg_participants_dep)
+
+Wald_test(res_robust_all_metareg_participants_dep, 
+          constraints = constrain_zero(2:length(res_robust_all_metareg_participants_dep$reg_table$b.r)), 
+          vcov = "CR2")
+
+```
+
+### Metaregression Model 3: Study characteristics
+
+```{r}
+res_robust_all_metareg_study_dep <- robu(formula = yi ~ 
+                                Meta_Int_Duration + # study design
+                               Meta_Int_MeasureRespondent_v2 + 
+                                Meta_Year + # study design
+                                 Meta_CompType + # study design
+                                 Meta_TF_Clean_v2 + # study design
+                                 Meta_Int_Type_clean, # study design
+                                 data = df_depression,
+                                 studynum = Meta_Paper_ID, 
+                                 var.eff.size = vi,
+                                 rho = 0.8, small = TRUE,
+                                 modelweights = "CORR")
+
+print(res_robust_all_metareg_study_dep)
+
+Wald_test(res_robust_all_metareg_study_dep, 
+          constraints = constrain_zero(2:length(res_robust_all_metareg_study_dep$reg_table$b.r)), 
+          vcov = "CR2")
+
+
+```
+
+
+## Results for anxiety 
+
+Note: Moderator analysis was not run due to the small number of studies
+
+```{r}
+res_robust_anx <- robu(formula = yi ~  1, data = df_anxiety, studynum = Meta_Paper_ID, var.eff.size = vi, rho = 0.8, small = TRUE, modelweights = "CORR")  
+
+print(res_robust_anx)
+
+sensitivity(res_robust_anx)
+
+tiff("res_robust_anx.tiff", width = 15, height = 20, units = "in", res = 600, compression = "lzw")
+forest.robu(res_robust_anx, es.lab = "Meta_Relationship", study.lab = "Meta_Paper_ID", "SMD"  = effect.size)
+dev.off()
+
+```
+
+## Results for psychological distress 
+
+Note: Moderator analysis was not run due to the small number of studies
+
+```{r}
+res_robust_distress <- robu(formula = yi ~  1, data = df_distress, studynum = Meta_Paper_ID, var.eff.size = vi, rho = 0.8, small = TRUE, modelweights = c("CORR"))  
+
+print(res_robust_distress)
+
+sensitivity(res_robust_distress)
+tiff("res_robust_distress.tiff", width = 12, height = 15, units = "in", res = 600, compression = "lzw")
+forest.robu(res_robust_distress, es.lab = "Meta_Relationship", study.lab = "Meta_Paper_ID", "SMD"  = effect.size)
+dev.off()
+```
+
+## Results for PTSD
+
+Note: Moderator analysis was not run due to the small number of studies
+
+```{r}
+res_robust_ptsd <- robu(formula = yi ~  1, data = df_ptsd, studynum = Meta_Paper_ID, var.eff.size = vi, rho = 0.8, small = TRUE, modelweights = c("CORR"))  
+
+print(res_robust_ptsd)
+
+sensitivity(res_robust_ptsd)
+
+tiff("res_robust_ptsd.tiff", width = 12, height = 5, units = "in", res = 600, compression = "lzw")
+forest.robu(res_robust_ptsd, es.lab = "Meta_Relationship", study.lab = "Meta_Paper_ID", "SMD"  = effect.size)
+dev.off()
+```
+
+## Results for Perinatal mental health
+
+Note: Moderator analysis was not run due to the small number of studies
+
+```{r}
+res_robust_peri <- robu(formula = yi ~  1, data = df_perinatal, studynum = Meta_Paper_ID, var.eff.size = vi, rho = 0.8, small = TRUE, modelweights = c("CORR"))  
+
+print(res_robust_peri)
+
+sensitivity(res_robust_peri)
+
+tiff("res_robust_peri.tiff", width = 12, height = 5, units = "in", res = 600, compression = "lzw")
+forest.robu(res_robust_peri, es.lab = "Meta_Relationship", study.lab = "Meta_Paper_ID", "SMD"  = effect.size)
+dev.off()
+```
+
+## Results for sleep problems
+
+Note: Moderator analysis was not run due to the small number of studies
+
+```{r}
+# Stallard_2024_11 SCI - Higher is better
+# df_sleep <- df_sleep %>% mutate(yi = if_else(Meta_Effect_Size_ID == "Stallard_2024_11", -yi, yi))
+
+res_robust_sleep <- robu(formula = yi ~  1, data = df_sleep, studynum = Meta_Paper_ID, var.eff.size = vi, rho = 0.8, small = TRUE, modelweights = c("CORR"))  
+
+print(res_robust_sleep)
+
+sensitivity(res_robust_sleep)
+
+tiff("res_robust_sleep.tiff", width = 12, height = 5, units = "in", res = 600, compression = "lzw")
+forest.robu(res_robust_sleep, es.lab = "Meta_Relationship", study.lab = "Meta_Paper_ID", "SMD"  = effect.size)
+dev.off()
+```
+
+## Results for substance use
+
+Note: Meta-regression was not run due to the small number of studies
+
+```{r}
+res_robust_subuse <- robu(formula = yi ~  1, data = df_substance, studynum = Meta_Paper_ID, var.eff.size = vi, rho = 0.8, small = TRUE, modelweights = c("CORR"))
+
+print(res_robust_subuse)
+
+sensitivity(res_robust_subuse)
+
+
+
+tiff("res_robust_subuse.tiff", width = 12, height = 5, units = "in", res = 600, compression = "lzw")
+forest.robu(res_robust_subuse, es.lab = "Meta_Relationship", study.lab = "Meta_Paper_ID", "SMD"  = effect.size)
+dev.off()
+```
+
+## Extract moderation results
+
+```{r}
+# install.packages(c("flextable", "officer"))
+library(flextable)
+library(officer)
+
+# ---------------------------------------------------------------------------
+# Tidy the raw robu coefficient names into reader-friendly predictor labels
+# (drop the "Meta_" prefix, rename the intercept). Add to this as needed.
+# ---------------------------------------------------------------------------
+tidy_predictor <- function(x) {
+  x %>%
+    str_replace("^X\\.Intercept\\.$", "(Intercept)") %>%
+    str_remove("^Meta_")
+}
+
+# ---------------------------------------------------------------------------
+# Pull one model's coefficient table + omnibus Wald test into a tidy tibble.
+# The omnibus test is attached to the intercept row only (blank elsewhere),
+# so it reads as one test per model in the final table.
+# ---------------------------------------------------------------------------
+extract_metareg_table <- function(model, scope, model_label) {
+
+  # Coefficient-level results straight from the robu reg_table
+  coefs <- tibble(
+    Scope     = scope,
+    Model     = model_label,
+    Predictor = tidy_predictor(model$reg_table$labels),
+    b         = model$reg_table$b.r,
+    SE        = model$reg_table$SE,
+    ci_lower  = model$reg_table$CI.L,
+    ci_upper  = model$reg_table$CI.U,
+    df        = model$reg_table$dfs,
+    p         = model$reg_table$prob
+  )
+
+  # Omnibus test of all slopes = 0 (same call used when fitting the models)
+  omni <- Wald_test(
+    model,
+    constraints = constrain_zero(2:length(model$reg_table$b.r)),
+    vcov = "CR2"
+  )
+
+  omni_label <- sprintf("F(%d, %.1f) = %.2f, p = %.3f",
+                        omni$df_num, omni$df_denom, omni$Fstat, omni$p_val)
+
+  # Attach the omnibus test to the first row only
+  coefs %>%
+    mutate(Omnibus = if_else(row_number() == 1, omni_label, NA_character_))
+}
+
+# ---------------------------------------------------------------------------
+# Build the full table across the six models
+# ---------------------------------------------------------------------------
+moderator_table <- bind_rows(
+  # Overall sample (41 studies, 110 effect sizes)
+  extract_metareg_table(res_robust_all_metareg_codesign,     "Overall", "Model 1: Codesign"),
+  extract_metareg_table(res_robust_all_metareg_participants, "Overall", "Model 2: Participant"),
+  extract_metareg_table(res_robust_all_metareg_study,        "Overall", "Model 3: Study"),
+  # Depression subset
+  extract_metareg_table(res_robust_all_metareg_codesign_dep,     "Depression", "Model 1: Codesign"),
+  extract_metareg_table(res_robust_all_metareg_participants_dep, "Depression", "Model 2: Participant"),
+  extract_metareg_table(res_robust_all_metareg_study_dep,        "Depression", "Model 3: Study")
+) %>%
+  mutate(
+    b        = round(b, 3),
+    SE       = round(SE, 3),
+    `95% CI` = sprintf("[%.2f, %.2f]", ci_lower, ci_upper),
+    df       = round(df, 1),
+    p        = round(p, 3)
+  ) %>%
+  select(Scope, Model, Predictor, b, SE, `95% CI`, df, p, Omnibus)
+
+# Results
+print(moderator_table, n = Inf)
+write.csv(moderator_table, "moderator_analysis_table.csv", row.names = FALSE)
+
+# ---------------------------------------------------------------------------
+# Format for Word: blank the repeated Scope / Model / Omnibus cells and merge
+# them vertically so the layout matches the manuscript table.
+# ---------------------------------------------------------------------------
+mod_ft <- moderator_table %>%
+  flextable() %>%
+  merge_v(j = c("Scope", "Model", "Omnibus")) %>%
+  valign(j = c("Scope", "Model", "Omnibus"), valign = "top") %>%
+  bold(part = "header") %>%
+  fontsize(size = 8, part = "all") %>%
+  autofit() %>%
+  add_footer_lines(paste(
+    "Note. Robust variance meta-regression (correlated-effects weights, rho = .80,",
+    "small-sample corrections). Overall models were fitted on the primary meta-analytic",
+    "sample of 41 studies (110 effect sizes); depression models on the depression subset.",
+    "b = unstandardised meta-regression coefficient; df = Satterthwaite degrees of freedom;",
+    "Omnibus = approximate Hotelling-Zhang (HTZ) Wald test that all slopes = 0, using CR2",
+    "cluster-robust variance. Predictor levels are shown relative to their reference category",
+    "(co-thinker for engagement level; active control for comparison type; CBT/psychotherapy",
+    "for therapeutic framework; digital for intervention modality). Given the number of studies",
+    "relative to parameters, denominator degrees of freedom fall below recommended thresholds",
+    "and all tests should be read as exploratory."
+  )) %>%
+  fontsize(size = 7, part = "footer")
+
+save_as_docx(mod_ft, path = "moderator_analysis_table.docx")
+
+cat("\n=== Moderator table written: moderator_analysis_table.docx / .csv ===\n")
+```
+
+# STEP 5: Retention analyses
+
+> > > CHANGED JULY 2026: complete rewrite of this chunk. The previous version used distinct(Meta_Paper_ID, Meta_Retention_Rate_Int, Meta_Retention_Rate_Com), which keeps one rowper unique COMBINATION of paper and rates — papers with several extracted retention valuesappeared multiple times (50 rows from 41 studies; the earlier draft reported "52 studies").The paired t-test then treated duplicated studies as independent observations. Fixed to one rowper study (within-study mean where multiple values exist), with a Wilcoxon signed-rank test asa distributional check (retention is bounded at 100% and left-skewed).
+
+```{r}
+retention_df <- df_cleanv2 %>%
+  group_by(Meta_Paper_ID) %>%
+  summarise(
+    ret_int = mean(Meta_Retention_Rate_Int, na.rm = TRUE),
+    ret_com = mean(Meta_Retention_Rate_Com, na.rm = TRUE),
+    .groups = "drop"
+  ) %>%
+  filter(!is.nan(ret_int), !is.nan(ret_com)) %>%
+  mutate(retention_diff = ret_int - ret_com)
+
+retention_df %>%
+  summarise(
+    n_studies = n(),                       # one row per study by construction
+    mean_retention_int = mean(ret_int),
+    sd_retention_int = sd(ret_int),
+    mean_retention_com = mean(ret_com),
+    sd_retention_com = sd(ret_com),
+    mean_difference = mean(retention_diff),
+    sd_difference = sd(retention_diff)
+  )
+
+print(retention_df)
+
+write_csv(retention_df, "retention_df.csv")
+
+t.test(retention_df$ret_int, retention_df$ret_com, paired = TRUE)
+
+# >>> NEW v2: distribution-robust check (retention is bounded and skewed)
+wilcox.test(retention_df$ret_int, retention_df$ret_com, paired = TRUE)
+```
+
+
+# SUPPLEMENTARY ANALYSIS - CALCULATING ES FOR MISSING DATA
+
+## Load packages
+```{r}
+# install.packages("esc")
+library(esc)
+```
+
+
+## Calculating Bench_2015 ES
+
+Reported medians are used as estimates of the means. SDs are estimated from the reported range
+(Wan et al., 2014; <https://pubmed.ncbi.nlm.nih.gov/25524443/>).
+
+```{r include=FALSE}
+
+bench_tbl <- tribble(
+  ~Meta_Effect_Size_ID, ~time,  ~arm,   ~m,  ~R, ~n,
+  "Bench_2015_1",       "Base", "Int",  7.0, 17, 31,
+  "Bench_2015_1",       "FU",   "Int",  7.0, 18, 17,
+  "Bench_2015_1",       "Base", "Comp", 6.0, 19, 42,
+  "Bench_2015_1",       "FU",   "Comp", 5.0, 16, 13,
+  "Bench_2015_2",       "Base", "Int",  6.0, 16, 30,
+  "Bench_2015_2",       "FU",   "Int",  6.0, 12, 17,
+  "Bench_2015_2",       "Base", "Comp", 7.0, 21, 40,
+  "Bench_2015_2",       "FU",   "Comp", 7.0, 15, 13,
+  "Bench_2015_3",       "Base", "Int",  7.0, 17, 31,
+  "Bench_2015_3",       "FU",   "Int",  7.0, 18, 17,
+  "Bench_2015_3",       "Base", "Comp", 7.5, 19, 28,
+  "Bench_2015_3",       "FU",   "Comp", 6.0, 13,  8,
+  "Bench_2015_4",       "Base", "Int",  6.0, 16, 30,
+  "Bench_2015_4",       "FU",   "Int",  6.0, 12, 17,
+  "Bench_2015_4",       "Base", "Comp", 6.5, 18, 28,
+  "Bench_2015_4",       "FU",   "Comp", 4.5, 16,  8
+) |>
+  mutate(sd = R / (2 * qnorm((n - 0.375) / (n + 0.25))))
+
+bench_tbl
+
+```
+
+## Calculating Johnson_2015 ES
+
+The reported geometric means are used as published (Table 2). SDs are calculated from the reported
+95% CIs as SD = √n × (UCL − LCL) / (2 × t), using the t distribution with n − 1 degrees of freedom
+because each arm has fewer than 60 participants (Cochrane Handbook, section 6.5.2.2).
+
+```{r}
+
+johnson_tbl <- tribble(
+  ~outcome,     ~time,           ~mean, ~lcl,  ~ucl,  ~n,
+  "Anxiety",    "Baseline",       8.05,  6.71,  9.40,  52,
+  "Depression", "Baseline",       4.09,  3.31,  4.86,  52,
+  "Anxiety",    "After cycle 6",  5.49,  4.54,  6.43,  47,
+  "Depression", "After cycle 6",  4.04,  3.25,  4.83,  47
+)
+
+johnson_tbl$sd <- sqrt(johnson_tbl$n) * (johnson_tbl$ucl - johnson_tbl$lcl) /
+  (2 * qt(0.975, df = johnson_tbl$n - 1))
+
+johnson_tbl$sd <- round(johnson_tbl$sd, 2)
+johnson_tbl
+
+```
+## Effects converted from a p-value
+
+A p-value carries no direction, so `direction` is entered for each effect:
+−1 favours the intervention and +1 favours the comparator.
+
+```{r}
+
+p_inputs <- tribble(
+  ~Meta_Effect_Size_ID, ~p, ~direction, ~n_int, ~n_comp, ~method, 
+# Betancourt
+# FSI (n = 130: 79 children and 51 caregivers); Control (n = 132: 75 children and 57 caregivers)
+# FSI children (β=−0.42; p=0.03) compared to CAU children
+# FSI caregivers (β=−0.34; p=<0.001) compared to CAU children
+# Caregiver reported child depression
+# p < .001 is a CEILING. The resulting g is a LOWER BOUND on g; the true effect is larger in magnitude.
+
+  "Betancourt_2020_2", 0.001, -1, 51, 57,
+  "Two-sided p-value to d; direction from reported negative coefficient",
+
+  "Ilie_2023_4", 0.057, -1, 66, 62,
+  "no CI or p-value is reported for the group difference, so the time × group test is used (p = .057; Table 3, p. 567). ; Time x group two-sided p-value to d; direction from coefficient",
+
+# Karasz
+# Follow-up means favour the intervention (PHQ-9: 4.26 vs 7.95; Tension Scale: 34.7 vs 45.1).
+# The difference in mean  PHQ–9 follow-up scores between the intervention and control  groups was significant (p = .02).
+  "Karasz_2015_1", 0.02, -1, 32, 21,
+  "Two-sided p-value to d; direction from follow-up means",
+
+# Differences between group scores on the Tension Scale were  also significant (p = .005).
+  "Karasz_2015_2", 0.005, -1, 32, 21,
+  "Two-sided p-value to d; direction from follow-up means",
+)
+
+from_p <- p_inputs |>
+  mutate(
+    d = direction * pmap_dbl(
+      list(p, n_int, n_comp),
+      \(p, n_int, n_comp) abs(esc_t(p = p, grp1n = n_int, grp2n = n_comp, es.type = "d")$es)
+    )
+  )
+
+from_p |> select(Meta_Effect_Size_ID, p, direction, n_int, n_comp, d)
+```
+
+
+## Effects converted from a t statistic
+
+The sign of t sets the direction of d, so each t below is entered as intervention minus comparator.
+
+- **Alexopoulos 2021:** end-of-treatment difference, Engage minus PST = +0.07 HAM-D points, one-sided
+  95% upper bound = 1.13 (p. 5185). The positive sign favours PST; negative sign favours co-design intervention.
+- **Ilie 2023 depression:** 6-month adjusted mean difference. The printed upper CI limit of 0.8 is
+  read as −0.8 because the estimate is −2.2 and p = .002 (p. 566).
+- **MacKinnon 2022:** linear mixed-model time × group coefficients, t = b / SE.
+- **Molton 2025:** 12-month treatment × time coefficients (Table 2, p. 8). EnhanceWellness is the
+  reference arm and higher scores are worse, so the coefficients are entered with the sign reversed.
+
+
+
+
+```{r}
+
+t_inputs <- tribble(
+  ~Meta_Effect_Size_ID, ~t, ~n_int, ~n_comp, ~method,
+
+# Alexopoulous  
+# Improvement in depression severity from baseline to week 9 in “Engage” participants was 0.92 HAM-D points lower than PST 95% CI (−0.269, 2.123). This 9-week change in HAM-D scores was not significantly different between the two treatment arms (p=0.23). The end of treatment (9 weeks) model estimated depression severity in “Engage” participants was 0.07 HAM-D points higher than that of PST participants; this difference was not statistically significant. The end of treatment (9 weeks) model estimated depression severity in “Engage” participants was 0.07 HAM-D points higher than that of PST participants; this difference was not statistically significant.
+  "Alexopoulos_2021_1", 0.071 / ((1.336 - (-1.194)) / (2 * qnorm(0.975))), 129, 120,
+  "The end of treatment (9 weeks) model; positive = Engage worse",
+
+# Illie 
+# Exploratory two-level linear modeling analyses revealed a statistically significant difference between groups (PC-PEP vs waitlist control) over time for psychological distress (p = 0.028) and depression (p = 0.027), but not for anxiety sum scores (p = 0.057; Table 3). Pairwise comparisons indicate that at 6 mo, the estimated marginal mean difference for psychological distress and depression was less among men in the PC-PEP group than among those in the waitlist-control group (−3.5 [95% CI: −5.7, −1.3], p = 0.002, and −2.2 [95% CI: −3.6, 0.8], p  = 0.002, respectively). 
+  "Ilie_2023_3", -2.2 / ((-0.8 - (-3.6)) / (2 * qnorm(0.975))), 66, 62,
+  "6-mo EMM difference; CI upper bound corrected from 0.8 to -0.8 (consistent with p = .002)",
+
+# Mackinnon
+# No statistically significant treatment effects (i.e., time∗ group interaction) were observed for depression or parenting stress, although the effect sizes were moderate (Cohen’s d = 0.47 and 0.33, respectively).
+  "MacKinnon_2022_2", -2.97 / 1.37, 33, 32, "LMM time x group b/SE to t to d",   # GAD-7
+  "MacKinnon_2022_3", -0.71 / 0.81, 33, 32, "LMM time x group b/SE to t to d",   # PROMIS anger
+  "MacKinnon_2022_4", -4.43 / 1.59, 33, 32, "LMM time x group b/SE to t to d",   # PROMIS sleep
+  "MacKinnon_2022_5", -1.08 / 0.79, 33, 32, "LMM time x group b/SE to t to d",   # AUDIT
+
+# Molton
+# The time-by-arm interaction term was not significant for Depression (p = .18; see Table 2). Although individuals assigned to the EnhanceWellness arm had a decrease in Depression score from baseline, especially at the 12-month follow-up (~2.6 points on a t-score metric, see Figure 3), the coefficient comparing groups differed only between the EnhanceWellness and TAU groups (at 6 and 12 months). It did not significantly differ as compared to the EDU control. The intervention was associated with only very modest reductions in depression, which were greater than TAU but not the EDU control arms.
+  "Molton_2025_1", -0.37 / 0.72, 183, 159,
+  "LMM 12-mo EW vs EDU b/SE to t to d; negative = EW better (Table 2)",  # vs education
+  "Molton_2025_2", -1.92 / 0.73, 183, 163,
+  "LMM 12-mo EW vs TAU b/SE to t to d; negative = EW better (Table 2)"   # vs TAU
+)
+
+from_t <- t_inputs |>
+  mutate(
+    d = pmap_dbl(
+      list(t, n_int, n_comp),
+      \(t, n_int, n_comp) esc_t(t = t, grp1n = n_int, grp2n = n_comp, es.type = "d")$es
+    )
+  )
+
+from_t |> select(Meta_Effect_Size_ID, t, n_int, n_comp, d)
+
+```
+
+```{r}
+sessionInfo() 
+```
+

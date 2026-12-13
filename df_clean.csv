@@ -1,0 +1,1017 @@
+"","X","Meta_Paper_ID","Meta_Effect_Size_ID","Meta_Year","Meta_Country","Meta_Region","Meta_Trial_Design","Meta_Codesign_Source","Meta_Codesign_Source_Paper","Meta_Codesign_Terminology","Meta_Who_Enduser","Meta_Who_Caregivers","Meta_Who_Clinicians","Meta_Who_Researchers","Meta_Who_Community","Meta_Who_Policy","Meta_Who_Other","Meta_Who_Other_TEXT","Meta_Codesign_Participant_N_clean","Meta_TargetMatch","Meta_Stage_Problem","Meta_Stage_Needs","Meta_Stage_Idea","Meta_Stage_Intervention","Meta_Stage_Eval","Meta_Stage_Prototype","Meta_Stage_Implement","Meta_Stage_Ongoing","Meta_Stage_CulturalAdaptation","Meta_Stage_TotalN","Meta_ImpStage_YN","Meta_Participant_Level","Meta_Activity_Survey","Meta_Activity_IntFocus","Meta_Activity_Advisory","Meta_Activity_Storyboarding","Meta_Activity_Photo","Meta_Activity_Roleplaying","Meta_Activity_Observation","Meta_Activity_Other","Meta_Activity_Other_Combined","Meta_Activity_TotalN","Meta_ImpActivity_YN","Meta_Data_Sovereignty","Meta_Int_Name","Meta_Int_Type","Meta_Int_Type_clean","Meta_Int_Duration","Meta_Int_Framework","Meta_TF_Clean","Meta_Int_Provider","Meta_Int_Provider_clean","Meta_Int_IndGroupFam","Meta_Progress","Meta_Int_ClinicalYN","Meta_Int_Nbase","Meta_Int_Age","Meta_Child","Meta_Int_Gender","Meta_Int_Gender_clean","Meta_Int_Ethnicity","Meta_Int_EthnicityXCountry","Meta_Int_Ethnicity_Clean","Meta_Int_DataCollection","Meta_Int_LastFollowUp","Meta_Int_MHOutcome","Meta_Int_MHMeasure","Meta_Int_MHMeasure_clean","Meta_MHOutcome_FINAL","Meta_MH_Outcome_FINAL_short","Meta_Int_MeasureRespondent","Meta_CompType_More","Meta_CompType","Meta_Comp_Codesign","Meta_Res_IntBaseM","Meta_Res_IntBaseSD","Meta_Res_IntBaseN","Meta_Res_IntFUM","Meta_Res_IntFUSD","Meta_Res_IntFUN","Meta_Res_CompBaseM","Meta_Res_CompBaseSD","Meta_Res_CompBaseN","Meta_Res_CompFUM","Meta_Res_CompFUSD","Meta_Res_CompFUN","Meta_Reported_ES","Meta_Reported_ES_number","Meta_Converted_SMD_number","Meta_Retention_Rate_Int","Meta_Retention_Rate_Com","Meta_ROB_D1","Meta_ROB_D2","Meta_ROB_D3","Meta_ROB_D4","Meta_ROB_D5","Meta_ROB_Overall","Meta_Relationship","Meta_ChildYN","yi","vi","estimand_source"
+"1",107,"Alexopoulos_2021","Alexopoulos_2021_1",2021,"USA","North America","RCT","Trial report",NA,"co-design",0,0,1,0,0,0,0,NA,NA,NA,0,0,0,0,0,0,0,0,0,0,0,"1 co-thinker",0,0,0,0,0,0,0,0,0,0,0,"N","Engage","Neurobiologically streamlined psychotherapy","Non-digital",9,"CBT","Cognitive-behavioural therapy","Therapist","Health workers / Facility","Individual",1,0,249,"70.2 (7.4)","N","67.900000000000006",67.9,"88.8% White","88.8% White x USA","Predominantly White","Baseline, weeks 2, 4, 6, 8, and 9.","0.17307692307692307","Depression","Hamilton Depression Rating Scale (HAM-D)","HAM-D","Depression","dep","Participant","Active control (e.g., education)","Active control","No",NA,NA,129,NA,NA,106,NA,NA,120,NA,NA,99,"None",0.92,0.0139518,82.5,82.5,"Low","Low","Low","Some concerns","Some concerns","Some concerns","dep x Neurobiologically streamlined psychotherapy x Active control",0,0.0139001797634289,0.0195354436212524,"manual_conversion"
+"2",108,"Almarcha_2022","Almarcha_2022_1",2022,"Spain","Europe",NA,"Trial report",NA,"co-design; co-adapted",1,0,1,0,0,0,0,NA,NA,NA,0,0,0,0,0,0,0,0,0,0,0,"3 partner",0,1,0,0,0,0,0,0,0,2,1,"N","Co-designed exercise intervention (CoD)","Online Exercise program","Digital",9,"Exercise","Lifestyle/behaviour change","Personal trainer","Coach / personal trainer","Individual",0,0,20,"40-50 years (No more detail provided)","N","50",50,NA,"NR x Spain",NA,"Baseline, 9 weeks","0.17307692307692307","Depression","Depression, Anxiety and Stress scales (DASS-21)","DASS-21","Depression","dep","Participant","Active control (e.g., education)","Active control","No",12.25,4.46,8,1.5,1.41,8,8.4,7.8,5,6,4.24,5,"None",NA,NA,100,100,"High","High","Some concerns","Some concerns","Some concerns","High","dep x Online Exercise program x Active control",0,-1.49816903713393,0.4113273255318,"computed_from_means"
+"3",109,"Almarcha_2022","Almarcha_2022_2",2022,"Spain","Europe",NA,"Trial report",NA,"co-design; co-adapted",1,0,1,0,0,0,0,NA,NA,NA,0,0,0,0,0,0,0,0,0,0,0,"3 partner",0,1,0,0,0,0,0,0,0,2,1,"N","Co-designed exercise intervention (CoD)","Online Exercise program","Digital",9,"Exercise","Lifestyle/behaviour change","Personal trainer","Coach / personal trainer","Individual",0,0,20,"40-50 years (No more detail provided)","N","50",50,NA,"NR x Spain",NA,"Baseline, 9 weeks","0.17307692307692307","Anxiety","Depression, Anxiety and Stress scales (DASS-21)","DASS-21","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","Active control (e.g., education)","Active control","No",13,1.51,8,0.75,1.04,8,9.2,5.93,5,10,2.45,5,"SMD",0.84,NA,100,100,"High","High","Some concerns","Some concerns","Some concerns","High","anx x Online Exercise program x Active control",0,-5.0767752953807,1.31629413076107,"computed_from_means"
+"4",110,"Almarcha_2022","Almarcha_2022_3",2022,"Spain","Europe",NA,"Trial report",NA,"co-design; co-adapted",1,0,1,0,0,0,0,NA,NA,NA,0,0,0,0,0,0,0,0,0,0,0,"3 partner",0,1,0,0,0,0,0,0,0,2,1,"N","Co-designed exercise intervention (CoD)","Online Exercise program","Digital",9,"Exercise","Lifestyle/behaviour change","Personal trainer","Coach / personal trainer","Individual",0,0,20,"40-50 years (No more detail provided)","N","50",50,NA,"NR x Spain",NA,"Baseline, 9 weeks","0.17307692307692307","Stress","Depression, Anxiety and Stress scales (DASS-21)","DASS-21","Stress","stress","Participant","Active control (e.g., education)","Active control","No",17.75,4.83,8,4,3.02,8,8.8,5.76,5,14.4,9.42,5,"SMD",0.68,NA,100,100,"High","High","Some concerns","Some concerns","Some concerns","High","stress x Online Exercise program x Active control",0,-1.56746026431499,0.419497372315632,"computed_from_means"
+"5",2,"Alsubaie_2018","Alsubaie_2018_1",2018,"UK","Europe","RCT","Trial report",NA,"Co-design",1,0,1,0,0,0,0,NA,NA,1,0,0,0,0,0,1,0,0,1,2,0,NA,0,0,1,0,0,0,0,0,0,1,1,"N","Mindfulness-based Cognitive Therapy -  Heart and Living Mindfully (MBCT-HeLM)","Psychosocial treatment","Non-digital",8,"Mindfulness; Cognitive therapy","Multicomponent/Integrated care","experienced mindfulness-based therapist","Health workers / Facility","Individual",0,0,33,"64.8 (10.0)","N","42",42,"White British or Irish 31 (94%)
+
+
+White other 1 (3%)
+
+
+Asian British (1 (3%)","White British or Irish 31 (94%)
+
+
+White other 1 (3%)
+
+
+Asian British (1 (3%) x UK","Predominantly White","Immediately
+
+
+before, after and 3 months following the intervention.","0.25","Depression","Patient Health Questionnaire–9 (PHQ–9)","PHQ-9","Depression","dep","Participant","TAU+","Active control","No",8.4,4.8,11,3.8,2.5,11,8.5,4.6,10,5.2,2.4,10,"None",NA,NA,100,100,"Low","Some concerns","Low","High","Some concerns","High","dep x Psychosocial treatment x Active control",0,-0.547818151209144,0.198054441547048,"computed_from_means"
+"6",3,"Alsubaie_2018","Alsubaie_2018_2",2018,"UK","Europe","RCT","Trial report",NA,"Co-design",1,0,1,0,0,0,0,NA,NA,1,0,0,0,0,0,1,0,0,1,2,0,NA,0,0,1,0,0,0,0,0,0,1,1,"N","Mindfulness-based Cognitive Therapy -  Heart and Living Mindfully (MBCT-HeLM)","Psychosocial treatment","Non-digital",8,"Mindfulness; Cognitive therapy","Multicomponent/Integrated care","experienced mindfulness-based therapist","Health workers / Facility","Individual",0,0,33,"64.8 (10.0)","N","42",42,"White British or Irish 31 (94%)
+
+
+White other 1 (3%)
+
+
+Asian British (1 (3%)","White British or Irish 31 (94%)
+
+
+White other 1 (3%)
+
+
+Asian British (1 (3%) x UK","Predominantly White","Immediately
+
+
+before, after and 3 months following the intervention.","0.25","Depression","Patient Health Questionnaire–9 (PHQ–9)","PHQ-9","Depression","dep","Participant","TAU","Control","No",8.4,4.8,10,4.8,4.8,10,7,5,8,9,4.1,8,"None",NA,NA,100,72.7272727272727,"Low","Some concerns","Low","High","Some concerns","High","dep x Psychosocial treatment x Control",0,-0.88736089938394,0.246872482382097,"computed_from_means"
+"7",4,"Angell_2003","Angell_2003_1",2003,"USA","North America","RCT","Trial report",NA,"community participation",1,0,1,3,1,0,0,NA,NA,1,0,0,1,1,0,0,1,0,0,3,1,"3 partner",0,1,0,0,0,0,0,0,0,2,1,"N","One in Eight: Women Speaking to Women","Workbook / journal","Non-digital",12,"Principles of supportive-expressive group therapy for cancer patients","Family/Peer support","Cancer treatment facility","Health workers / Facility","Individual",1,1,100,"58.6","N","100",100,"White 90%","White 90% x USA","Predominantly White","Baseline and 3 months post recruitment","0.25","Posttraumatic stress disorder (PTSD) symptoms","Posttraumatic Stress Checklist-Specific Version (PCL-S)","PCL-S","PTSD","ptsd","Participant","TAU","Control","No",28.5,9.5,55,27.9,10.1,55,25.4,8.7,43,26.6,10.6,43,"None",NA,NA,98,98,"Some concerns","Low","Low","Low","Some concerns","Some concerns","ptsd x Workbook / journal x Control",0,0.124960902953434,0.0415173016621787,"computed_from_means"
+"8",5,"Bench_2015","Bench_2015_1",2015,"UK","Europe","Cluster RCT","Linked report","Bench S, Day T, Griffiths P. Involving users in the development of effective critical care discharge information: a focus group study. American Journal of Critical Care. 2011;20:443-452.","User-centred design; service user involvemnt",1,1,1,0,0,0,0,NA,42,1,1,1,1,0,1,0,0,0,0,4,1,"1 co-thinker",1,1,0,0,0,0,0,1,1,4,1,NA,"User-centred critical care discharge information pack (UCCDIP)","Workbook","Non-digital",1,"Self-regulation theory","Other","ICU nurse","Health workers / Facility","Individual",0,1,158,"60 (16.04)","N","48",48,"White British/
+
+
+Irish 73%","White British/
+
+
+Irish 73% x UK","Predominantly White","5±1 days postunit discharge (CONSIDERED 'BASELINE' FOR THIS SHEET EVEN THOUGH THEY WOULD HAVE RECEIVED THE INTERVENTION) and 28 days/hospital discharge (whichever was sooner)","7.6999999999999999E-2","Anxiety","Hospital Anxiety and Depression Scale-A","HADS","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",7,4.138773,31,7,5.010596,17,6,4.366628,42,5,4.782008,13,"None",NA,NA,54.83870968,30.9523809523809,"Low","Low","Low","Low","High","High","anx x Workbook x Control x ad hoc verbal ICU",0,0.395989250343507,0.138360064441302,"computed_from_means"
+"9",6,"Bench_2015","Bench_2015_2",2015,"UK","Europe","Cluster RCT","Linked report","Bench S, Day T, Griffiths P. Involving users in the development of effective critical care discharge information: a focus group study. American Journal of Critical Care. 2011;20:443-452.","User-centred design; service user involvemnt",1,1,1,0,0,0,0,NA,42,1,1,1,1,0,1,0,0,0,0,4,1,"1 co-thinker",1,1,0,0,0,0,0,1,1,4,1,NA,"User-centred critical care discharge information pack (UCCDIP)","Workbook","Non-digital",1,"Self-regulation theory","Other","ICU nurse","Health workers / Facility","Individual",0,1,158,"60 (16.04)","N","48",48,"White British/
+
+
+Irish 73%","White British/
+
+
+Irish 73% x UK","Predominantly White","5±1 days postunit discharge and 28 days/hospital discharge (whichever was sooner)","7.6999999999999999E-2","Depression","Hospital Anxiety and Depression Scale-D","HADS","Depression","dep","Participant","TAU","Control","No",6,3.921028,30,6,3.340398,17,7,4.869327,40,7,4.483133,13,"None",NA,NA,56.66666667,32.5,"Low","Low","Low","Low","High","High","dep x Workbook x Control x ad hoc verbal ICU",0,-0.251295590966191,0.136799097568826,"computed_from_means"
+"10",7,"Bench_2015","Bench_2015_3",2015,"UK","Europe","Cluster RCT","Linked report","Bench S, Day T, Griffiths P. Involving users in the development of effective critical care discharge information: a focus group study. American Journal of Critical Care. 2011;20:443-452.","User-centred design; service user involvemnt",1,1,1,0,0,0,0,NA,42,1,1,1,1,0,1,0,0,0,0,4,1,"1 co-thinker",1,1,0,0,0,0,0,1,1,4,1,NA,"User-centred critical care discharge information pack (UCCDIP)","Workbook","Non-digital",1,"Self-regulation theory","Other","ICU nurse","Health workers / Facility","Individual",0,1,158,"60 (16.04)","N","48",48,"White British/
+
+
+Irish 73%","White British/
+
+
+Irish 73% x UK","Predominantly White","5±1 days postunit discharge and 28 days/hospital discharge (whichever was sooner)","7.6999999999999999E-2","Anxiety","Hospital Anxiety and Depression Scale-A","HADS","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Active control","No",7,4.138773,31,7,5.010596,17,7.5,4.72229,28,6,4.532143,8,"None",NA,NA,54.83870968,28.5714285714286,"Low","Low","Low","Low","High","High","anx x Workbook x Active control x ICU steps",0,0.198558596774993,0.18461203973883,"computed_from_means"
+"11",8,"Bench_2015","Bench_2015_4",2015,"UK","Europe","Cluster RCT","Linked report","Bench S, Day T, Griffiths P. Involving users in the development of effective critical care discharge information: a focus group study. American Journal of Critical Care. 2011;20:443-452.","User-centred design; service user involvemnt",1,1,1,0,0,0,0,NA,42,1,1,1,1,0,1,0,0,0,0,4,1,"1 co-thinker",1,1,0,0,0,0,0,1,1,4,1,NA,"User-centred critical care discharge information pack (UCCDIP)","Workbook","Non-digital",1,"Self-regulation theory","Other","ICU nurse","Health workers / Facility","Individual",0,1,158,"60 (16.04)","N","48",48,"White British/
+
+
+Irish 73%","White British/
+
+
+Irish 73% x UK","Predominantly White","5±1 days postunit discharge and 28 days/hospital discharge (whichever was sooner)","7.6999999999999999E-2","Depression","Hospital Anxiety and Depression Scale-D","HADS","Depression","dep","Participant","TAU","Active control","No",6,3.921028,30,6,3.340398,17,6.5,4.473748,28,4.5,5.578022,8,"None",NA,NA,56.66666667,28.5714285714286,"Low","Low","Low","Low","High","High","dep x Workbook x Active control x ICU steps",0,0.349413206720009,0.186265321192372,"computed_from_means"
+"12",9,"Betancourt_2020","Betancourt_2020_1",2020,"USA","North America","Cluster RCT","Linked report","Betancourt, T. S., Frounfelker, R., Mishra, T., Hussein, A., & Falzarano, R. (2015). Addressing health disparities in the mental health of refugee children and adolescents through community-based participatory research: A study in 2 communities. American journal of public health, 105(S3), S475-S482.","Community-based participatory research (no other co-design terminology used)",1,0,0,0,1,0,0,NA,149,1,1,1,0,0,1,0,1,1,1,6,1,"2 advisor",0,1,1,0,0,0,0,0,0,4,1,"Dissemination of study results back into the community","Family Strengthening Intervention for Refugees (FSI-R)","Home visit family intervention","Non-digital",10,"Conceptual model of the original intervention posits that poor communication and negative parent-child dynamics can
+
+
+lead to increased risk of mental health problems in offspring","Family/Peer support","Refugee community members affiliated with community advocacy and social service agencies","Community-based / peer facilitator","Family",1,0,262,"Somali Bantu (range):
+
+
+Children 14.6 (8–22); Caregivers 41.77 (28–70) 
+
+
+
+
+
+Bhutanese (range)
+
+
+Children 14.35 (8–18); Caregivers 40.97 (27–66)","Y","60",60,"Somali Bantu (n = 146) Bhutanese (n =111)","Somali Bantu (n = 146) Bhutanese (n =111) x USA","Somalian and Bhutanese","Baseline and post-intervention (average 12.91 months for FSI families, 9.81 months for the CAU families)","NR (approximately 1 year)","Depression","Center for Epidemiologic Studies Depression Scale for Children (CES-DC)","Center for Epidemiologic Studies Depression Scale for Children (CES-DC)","Depression","dep","Interviewer / Researcher","TAU","Control","No",15.71875,8.17559,64,16.05714,9.920101,35,15.75385,8.780359,65,15.89796,9.474186,49,"Beta",-0.42,NA,82.5,82.5,"Low","Low","Low","Low","Some concerns","Some concerns","dep x Home visit family intervention x Control x children",1,0.0163243444998774,0.0489811780523499,"computed_from_means"
+"13",10,"Betancourt_2020","Betancourt_2020_2",2020,"USA","North America","Cluster RCT","Linked report","Betancourt, T. S., Frounfelker, R., Mishra, T., Hussein, A., & Falzarano, R. (2015). Addressing health disparities in the mental health of refugee children and adolescents through community-based participatory research: A study in 2 communities. American journal of public health, 105(S3), S475-S482.","Community-based participatory research (no other co-design terminology used)",1,0,0,0,1,0,0,NA,149,1,1,1,0,0,1,0,1,1,1,6,1,"2 advisor",0,1,1,0,0,0,0,0,0,4,1,"Dissemination of study results back into the community","Family Strengthening Intervention for Refugees (FSI-R)","Home visit family intervention","Non-digital",10,"Conceptual model of the original intervention posits that poor communication and negative parent-child dynamics can
+
+
+lead to increased risk of mental health problems in offspring","Family/Peer support","Refugee community members affiliated with community advocacy and social service agencies","Community-based / peer facilitator","Family",1,0,262,"Somali Bantu (range):
+
+
+Children 14.6 (8–22); Caregivers 41.77 (28–70) 
+
+
+
+
+
+Bhutanese (range)
+
+
+Children 14.35 (8–18); Caregivers 40.97 (27–66)","Y","60",60,"Somali Bantu (n = 146) Bhutanese (n =111)","Somali Bantu (n = 146) Bhutanese (n =111) x USA","Somalian and Bhutanese","Baseline and post-intervention (average 12.91 months for FSI families, 9.81 months for the CAU families)","NR (approximately 1 year)","Depression","Center for Epidemiologic Studies Depression Scale for Children (CES-DC)","Center for Epidemiologic Studies Depression Scale for Children (CES-DC)","Depression","dep","Interviewer / Researcher","TAU","Control","No",NA,NA,NA,NA,NA,79,NA,NA,NA,NA,NA,75,"Beta",-0.34,-0.6524,82.5,82.5,"Low","Low","Low","Low","Some concerns","Some concerns","dep x Home visit family intervention x Control x caregiver",1,-0.649174731065424,0.0273598333614796,"manual_conversion"
+"14",100,"Burchert_2024","Burchert_2024_1",2024,"Egypt","Africa","RCT","Linked report","Abi Ramia J, Harper Shehadeh M, Kheir W, Zoghbi E, Watts S, Heim E et al. Community cognitive interviewing to inform local adaptations of an e-mental health intervention in Lebanon. Glob Ment Health Camb Engl. 2018;5:e39. doi: 10.1017/gmh.2018.29","community-driven; user-centred approach",1,0,1,1,1,1,0,NA,82,1,0,0,0,0,0,0,0,0,1,1,0,"1 co-thinker",0,1,0,0,0,0,0,1,1,4,1,"N","Step-by-Step with Contact on Demand","mobile app or website","Digital",6,"Behavioral activation; stress management; reaching out for social support; relapse prevention","Psychoeducation","Self-guided with optional non-specialist research assistant facilitation","Self-guided +","Individual",1,0,538,"33.64 (10.87)","N","67.3",67.3,"Syrian","Syrian x Egypt","Syrians","baseline, 6 weeks after baseline (post) and 3 months after post (follow-up)","0.25","Psychological distress","Hopkins Symptom Checklist (HSCL-25)","HSCL-25","General mental illness and psychological distress","distress","Participant","TAU","Control","No",2.46,0.61,266,2.18,0.67,174,2.39,0.61,272,2.26,0.7,170,"None",NA,NA,65.41353383,62.5,"Low","Some concerns","Some concerns","Low","Some concerns","Some concerns","distress x mobile app or website x Control",0,-0.116533894043297,0.0116492179658373,"computed_from_means"
+"15",101,"Burchert_2024","Burchert_2024_2",2024,"Egypt","Africa","RCT","Linked report","Abi Ramia J, Harper Shehadeh M, Kheir W, Zoghbi E, Watts S, Heim E et al. Community cognitive interviewing to inform local adaptations of an e-mental health intervention in Lebanon. Glob Ment Health Camb Engl. 2018;5:e39. doi: 10.1017/gmh.2018.29","community-driven; user-centred approach",1,0,1,1,1,1,0,NA,82,1,0,0,0,0,0,0,0,0,1,1,0,"1 co-thinker",0,1,0,0,0,0,0,1,1,4,1,"N","Step-by-Step with Contact on Demand","mobile app or website","Digital",6,"Behavioral activation; stress management; reaching out for social support; relapse prevention","Psychoeducation","Self-guided with optional non-specialist research assistant facilitation","Self-guided +","Individual",1,0,538,"33.64 (10.87)","N","67.3",67.3,"Syrian","Syrian x Egypt","Syrians","baseline, 6 weeks after baseline (post) and 3 months after post (follow-up)","0.25","PTSD symptoms","PTSD Checklist for DSM-5 – Short Form (PCL-5 short)","PTSD Checklist (PCL-5)","PTSD","ptsd","Participant","TAU","Control","No",15.2,7.32,266,12.7,7.98,174,14.8,7.52,272,13.1,7.95,170,"None",NA,NA,65.41353383,62.5,"Low","Some concerns","Some concerns","Low","Some concerns","Some concerns","ptsd x mobile app or website x Control",0,-0.0501082937428694,0.0116331288563038,"computed_from_means"
+"16",102,"Burchert_2024","Burchert_2024_3",2024,"Egypt","Africa","RCT","Linked report","Abi Ramia J, Harper Shehadeh M, Kheir W, Zoghbi E, Watts S, Heim E et al. Community cognitive interviewing to inform local adaptations of an e-mental health intervention in Lebanon. Glob Ment Health Camb Engl. 2018;5:e39. doi: 10.1017/gmh.2018.29","community-driven; user-centred approach",1,0,1,1,1,1,0,NA,82,1,0,0,0,0,0,0,0,0,1,1,0,"1 co-thinker",0,1,0,0,0,0,0,1,1,4,1,"N","Step-by-Step with Contact on Demand","mobile app or website","Digital",6,"Behavioral activation; stress management; reaching out for social support; relapse prevention","Psychoeducation","Self-guided with optional non-specialist research assistant facilitation","Self-guided +","Individual",1,0,538,"33.64 (10.87)","N","67.3",67.3,"Syrian","Syrian x Egypt","Syrians","baseline, 6 weeks after baseline (post) and 3 months after post (follow-up)","0.25","Psychological distress","Psychological Outcomes Profiles Scale (PSYCHLOPS)","Psychological Outcomes Profiles Scale (PSYCHLOPS)","General mental illness and psychological distress","distress","Participant","TAU","Control","No",15,4.53,266,12.6,5.43,174,15.4,4.52,272,13.8,5.33,170,"None",NA,NA,65.41353383,62.5,"Low","Some concerns","Some concerns","Low","Some concerns","Some concerns","distress x mobile app or website x Control",0,-0.222524973050249,0.0117014522902125,"computed_from_means"
+"17",11,"Byng_2022","Byng_2022_1",2022,"UK","Europe","RCT","Trial report",NA,"Patient and public involvement (Peer Research Group)",1,0,1,0,0,0,1,"1 (organisations that deliver existing interventions)",30,1,0,1,1,1,1,0,1,1,0,6,1,"2 advisor",1,1,1,0,0,0,0,1,1,6,1,NA,"Engager","Collaborative care intervention","Non-digital",20,"Mentalisation-informed approach","Other","Experienced support workers and a supervisor with experience of psychological therapy","Health workers / Facility","Individual",1,1,280,"Engager: 34.3 (11⋅4)
+
+
+UC: 34.8 (9.9)","N","0",0,"Engager: 
+
+
+White 128 (93) 
+
+
+Other 10 (7)
+
+
+UC: 
+
+
+White 133 (96)
+
+
+ Other 6 (4)","Engager: 
+
+
+White 128 (93) 
+
+
+Other 10 (7)
+
+
+UC: 
+
+
+White 133 (96)
+
+
+ Other 6 (4) x UK","Predominantly White","Baseline (before randomisation), during the week before release from prison, and at 1, 3, 6 and 12 months post release from prison","1","Psychological distress","Clinical Outcomes in Routine Evaluation Outcome Measure (CORE-OM)","Clinical Outcomes in Routine Evaluation Outcome Measure (CORE-OM)","General mental illness and psychological distress","distress","Participant","TAU","Control","No",15.2,6,140,11.2,6.8,66,16.9,6.2,140,12,8.9,58,"None",NA,NA,47.14285714,41.4285714285714,"Low","Some concerns","Low","High","Some concerns","High","distress x Collaborative care intervention x Control",0,-0.101265147760716,0.032434243776985,"computed_from_means"
+"18",116,"Choi_Kim_2024","Choi_Kim_2024_1",2024,"South Korea","Asia","Quasi-experimental","Trial report",NA,"Gather expert opinions",0,0,1,1,0,0,0,NA,10,0,0,0,0,1,0,0,0,0,0,1,1,"1 co-thinker",1,0,0,0,0,0,0,0,0,1,1,"N","CBT & Occupational Therapy Program","CBT and occupational therapy","Non-digital",4,"CBT","Multicomponent/Integrated care","Occupational therapist","Health workers / Facility","Individual",1,1,20,"Intervention: 62.90 (SD=10.14); Control: 60.10 (SD=8.18)","N","50",50,NA,"NR x South Korea",NA,"baseline; 4-weeks post-intervention","7.6923099999999994E-2","Depression","Korean Beck Depression Inventory-2 (K-BDI-2)","BDI - Korean","Depression","dep","Participant","Active control (e.g., education)","Active control","No",38.3,11.98,10,27.2,7.39,10,32,11.43,10,30.7,9.95,10," ",NA,NA,100,100,"Low","Some concerns","Low","Some concerns","Some concerns","Some concerns","dep x CBT and occupational therapy x Active control",0,-0.382447642059935,0.20365665497293,"computed_from_means"
+"19",117,"Choi_Kim_2024","Choi_Kim_2024_2",2024,"South Korea","Asia","Quasi-experimental","Trial report",NA,"Gather expert opinions",0,0,1,1,0,0,0,NA,10,0,0,0,0,1,0,0,0,0,0,1,1,"1 co-thinker",1,0,0,0,0,0,0,0,0,1,1,"N","CBT & Occupational Therapy Program","CBT and occupational therapy","Non-digital",4,"CBT","Multicomponent/Integrated care","Occupational therapist","Health workers / Facility","Individual",1,1,20,"Intervention: 62.90 (SD=10.14); Control: 60.10 (SD=8.18)","N","50",50,NA,"NR x South Korea",NA,"baseline; 4-weeks post-intervention","7.6923099999999994E-2","Anxiety","State Trait Anxiety Inventory-Korean YZ (STAI-KYZ)","State Trait Anxiety Inventory-Korean YZ (STAI-KYZ)","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","Active control (e.g., education)","Active control","No",65.9,6.02,10,57.8,7.96,10,68.4,7.47,10,66.3,8.39,10," ",NA,NA,100,100,"Low","Some concerns","Low","Some concerns","Some concerns","Some concerns","anx x CBT and occupational therapy x Active control",0,-0.995373819968181,0.224769226036951,"computed_from_means"
+"20",12,"Chomat_2019","Chomat_2019_1",2019,"Guatemala","South America","RCT","Trial report",NA,"Co-design",0,0,1,0,1,1,0,NA,16,0,0,1,1,1,0,1,1,0,1,6,1,"2 advisor",0,1,1,0,0,0,0,0,0,3,1,NA,"Women's Circle","Perinatal group psychosocial intervention compatible with indigenous traditions","Non-digital",20,NA,"Family/Peer support","Local women in the Mam communities and K’iche’ communities recruited as circle leaders","Community leader","Group",1,0,155,"26.2 (6.4)","N","100",100,"int group participants: 12.7% non-indigenous, 66.2% Mam, 21.1% K'iche'","int group participants: 12.7% non-indigenous, 66.2% Mam, 21.1% K'iche' x Guatemala","Predominantly Indigenoud","Baseline, 1 month post-intervention","0.46153850000000002","Anxiety","Hopkins Symptom Checklist-25 (HSCL-25) anxiety subscale","HSCL-25","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","Waitlist control","Control","No",16.5,5,81,15.8,4.4,68,15.4,4.5,66,15.3,4.7,53,"None",NA,NA,83.95061728,80.3030303030303,"Low","Low","Low","High","Some concerns","High","anx x Perinatal group psychosocial intervention compatible with indigenous traditions x Control",0,0.10959239885182,0.0336234370212683,"computed_from_means"
+"21",13,"Chomat_2019","Chomat_2019_2",2019,"Guatemala","South America","RCT","Trial report",NA,"Co-design",0,0,1,0,1,1,0,NA,16,0,0,1,1,1,0,1,1,0,1,6,1,"2 advisor",0,1,1,0,0,0,0,0,0,3,1,NA,"Women's Circle","Perinatal group psychosocial intervention compatible with indigenous traditions","Non-digital",20,NA,"Family/Peer support","Local women in the Mam communities and K’iche’ communities recruited as circle leaders","Community leader","Group",1,0,155,"26.2 (6.4)","N","100",100,"int group participants: 12.7% non-indigenous, 66.2% Mam, 21.1% K'iche'","int group participants: 12.7% non-indigenous, 66.2% Mam, 21.1% K'iche' x Guatemala","Predominantly Indigenoud","Baseline, 1 month post-intervention","0.46153850000000002","Depression","Hopkins Symptom Checklist-25 (HSCL-25) depression subscale","HSCL-25","Depression","dep","Participant","Waitlist control","Control","No",22.1,6.9,81,21,6.6,68,20.1,6.7,66,20.4,7,53,"None",NA,NA,83.95061728,80.3030303030303,"Low","Low","Low","High","Some concerns","High","dep x Perinatal group psychosocial intervention compatible with indigenous traditions x Control",0,0.0879663716392324,0.0336057824289264,"computed_from_means"
+"22",14,"Cox_2005","Cox_2005_1",2005,"UK","Europe","RCT","Linked report","Cox, K. (2000). Enhancing cancer clinical trial management: recommendations from a qualitative study of trial participants' experiences. Psycho‐Oncology: Journal of the Psychological, Social and Behavioral Dimensions of Cancer, 9(4), 314-322.","""developed in light of discussions with [stakeholders]""",1,1,1,0,0,0,0,NA,55,1,1,1,0,0,0,0,0,0,0,2,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,NA,"Nurse-managed trial conclusion","Nurse-managed trial exit intervention","Non-digital",2,"An individuals desire for ‘feedback’ and the provision of information about how the trial is going can be seen in the context of the process of adaptation within the context of life threatening situations (Turnquist et al, 1988), a kind of ‘search for meaning’.","Other","Trial nurses","Health workers / Facility","Individual",1,1,117,"Intervention: 59.8 (11.6)
+
+
+Control: 57.4 (10.8)","N","48.6",48.6,NA,"NR x UK",NA,"1 week, 4-6 weeks post-trial conclusion","7.692307692E-2","Anxiety","Hospital Anxiety and Depression Scale - Anxiety","HADS","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant / Researcher","TAU","Control","No",4.7,4.2,46,3.6,3.8,27,4.8,3.9,49,4.4,3.7,37,"None",NA,NA,58.69565217,75.5102040816327,"Low","Low","High","Some concerns","Some concerns","High","anx x Nurse-managed trial exit intervention x DG20",0,-0.211176306617957,0.0644124658802891,"computed_from_means"
+"23",15,"Cox_2005","Cox_2005_2",2005,"UK","Europe","RCT","Linked report","Cox, K. (2000). Enhancing cancer clinical trial management: recommendations from a qualitative study of trial participants' experiences. Psycho‐Oncology: Journal of the Psychological, Social and Behavioral Dimensions of Cancer, 9(4), 314-322.","""developed in light of discussions with [stakeholders]""",1,1,1,0,0,0,0,NA,55,1,1,1,0,0,0,0,0,0,0,2,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,NA,"Nurse-managed trial conclusion","Nurse-managed trial exit intervention","Non-digital",2,"An individuals desire for ‘feedback’ and the provision of information about how the trial is going can be seen in the context of the process of adaptation within the context of life threatening situations (Turnquist et al, 1988), a kind of ‘search for meaning’.","Other","Trial nurses","Health workers / Facility","Individual",1,1,117,"Intervention: 59.8 (11.6)
+
+
+Control: 57.4 (10.8)","N","48.6",48.6,NA,"NR x UK",NA,"1 week, 4-6 weeks post-trial conclusion","7.692307692E-2","Depression","Hospital Anxiety and Depression Scale - Depression","HADS","Depression","dep","Participant / Researcher","TAU","Control","No",5.2,4.3,46,5.3,5,27,4.9,3.3,49,4.7,3.8,37,"None",NA,NA,58.69565217,75.5102040816327,"Low","Low","High","Some concerns","Some concerns","High","dep x Nurse-managed trial exit intervention x DG20",0,0.136449867623195,0.064209521613864,"computed_from_means"
+"24",16,"Cox_2005","Cox_2005_3",2005,"UK","Europe","RCT","Linked report","Cox, K. (2000). Enhancing cancer clinical trial management: recommendations from a qualitative study of trial participants' experiences. Psycho‐Oncology: Journal of the Psychological, Social and Behavioral Dimensions of Cancer, 9(4), 314-322.","""developed in light of discussions with [stakeholders]""",1,1,1,0,0,0,0,NA,55,1,1,1,0,0,0,0,0,0,0,2,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,NA,"Nurse-managed trial conclusion","Nurse-managed trial exit intervention","Non-digital",2,"An individuals desire for ‘feedback’ and the provision of information about how the trial is going can be seen in the context of the process of adaptation within the context of life threatening situations (Turnquist et al, 1988), a kind of ‘search for meaning’.","Other","Trial nurses","Health workers / Facility","Individual",1,1,117,"Intervention: 59.8 (11.6)
+
+
+Control: 57.4 (10.8)","N","48.6",48.6,NA,"NR x UK",NA,"1 week, 4-6 weeks post-trial conclusion","7.692307692E-2","Psychological distress","Rotterdam Symptom Checklist  - Psychological Distress subscale","Rotterdam Symptom Checklist","General mental illness and psychological distress","distress","Participant / Researcher","TAU","Control","No",21.8,24,46,18.9,20.3,27,23.4,18.9,49,23,20.4,37,"None",NA,NA,58.69565217,75.5102040816327,"Low","Low","High","Some concerns","Some concerns","High","distress x Nurse-managed trial exit intervention x DG20",0,-0.198946064124061,0.064373279192427,"computed_from_means"
+"25",17,"Cuzco_2022","Cuzco_2022_1",2022,"Spain","Europe","RCT","Linked report","Cuzco, C., Delgado‐Hito, P., Marín Pérez, R., Núñez Delgado, A., Romero‐García, M., Martínez‐Momblan, M. A., ... & Castro, P. (2022). Patients' experience while transitioning from the intensive care unit to a ward. Nursing in critical care, 27(3), 419-428.","Patient empowerment, individualized intervention",1,0,1,0,0,0,0,NA,48,1,1,1,0,0,0,0,0,0,0,2,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,NA,"Nurse-driven patient empowerment intervention","Nurse-driven patient empowerment intervention","Non-digital",1,"- Dimensions of empowerment:  biophysiological,  cognitive,  functional,  experiential,  ethical,  social,  and  financial.  
+
+
+- Based on the guide for family members of the international  network  “HUCI  Project:  Humanizing  Intensive   Care,”   a   conceptual   framework   designed   with  the  aim  of  developing  specific  actions  that  con-template  humanization  as  a  transversal  dimension  of  quality","Multicomponent/Integrated care","Research nurses","Health workers / Facility","Individual",0,1,178,"60.8 (14.8)","N","35.4",35.4,NA,"NR x Spain",NA,"At inclusion, up to 1 week post-discharge","1.923076923E-2","Anxiety","Hospital Anxiety and Depression Scale - Anxiety","HADS","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",8.2,4.5,84,5.5,4.2,84,7.4,4.5,82,6.1,3.9,82,"None",NA,NA,92,94,"Some concerns","Some concerns","High","Some concerns","Some concerns","High","anx x Nurse-driven patient empowerment intervention   x Control",0,-0.147301967088755,0.0241652388846206,"computed_from_means"
+"26",18,"Cuzco_2022","Cuzco_2022_2",2022,"Spain","Europe","RCT","Linked report","Cuzco, C., Delgado‐Hito, P., Marín Pérez, R., Núñez Delgado, A., Romero‐García, M., Martínez‐Momblan, M. A., ... & Castro, P. (2022). Patients' experience while transitioning from the intensive care unit to a ward. Nursing in critical care, 27(3), 419-428.","Patient empowerment, individualized intervention",1,0,1,0,0,0,0,NA,48,1,1,1,0,0,0,0,0,0,0,2,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,NA,"Nurse-driven patient empowerment intervention","Nurse-driven patient empowerment intervention","Non-digital",1,"- Dimensions of empowerment:  biophysiological,  cognitive,  functional,  experiential,  ethical,  social,  and  financial.  
+
+
+- Based on the guide for family members of the international  network  “HUCI  Project:  Humanizing  Intensive   Care,”   a   conceptual   framework   designed   with  the  aim  of  developing  specific  actions  that  con-template  humanization  as  a  transversal  dimension  of  quality","Multicomponent/Integrated care","Research nurses","Health workers / Facility","Individual",0,1,178,"60.8 (14.8)","N","35.4",35.4,NA,"NR x Spain",NA,"At inclusion, up to 1 week post-discharge","1.923076923E-2","Depression","Hospital Anxiety and Depression Scale - Depression","HADS","Depression","dep","Participant","TAU","Control","No",7.9,4.8,84,4.9,3.8,84,6.6,4,82,5.5,3.8,82,"None",NA,NA,92,94,"Some concerns","Some concerns","High","Some concerns","Some concerns","High","dep x Nurse-driven patient empowerment intervention   x Control",0,-0.157171370556091,0.0241742899997238,"computed_from_means"
+"27",50,"Danieli_2022","Danieli_2022_1",2022,"Italy","Europe","RCT","Linked report","Danieli M, Ciulli T, Mousavi SM, Riccardi G. A conversational artificial intelligence agent for a mental health care app: Evaluation study of its participatory design. JMIR Form Res. 2021 Dec 01;5(12):e30053. doi: 10.2196/30053. https://formative.jmir.org/2021/12/e30053/","participatory design",1,0,1,0,0,0,0,NA,26,1,0,0,0,1,1,1,0,0,0,3,1,"1 co-thinker",1,1,0,0,0,0,0,0,0,3,1,"N","TEO (Therapy Empowerment Opportunity)","Chatbot (via mobile app)","Digital",8,"CBT
+
+
+","Psychoeducation","self-guided","Self-guided","Individual",0,0,60,"55.58","N","78",78,NA,"NR x Italy",NA,"before treatment 
+
+
+end of treatment 
+
+
+3 months after end of treatment","0.25","Stress","Perceived Stress Scale (PSS)","Perceived Stress Scale","Stress","stress","Participant","No treatment","Control","No",21.5,8.17,14,18.67,7.53,8,13.87,5.19,14,15.13,5.25,10,"None",NA,NA,57.14285714,71.4285714285714,"Some concerns","Some concerns","Low","High","Some concerns","High","stress x Chatbot (via mobile app) x Control",0,0.530941448640319,0.232830522830119,"computed_from_means"
+"28",56,"Danieli_2022","Danieli_2022_10",2022,"Italy","Europe","RCT","Linked report","Danieli M, Ciulli T, Mousavi SM, Riccardi G. A conversational artificial intelligence agent for a mental health care app: Evaluation study of its participatory design. JMIR Form Res. 2021 Dec 01;5(12):e30053. doi: 10.2196/30053. https://formative.jmir.org/2021/12/e30053/","participatory design",1,0,1,0,0,0,0,NA,26,1,0,0,0,1,1,1,0,0,0,3,1,"1 co-thinker",1,1,0,0,0,0,0,0,0,3,1,"N","TEO (Therapy Empowerment Opportunity)","Chatbot (via mobile app)","Digital",8,"CBT
+
+
+","Psychoeducation","self-guided","Self-guided","Individual",0,0,60,"55.58","N","78",78,NA,"NR x Italy",NA,"before treatment 
+
+
+end of treatment 
+
+
+3 months after end of treatment","0.25","Anxiety","GAD-7","GAD-7","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","No treatment","Control","No",55.83,6.94,14,52.67,11.29,8,50.75,5.31,14,48.38,6.78,10,"None",NA,NA,57.14285714,71.4285714285714,"Some concerns","Some concerns","Low","High","Some concerns","High","anx x Chatbot (via mobile app) x Control",0,0.452172723947304,0.230679449230053,"computed_from_means"
+"29",57,"Danieli_2022","Danieli_2022_11",2022,"Italy","Europe","RCT","Linked report","Danieli M, Ciulli T, Mousavi SM, Riccardi G. A conversational artificial intelligence agent for a mental health care app: Evaluation study of its participatory design. JMIR Form Res. 2021 Dec 01;5(12):e30053. doi: 10.2196/30053. https://formative.jmir.org/2021/12/e30053/","participatory design",1,0,1,0,0,0,0,NA,26,1,0,0,0,1,1,1,0,0,0,3,1,"1 co-thinker",1,1,0,0,0,0,0,0,0,3,1,"N","TEO (Therapy Empowerment Opportunity)","Chatbot (via mobile app)","Digital",8,"CBT
+
+
+","Psychoeducation","self-guided","Self-guided","Individual",0,0,60,"55.58","N","78",78,NA,"NR x Italy",NA,"before treatment 
+
+
+end of treatment 
+
+
+3 months after end of treatment","0.25","Anxiety","GAD-7","GAD-7","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","Active control (e.g., education)","Active control","No",55.83,6.94,14,52.67,11.29,8,56.92,13.59,16,53.5,10.37,15,"None",NA,NA,57.14285714,93.75,"Some concerns","Some concerns","Low","High","Some concerns","High","anx x Chatbot (via mobile app) x Active control",0,-0.0748623281171992,0.191788500757343,"computed_from_means"
+"30",51,"Danieli_2022","Danieli_2022_2",2022,"Italy","Europe","RCT","Linked report","Danieli M, Ciulli T, Mousavi SM, Riccardi G. A conversational artificial intelligence agent for a mental health care app: Evaluation study of its participatory design. JMIR Form Res. 2021 Dec 01;5(12):e30053. doi: 10.2196/30053. https://formative.jmir.org/2021/12/e30053/","participatory design",1,0,1,0,0,0,0,NA,26,1,0,0,0,1,1,1,0,0,0,3,1,"1 co-thinker",1,1,0,0,0,0,0,0,0,3,1,"N","TEO (Therapy Empowerment Opportunity)","Chatbot (via mobile app)","Digital",8,"CBT
+
+
+","Psychoeducation","self-guided","Self-guided","Individual",0,0,60,"55.58","N","78",78,NA,"NR x Italy",NA,"before treatment 
+
+
+end of treatment 
+
+
+3 months after end of treatment","0.25",NA,"Perceived Stress Scale (PSS)","Perceived Stress Scale","Stress","stress","Participant","Active control (e.g., education)","Active control","No",21.5,8.17,14,18.67,7.53,8,21.17,6.24,16,16.92,5.45,15,"None",NA,NA,57.14285714,93.75,"Some concerns","Some concerns","Low","High","Some concerns","High","stress x Chatbot (via mobile app) x Active control",0,0.271113070764817,0.193264542691439,"computed_from_means"
+"31",52,"Danieli_2022","Danieli_2022_4",2022,"Italy","Europe","RCT","Linked report","Danieli M, Ciulli T, Mousavi SM, Riccardi G. A conversational artificial intelligence agent for a mental health care app: Evaluation study of its participatory design. JMIR Form Res. 2021 Dec 01;5(12):e30053. doi: 10.2196/30053. https://formative.jmir.org/2021/12/e30053/","participatory design",1,0,1,0,0,0,0,NA,26,1,0,0,0,1,1,1,0,0,0,3,1,"1 co-thinker",1,1,0,0,0,0,0,0,0,3,1,"N","TEO (Therapy Empowerment Opportunity)","Chatbot (via mobile app)","Digital",8,"CBT
+
+
+","Psychoeducation","self-guided","Self-guided","Individual",0,0,60,"55.58","N","78",78,NA,"NR x Italy",NA,"before treatment 
+
+
+end of treatment 
+
+
+3 months after end of treatment","0.25","Psychological distress","Symptom Checklist-90-Revised (SCL-90-R)","Symptom Checklist-90-Revised (SCL-90-R)","General mental illness and psychological distress","distress","Participant","No treatment","Control","No",54.67,6.89,14,50.5,9.89,8,53.25,6.07,14,51.5,9.47,10,"None",NA,NA,57.14285714,71.4285714285714,"Some concerns","Some concerns","Low","High","Some concerns","High","distress x Chatbot (via mobile app) x Control",0,-0.0986178561143821,0.225270152265128,"computed_from_means"
+"32",53,"Danieli_2022","Danieli_2022_5",2022,"Italy","Europe","RCT","Linked report","Danieli M, Ciulli T, Mousavi SM, Riccardi G. A conversational artificial intelligence agent for a mental health care app: Evaluation study of its participatory design. JMIR Form Res. 2021 Dec 01;5(12):e30053. doi: 10.2196/30053. https://formative.jmir.org/2021/12/e30053/","participatory design",1,0,1,0,0,0,0,NA,26,1,0,0,0,1,1,1,0,0,0,3,1,"1 co-thinker",1,1,0,0,0,0,0,0,0,3,1,"N","TEO (Therapy Empowerment Opportunity)","Chatbot (via mobile app)","Digital",8,"CBT
+
+
+","Psychoeducation","self-guided","Self-guided","Individual",0,0,60,"55.58","N","78",78,NA,"NR x Italy",NA,"before treatment 
+
+
+end of treatment 
+
+
+3 months after end of treatment","0.25","Psychological distress","Symptom Checklist-90-Revised (SCL-90-R)","Symptom Checklist-90-Revised (SCL-90-R)","General mental illness and psychological distress","distress","Participant","Active control (e.g., education)","Active control","No",54.67,6.89,14,50.5,9.89,8,58.42,11.47,16,53.17,12.58,15,"None",NA,NA,57.14285714,93.75,"Some concerns","Some concerns","Low","High","Some concerns","High","distress x Chatbot (via mobile app) x Active control",0,-0.218967820823742,0.192708990722238,"computed_from_means"
+"33",54,"Danieli_2022","Danieli_2022_7",2022,"Italy","Europe","RCT","Linked report","Danieli M, Ciulli T, Mousavi SM, Riccardi G. A conversational artificial intelligence agent for a mental health care app: Evaluation study of its participatory design. JMIR Form Res. 2021 Dec 01;5(12):e30053. doi: 10.2196/30053. https://formative.jmir.org/2021/12/e30053/","participatory design",1,0,1,0,0,0,0,NA,26,1,0,0,0,1,1,1,0,0,0,3,1,"1 co-thinker",1,1,0,0,0,0,0,0,0,3,1,"N","TEO (Therapy Empowerment Opportunity)","Chatbot (via mobile app)","Digital",8,"CBT
+
+
+","Psychoeducation","self-guided","Self-guided","Individual",0,0,60,"55.58","N","78",78,NA,"NR x Italy",NA,"before treatment 
+
+
+end of treatment 
+
+
+3 months after end of treatment","0.25","Depression","PHQ-8","PHQ-9","Depression","dep","Participant","No treatment","Control","No",55.33,9.27,14,54,13.23,8,54.63,8.86,14,51.88,9.03,10,"None",NA,NA,57.14285714,71.4285714285714,"Some concerns","Some concerns","Low","High","Some concerns","High","dep x Chatbot (via mobile app) x Control",0,0.182440165512044,0.225924567055335,"computed_from_means"
+"34",55,"Danieli_2022","Danieli_2022_8",2022,"Italy","Europe","RCT","Linked report","Danieli M, Ciulli T, Mousavi SM, Riccardi G. A conversational artificial intelligence agent for a mental health care app: Evaluation study of its participatory design. JMIR Form Res. 2021 Dec 01;5(12):e30053. doi: 10.2196/30053. https://formative.jmir.org/2021/12/e30053/","participatory design",1,0,1,0,0,0,0,NA,26,1,0,0,0,1,1,1,0,0,0,3,1,"1 co-thinker",1,1,0,0,0,0,0,0,0,3,1,"N","TEO (Therapy Empowerment Opportunity)","Chatbot (via mobile app)","Digital",8,"CBT
+
+
+","Psychoeducation","self-guided","Self-guided","Individual",0,0,60,"55.58","N","78",78,NA,"NR x Italy",NA,"before treatment 
+
+
+end of treatment 
+
+
+3 months after end of treatment","0.25","Depression","PHQ-8","PHQ-9","Depression","dep","Participant","Active control (e.g., education)","Active control","No",55.33,9.27,14,54,13.23,8,59.25,12.13,16,55.67,11.26,15,"None",NA,NA,57.14285714,93.75,"Some concerns","Some concerns","Low","High","Some concerns","High","dep x Chatbot (via mobile app) x Active control",0,-0.134656039245468,0.192060845990694,"computed_from_means"
+"35",58,"Duffecy_2019","Duffecy_2019_1",2019,"USA","North America","RCT","Trial report",NA,"user-centred design",1,0,0,0,0,0,0,NA,6,1,0,0,0,1,0,0,0,0,0,1,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","Share","Website","Digital",8,"CBT","Psychoeducation","self-guided","Self-guided","Individual",1,NA,25,"30.5 (4.05)","N","100",100,"white (72%","white (72% x USA","Predominantly White","baseline
+
+
+4 weeks
+
+
+8 weeks
+
+
+4 weeks postpartum
+
+
+6 weeks postpartum","0.11538461538461539","Depression","PHQ-9 (Patient Health Questionnaire-9)","PHQ-9","Depression","dep","Participant","Active control (e.g., education)","Active control","No",5.1,3.6,18,3.7,3.8,7,5.6,3.5,7,7.2,5.4,4,"None",NA,NA,38.88888889,57.1428571428571,"Some concerns","Some concerns","High","High","Some concerns","High","dep x Website x Active control x PH9",0,-0.727196391763665,0.416894169775056,"computed_from_means"
+"36",59,"Duffecy_2019","Duffecy_2019_2",2019,"USA","North America","RCT","Trial report",NA,"user-centred design",1,0,0,0,0,0,0,NA,6,1,0,0,0,1,0,0,0,0,0,1,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","Share","Website","Digital",8,"CBT","Psychoeducation","self-guided","Self-guided","Individual",1,NA,25,"30.5 (4.05)","N","100",100,"white (72%","white (72% x USA","Predominantly White","baseline
+
+
+4 weeks
+
+
+8 weeks
+
+
+4 weeks postpartum
+
+
+6 weeks postpartum","0.11538461538461539","Depression","Hamilton Depression Rating Scale","HAM-D","Depression","dep","Participant","Active control (e.g., education)","Active control","No",8.6,5.4,18,3.3,2.3,7,8.3,2.9,7,5.5,4,4,"None",NA,NA,38.88888889,57.1428571428571,"Some concerns","Some concerns","High","High","Some concerns","High","dep x Website x Active control x HAM-D",0,-0.675449003609636,0.413594931787927,"computed_from_means"
+"37",60,"Duffecy_2019","Duffecy_2019_3",2019,"USA","North America","RCT","Trial report",NA,"user-centred design",1,0,0,0,0,0,0,NA,6,1,0,0,0,1,0,0,0,0,0,1,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","Share","Website","Digital",8,"CBT","Psychoeducation","self-guided","Self-guided","Individual",1,NA,25,"30.5 (4.05)","N","100",100,"white (72%","white (72% x USA","Predominantly White","baseline
+
+
+4 weeks
+
+
+8 weeks
+
+
+4 weeks postpartum
+
+
+6 weeks postpartum","0.11538461538461539","Psychological distress","Inventory of Depression and Anxiety Symptoms","Inventory of Depression and Anxiety Symptoms","Perinatal mental illness","peri","Participant","Active control (e.g., education)","Active control","No",45.4,6.3,18,36.6,4.8,7,47.3,7.8,7,41.3,9,4,"None",NA,NA,38.88888889,57.1428571428571,"Some concerns","Some concerns","High","High","Some concerns","High","peri x Website x Active control",0,-0.659943305489825,0.412653741332635,"computed_from_means"
+"38",19,"Griva_2024","Griva_2024_1",2024,"Singapore","Asia","Cluster RCT","Trial report",NA,"Patient and public involvement, co-design, co-production",1,1,0,0,0,0,0,NA,60,1,1,1,0,1,0,0,0,1,0,4,1,"2 advisor",0,1,0,0,0,0,0,0,0,3,1,"N","HED-Start","Group psychoeducation","Non-digital",NA,"PERMA (cultivate positive emotions, inter-and intra-personal resources, and strengths) and motivational interviewing","Multicomponent/Integrated care","Medical Social Workers in the existing workforce of the organization","Health workers / Facility","Group",0,1,147,"60.85 (10.36)","N","34",34,"Chinese 79 (53.7%)
+
+
+Malay 48 (32.7%)
+
+
+Indian and others 20 (13.6%)","Chinese 79 (53.7%)
+
+
+Malay 48 (32.7%)
+
+
+Indian and others 20 (13.6%) x Singapore","Singaporean","Baseline, 12 weeks post-baseline","0.23076920000000001","Depression","Hospital Anxiety and Depression Scale-D","HADS","Depression","dep","Participant","TAU","Control","No",6.28,4.33,97,5.05,4.16,97,4.8,4.16,50,5.1,4.9,50,"Partial eta-squared",0.003,NA,100,100,"Low","Some concerns","Low","Low","High","High","dep x Group psychoeducation x Control",0,-0.0112435710560936,0.0303097083433389,"computed_from_means"
+"39",20,"Griva_2024","Griva_2024_2",2024,"Singapore","Asia","Cluster RCT","Trial report",NA,"Patient and public involvement, co-design, co-production",1,1,0,0,0,0,0,NA,60,1,1,1,0,1,0,0,0,1,0,4,1,"2 advisor",0,1,0,0,0,0,0,0,0,3,1,"N","HED-Start","Group psychoeducation","Non-digital",NA,"PERMA (cultivate positive emotions, inter-and intra-personal resources, and strengths) and motivational interviewing","Multicomponent/Integrated care","Medical Social Workers in the existing workforce of the organization","Health workers / Facility","Group",0,1,147,"60.85 (10.36)","N","34",34,"Chinese 79 (53.7%)
+
+
+Malay 48 (32.7%)
+
+
+Indian and others 20 (13.6%)","Chinese 79 (53.7%)
+
+
+Malay 48 (32.7%)
+
+
+Indian and others 20 (13.6%) x Singapore","Singaporean","Baseline, 12 weeks post-baseline","0.23076920000000001","Anxiety","Hospital Anxiety and Depression Scale-A","HADS","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",5.96,4.76,97,4.79,4.28,97,5.59,4.9,50,4.88,4.56,50,"Partial eta-squared",0.033,NA,100,100,"Low","Some concerns","Low","Low","High","High","anx x Group psychoeducation x Control",0,-0.0204572114634413,0.0303107018114027,"computed_from_means"
+"40",111,"Gu_2024","Gu_2024_1",2024,"China","Asia","RCT","Linked report","Wang, L., Chen, X., Peng, Y., Zhang, K., Ma, J., Xu, L., ... & Gu, C. (2022). Effect of a 4-week internet-delivered mindfulness-based cancer recovery intervention on the symptom burden and quality of life of patients with breast cancer: randomized controlled trial. Journal of medical Internet research, 24(11), e40059.","cross-cultural adaption",1,0,1,1,0,0,0,NA,NA,1,0,1,1,1,1,1,1,0,1,7,1,"1 co-thinker",1,1,1,0,0,0,0,0,0,4,1,"N","iMBCR","Online mindfulness program","Digital",4,"Mindfulness","Third-wave psychotherapies","Therapist","Health workers / Facility","Group",1,1,103,"45.17 (SD = 7.59) in the iMBCR group and 48.37 (SD = 8.05) in the control group","N","100",100,NA,"NR x China",NA,"baseline (T1), postintervention (T2), and 1-month follow-up (T3).","8.3333333333333329E-2","Anxiety","Hospital Anxiety and Depression Scale (HADS-C)","HADS","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","Active control (e.g., education)","Active control","No",8.4,2.94,50,4.74,2.21,50,8.1,2.53,50,7.22,1.71,50,"SMD",-2.78,NA,100,100,"Low","Some concerns","Low","High","Some concerns","High","anx x Online mindfulness program x Active control",0,-1.24550291315905,0.0477563875334383,"computed_from_means"
+"41",112,"Gu_2024","Gu_2024_2",2024,"China","Asia","RCT","Linked report","Wang, L., Chen, X., Peng, Y., Zhang, K., Ma, J., Xu, L., ... & Gu, C. (2022). Effect of a 4-week internet-delivered mindfulness-based cancer recovery intervention on the symptom burden and quality of life of patients with breast cancer: randomized controlled trial. Journal of medical Internet research, 24(11), e40059.","cross-cultural adaption",1,0,1,1,0,0,0,NA,NA,1,0,1,1,1,1,1,1,0,1,7,1,"1 co-thinker",1,1,1,0,0,0,0,0,0,4,1,"N","iMBCR","Online mindfulness program","Digital",4,"Mindfulness","Third-wave psychotherapies","Therapist","Health workers / Facility","Group",1,1,103,"45.17 (SD = 7.59) in the iMBCR group and 48.37 (SD = 8.05) in the control group","N","100",100,NA,"NR x China",NA,"baseline (T1), postintervention (T2), and 1-month follow-up (T3).","8.3333333333333329E-2","Depression","Hospital Anxiety and Depression Scale (HADS-C)","HADS","Depression","dep","Participant","Active control (e.g., education)","Active control","No",7.7,2.76,50,3.2,2.06,50,7.2,2.77,50,5.66,2.64,50,"SMD",-2.96,NA,100,100,"Low","Some concerns","Low","High","Some concerns","High","dep x Online mindfulness program x Active control",0,-1.03095297024057,0.0453143201342393,"computed_from_means"
+"42",21,"Haines_2024","Haines_2024_1",2024,"Australia & New Zealand","Australia & New Zealand","RCT","Linked report","Haines, K. J., Holdsworth, C., Cranwell, K., Skinner, E. H., Holton, S., MacLeod-Smith, B., ... & Maher, L. (2019). Development of a peer support model using experience-based co-design to improve critical care recovery. Critical Care Explorations, 1(3), e0006.","Co-design",1,1,1,0,0,0,1,NA,53,1,1,1,1,1,0,0,0,0,0,4,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,NA,"ICURESOLVE","Peer support group","Non-digital",6,"Experiential empathy, where people are connected by a similar experience or health condition to provide each other with social support that includes both emotional engagement and pragmatic help to improve health outcomes","Family/Peer support","Clinician","Health workers / Facility","Group",0,1,80,"Early model: 60 (18)
+
+
+
+
+
+Later model:
+
+
+60.4 (15.4)","N","Early model: 55% female
+
+
+
+
+
+Later model:
+
+
+50% female",52.5,NA,"NR x Australia & New Zealand",NA,"Baseline, 2 weeks post-discharge (early model), 3-4 weeks post-discharge (late model); then 15-17 weeks for early model and 17-20 weeks post-discharge for late model","0.230769231","Post-traumatic stress disorder","Impact of Event Scale-Revised (IES-R)","Impact of Event Scale-Revised","PTSD","ptsd","Participant","TAU","Control","No",18.4,13.6,17,10.1,12.6,17,25,23.8,23,18.9,18.7,23,"None",NA,NA,100,100,"Low","Some concerns","High","Low","Some concerns","High","ptsd x Peer support group x Control",0,-0.525582343577006,0.105754750279829,"computed_from_means"
+"43",22,"Haines_2024","Haines_2024_2",2024,"Australia & New Zealand","Australia & New Zealand","RCT","Linked report","Haines, K. J., Holdsworth, C., Cranwell, K., Skinner, E. H., Holton, S., MacLeod-Smith, B., ... & Maher, L. (2019). Development of a peer support model using experience-based co-design to improve critical care recovery. Critical Care Explorations, 1(3), e0006.","Co-design",1,1,1,0,0,0,1,NA,53,1,1,1,1,1,0,0,0,0,0,4,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,NA,"ICURESOLVE","Peer support group","Non-digital",6,"Experiential empathy, where people are connected by a similar experience or health condition to provide each other with social support that includes both emotional engagement and pragmatic help to improve health outcomes","Family/Peer support","Clinician","Health workers / Facility","Group",0,1,80,"Early model: 60 (18)
+
+
+
+
+
+Later model:
+
+
+60.4 (15.4)","N","Early model: 55% female
+
+
+
+
+
+Later model:
+
+
+50% female",52.5,NA,"NR x Australia & New Zealand",NA,"Baseline, 2 weeks post-discharge (early model), 3-4 weeks post-discharge (late model); then 15-17 weeks for early model and 17-20 weeks post-discharge for late model","0.230769231","anxiety","Hospital Anxiety and Depression Scale-A","HADS","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",5.6,3.8,17,3.4,2.9,17,6.6,4,23,6.7,5.3,23,"None",NA,NA,100,100,"Low","Some concerns","High","Low","Some concerns","High","anx x Peer support group x Control",0,-0.726801712844697,0.108904799403755,"computed_from_means"
+"44",23,"Haines_2024","Haines_2024_3",2024,"Australia & New Zealand","Australia & New Zealand","RCT","Linked report","Haines, K. J., Holdsworth, C., Cranwell, K., Skinner, E. H., Holton, S., MacLeod-Smith, B., ... & Maher, L. (2019). Development of a peer support model using experience-based co-design to improve critical care recovery. Critical Care Explorations, 1(3), e0006.","Co-design",1,1,1,0,0,0,1,NA,53,1,1,1,1,1,0,0,0,0,0,4,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,NA,"ICURESOLVE","Peer support group","Non-digital",6,"Experiential empathy, where people are connected by a similar experience or health condition to provide each other with social support that includes both emotional engagement and pragmatic help to improve health outcomes","Family/Peer support","Clinician","Health workers / Facility","Group",0,1,80,"Early model: 60 (18)
+
+
+
+
+
+Later model:
+
+
+60.4 (15.4)","N","Early model: 55% female
+
+
+
+
+
+Later model:
+
+
+50% female",52.5,NA,"NR x Australia & New Zealand",NA,"Baseline, 2 weeks post-discharge (early model), 3-4 weeks post-discharge (late model); then 15-17 weeks for early model and 17-20 weeks post-discharge for late model","0.230769231","Depression","Hospital Anxiety and Depression Scale-D","HADS","Depression","dep","Participant","TAU","Control","No",5.4,4.2,17,3.8,3.8,17,5.7,3.9,23,6,3.7,23,"None",NA,NA,100,100,"Low","Some concerns","High","Low","Some concerns","High","dep x Peer support group x Control",0,-0.576161032499646,0.106451309473468,"computed_from_means"
+"45",24,"Halkett_2013","Halkett_2013_2",2013,"Australia & New Zealand","Australia & New Zealand","RCT","Linked report","Halkett, G. K., Schofield, P., O'CONNOR, M., York, D., Jefford, M., Jiwa, M., ... & Aranda, S. (2012). Development and pilot testing of a radiation therapist‐led educational intervention for breast cancer patients prior to commencing radiotherapy. Asia‐Pacific Journal of Clinical Oncology, 8(3), e1-e8.","developed",1,0,1,1,0,0,0,NA,8,0,0,0,0,1,0,1,0,0,0,2,1,NA,0,0,0,0,0,0,0,1,1,1,0,NA,"Radiation therapist-led
+
+
+psycho-educational intervention","Psycho-educational intervention","Non-digital",1,NA,"Family/Peer support","Radiation therapist","Health workers / Facility","Individual",1,1,122,"Intervention: 54.2 (12.22) 
+
+
+UC: 55.1 (12.25)","N","100% female (not actually reported but reasonably assumed)",100,NA,"NR x Australia & New Zealand",NA,"Baseline, prior to treatment planning, first day of treatment","NR / varied","anxiety","Hospital Anxiety and Depression Scale-A","HADS","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",5.54,3.826,64,4.72,4.286,51,4.98,3.668,58,4.18,3.685,51,"Beta",-0.033,NA,89,89,"Some concerns","Some concerns","Low","High","Some concerns","High","anx x Psycho-educational intervention x Control x Time 3",0,0.134091390073754,0.0393038259847643,"computed_from_means"
+"46",25,"Halkett_2013","Halkett_2013_4",2013,"Australia & New Zealand","Australia & New Zealand","RCT","Linked report","Halkett, G. K., Schofield, P., O'CONNOR, M., York, D., Jefford, M., Jiwa, M., ... & Aranda, S. (2012). Development and pilot testing of a radiation therapist‐led educational intervention for breast cancer patients prior to commencing radiotherapy. Asia‐Pacific Journal of Clinical Oncology, 8(3), e1-e8.","developed",1,0,1,1,0,0,0,NA,8,0,0,0,0,1,0,1,0,0,0,2,1,NA,0,0,0,0,0,0,0,1,1,1,0,NA,"Radiation therapist-led
+
+
+psycho-educational intervention","Psycho-educational intervention","Non-digital",1,NA,"Family/Peer support","Radiation therapist","Health workers / Facility","Individual",1,1,122,"Intervention: 54.2 (12.22) 
+
+
+UC: 55.1 (12.25)","N","100% female (not actually reported but reasonably assumed)",100,NA,"NR x Australia & New Zealand",NA,"Baseline, prior to treatment planning, first day of treatment","NR / varied","depression","Hospital Anxiety and Depression Scale-D","HADS","Depression","dep","Participant","TAU","Control","No",4.12,3.195,64,3.35,3.23,51,4.19,3.725,58,3.42,3.208,51,"Beta",-0.085,NA,89,89,"Some concerns","Some concerns","Low","High","Some concerns","High","dep x Psycho-educational intervention x Control x Time 3",0,-0.0215821864616642,0.0392179695626101,"computed_from_means"
+"47",1,"Hammarberg_2022","Hammarberg_2022_1",2022,"Sweden","Europe","Cluster RCT","Linked report","Björkelund C, Svenningsson I, Hange D, Udo C, Petersson EL, Ariai N, et al. Clinical effectiveness of care managers in collaborative care for patients with depression in Swedish primary health care: a pragmatic cluster randomized controlled trial. BMC Family Practice. 2018;19(1):28","Co-development; cooperation",1,0,1,1,0,0,0,NA,NA,NA,0,0,0,0,0,0,1,0,0,1,0,"1 co-thinker",0,0,0,0,0,0,0,0,0,0,0,"N","PRIM-CARE","Nurse care-manager program","Non-digital",12,"Collaborative care","Multicomponent/Integrated care","Nurse at primary care centre","Health workers / Facility","Individual",1,1,376,"Intervention: 40.8 (15.0) 
+
+
+Control: 41.6 (15.4)","N","Intervention: 
+
+
+68.2
+
+
+
+
+
+Control:
+
+
+74.5",71.35,"Intervention: 169 born inside Nordic country, 23 born outside Nordic country
+
+
+Control: 157 born inside Nordic country, 27 born outside Nordic country","Intervention: 169 born inside Nordic country, 23 born outside Nordic country
+
+
+Control: 157 born inside Nordic country, 27 born outside Nordic country  x Sweden","Predominantly White","Baseline, 6 months, 12 months, 24 months","2","Depression","Montgomery-Asberg Depression Rating Scale - Self-assessment (MADRS-S)","Montgomery-Asberg Depression Rating Scale","Depression","dep","Participant","TAU","Control","No",20.8,7.2,192,20.1,7.1,121,22,7.1,184,21.6,6.9,127,"None",NA,NA,63.02083333,69.0217391304348,"Low","Low","High","Some concerns","Some concerns","High","dep x Nurse care-manager program x Control",0,-0.213684285005897,0.0162305369725829,"computed_from_means"
+"48",26,"Hassouneh_2013","Hassouneh_2013_1",2013,"USA","North America","RCT","Linked report","Hassouneh, D., Alcala‐Moss, A., & McNeff, E. (2011). Practical strategies for promoting full inclusion of individuals with disabilities in community‐based participatory intervention research. Research in nursing & health, 34(3), 253-265.","Community-based participatory research design (CBPR)",1,0,0,1,1,0,0,NA,NA,1,0,1,0,1,0,0,1,0,0,3,1,"3 partner",0,1,1,0,0,0,0,1,1,4,1,NA,"Healing Pathways","Strengths-based cognitive behavioural intervention","Non-digital",14,"Mental health theories and peer empowerment approaches","Multicomponent/Integrated care","Peer facilitators","Community-based / peer facilitator","Group",1,1,80,"Intervention: 51.59 (10.18)
+
+
+Control: 52.09 (10.90)","N","100",100,"Overall sample:
+
+
+1% Asian, 3% Hispanic, 3% Black, 3% Native American, 4% unknown, 9% multiracial, 76% White","Overall sample:
+
+
+1% Asian, 3% Hispanic, 3% Black, 3% Native American, 4% unknown, 9% multiracial, 76% White x USA","Predominantly White","Prestest, posttest, 6-week follow-up, 3-month follow-up","0.230769231","Depressive symptoms","Center for Epidemiologic Depression Scale (CES-D)","Center for Epidemiologic Depression Scale (CES-D)","Depression","dep","Participant","Waitlist control","Control","No",1.71,0.52,44,0.99,0.54,41,1.37,0.5,36,1.35,0.56,30,"Partial eta-squared",0.101,NA,95,67,"Some concerns","Some concerns","High","High","Some concerns","High","dep x Strengths-based cognitive behavioural intervention x Control",0,-0.649177420094181,0.060691403452393,"computed_from_means"
+"49",61,"Hauffman_2020","Hauffman_2020_1",2020,"Sweden","Europe","RCT","Linked report","Hauffman A, Alfonsson S, Mattsson S et al. The development of a nurse‐led internet‐based learning and self‐care program for cancer patients with symptoms of anxiety and depression—a part of U‐CARE. Cancer Nurs. 2017;40:E9‐E16","co-create",1,0,1,0,0,0,0,NA,39,1,0,0,0,1,1,1,0,0,0,3,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,3,1,"N","iCAN-DO","website","Digital",43,"CBT","Cognitive-behavioural therapy","self-guided","Self-guided","Individual",0,1,245,"57.15 (10.6)","N","71",71,NA,"NR x Sweden",NA,"baseline 
+
+
+1 month
+
+
+four months
+
+
+seven months 
+
+
+ten months","0.83333333333333337","Anxiety","HADS","HADS","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",9.2,3,124,8.2,3.9,61,10.2,3.1,121,9.5,4.1,80,"None",NA,NA,49.19354839,66.1157024793388,"Low","Low","Low","Some concerns","Some concerns","Some concerns","anx x website x Control",0,-0.322043798398797,0.0292612164104938,"computed_from_means"
+"50",62,"Hauffman_2020","Hauffman_2020_2",2020,"Sweden","Europe","RCT","Linked report","Hauffman A, Alfonsson S, Mattsson S et al. The development of a nurse‐led internet‐based learning and self‐care program for cancer patients with symptoms of anxiety and depression—a part of U‐CARE. Cancer Nurs. 2017;40:E9‐E16","co-create",1,0,1,0,0,0,0,NA,39,1,0,0,0,1,1,1,0,0,0,3,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,3,1,"N","iCAN-DO","website","Digital",43,"CBT","Cognitive-behavioural therapy","self-guided","Self-guided","Individual",0,1,245,"57.15 (10.6)","N","71",71,NA,"NR x Sweden",NA,"baseline 
+
+
+1 month
+
+
+four months
+
+
+seven months 
+
+
+ten months","0.83333333333333337","Depression","HADS","HADS","Depression","dep","Participant","TAU","Control","No",8,3.1,124,6.2,3.6,61,7.9,3.7,121,7.3,4.4,80,"None",NA,NA,49.19354839,66.1157024793388,"Low","Low","Low","Some concerns","Some concerns","Some concerns","dep x website x Control",0,-0.2685455175042,0.029149175583843,"computed_from_means"
+"51",27,"Hood_2018","Hood_2018_1",2018,"USA","North America","RCT","Trial report",NA,"Working group",1,0,1,1,1,0,0,NA,41,1,0,0,0,0,0,0,1,0,0,1,0,"1 co-thinker",0,0,0,0,0,0,0,0,0,0,0,NA,"Supporting Teens Problem Solving (STePS)","Distress and depression prevention program","Non-digital",31.5,"Preventing depression and re-
+
+
+duces distress by promoting resilience,
+
+
+which consists of the following four
+
+
+key constructs: a sense of hopefulness,
+
+
+an optimistic explanatory style, effec-
+
+
+tive coping strategies, and positive
+
+
+problem-solving skills","Multicomponent/Integrated care","Clinician","Health workers / Facility","Group",1,1,264,"15.74 (1.09)","Y","60",60,"White, non-Hispanic 173 (65.5%)
+
+
+African American 38 (14.4%)
+
+
+Hispanic 29 (11.0%)
+
+
+Asian or Pacific Islander 6 (2.3%)
+
+
+Native American or Alaska Native 3 (1.1%)
+
+
+Reported as “Other” 15 (5.7%)","White, non-Hispanic 173 (65.5%)
+
+
+African American 38 (14.4%)
+
+
+Hispanic 29 (11.0%)
+
+
+Asian or Pacific Islander 6 (2.3%)
+
+
+Native American or Alaska Native 3 (1.1%)
+
+
+Reported as “Other” 15 (5.7%) x USA","Predominantly White","Baseline, and 4.5, 8, 12, and
+
+
+16 months","1.2306999999999999","Diabetes distress","Problem Areas in Diabetes–Teen (PAID-T)","Problem Areas in Diabetes - Teen","Chronic health distress","health","Participant","Active control (e.g., education)","Active control","No",72.1,28.3,133,62.8,26.5,122,74.2,25,131,68.7,27.6,120,"None",NA,NA,95,67,"Some concerns","Some concerns","Low","Some concerns","Some concerns","Some concerns","health x Distress and depression prevention program x Active control",1,-0.217424061676681,0.0166277265923211,"computed_from_means"
+"52",28,"Hood_2018","Hood_2018_2",2018,"USA","North America","RCT","Trial report",NA,"Working group",1,0,1,1,1,0,0,NA,41,1,0,0,0,0,0,0,1,0,0,1,0,"1 co-thinker",0,0,0,0,0,0,0,0,0,0,0,NA,"Supporting Teens Problem Solving (STePS)","Distress and depression prevention program","Non-digital",31.5,"Preventing depression and re-
+
+
+duces distress by promoting resilience,
+
+
+which consists of the following four
+
+
+key constructs: a sense of hopefulness,
+
+
+an optimistic explanatory style, effec-
+
+
+tive coping strategies, and positive
+
+
+problem-solving skills","Multicomponent/Integrated care","Clinician","Health workers / Facility","Group",1,1,264,"15.74 (1.09)","Y","60",60,"White, non-Hispanic 173 (65.5%)
+
+
+African American 38 (14.4%)
+
+
+Hispanic 29 (11.0%)
+
+
+Asian or Pacific Islander 6 (2.3%)
+
+
+Native American or Alaska Native 3 (1.1%)
+
+
+Reported as “Other” 15 (5.7%)","White, non-Hispanic 173 (65.5%)
+
+
+African American 38 (14.4%)
+
+
+Hispanic 29 (11.0%)
+
+
+Asian or Pacific Islander 6 (2.3%)
+
+
+Native American or Alaska Native 3 (1.1%)
+
+
+Reported as “Other” 15 (5.7%) x USA","Predominantly White","Baseline, and 4.5, 8, 12, and
+
+
+16 months","1.2306999999999999","Depressive symptoms","Children's depression inventory","Children's depression inventory","Depression","dep","Participant","Active control (e.g., education)","Active control","No",7.6,6.1,133,8.5,8.5,122,7.9,6.3,131,8.5,8,120,"None",NA,NA,95,67,"Some concerns","Some concerns","Low","Some concerns","Some concerns","Some concerns","dep x Distress and depression prevention program x Active control",1,0,0.0165300546448087,"computed_from_means"
+"53",113,"Ilie_2023","Ilie_2023_2",2023,"Canada","North America","RCT","Trial report",NA,"""extensive input from patients and providers""",1,0,1,1,0,0,1,"Administrators, patient spouses",60,1,0,0,1,0,0,0,0,0,0,1,1,"1 co-thinker",1,1,0,0,0,0,0,0,0,3,1,"N","Prostate Cancer Patient Empowerment Program (PC-PEP)","Email with videos","Digital",26,"Lifestyle psychiatry","Lifestyle/behaviour change","Self","Self-guided","Individual",1,1,140,"Intervention: 66 (60–70); Control: 68 (61–72). [This is all that's reported]","N","0",0,"94.4% White","94.4% White x Canada","Predominantly White","baseline, 6 mo, and 12 mo","0.5","Nonspecific psychological distress and need for clinical treatment sum scores","K10","K10","General mental illness and psychological distress","distress","Participant","Waitlist control","Control","No",15.36,5.16,66,14.53,4.92,66,15.36,5.16,62,17.42,9.55,62,"Adjusted Odds Ratio",-3,NA,100,100,"Low","Some concerns","Low","Some concerns","Some concerns","Some concerns","distress x Email with videos x Control",0,-0.38170993593857,0.0318496977033071,"computed_from_means"
+"54",114,"Ilie_2023","Ilie_2023_3",2023,"Canada","North America","RCT","Trial report",NA,"""extensive input from patients and providers""",1,0,1,1,0,0,1,"Administrators, patient spouses",60,1,0,0,1,0,0,0,0,0,0,1,1,"1 co-thinker",1,1,0,0,0,0,0,0,0,3,1,"N","Prostate Cancer Patient Empowerment Program (PC-PEP)","Email with videos","Digital",26,"Lifestyle psychiatry","Lifestyle/behaviour change","Self","Self-guided","Individual",1,1,140,"Intervention: 66 (60–70); Control: 68 (61–72). [This is all that's reported]","N","0",0,"94.4% White","94.4% White x Canada","Predominantly White","baseline, 6 mo, and 12 mo","0.5","Depression","K10","K10","Depression","dep","Participant","Waitlist control","Control","No",NA,NA,66,NA,NA,66,NA,NA,62,NA,NA,62,"Adjusted Odds Ratio",-1.9,-0.5447,100,100,"Low","Some concerns","Low","Some concerns","Some concerns","Some concerns","dep x Email with videos x Control",0,-0.541450213776574,0.0324257362142621,"manual_conversion"
+"55",115,"Ilie_2023","Ilie_2023_4",2023,"Canada","North America","RCT","Trial report",NA,"""extensive input from patients and providers""",1,0,1,1,0,0,1,"Administrators, patient spouses",60,1,0,0,1,0,0,0,0,0,0,1,1,"1 co-thinker",1,1,0,0,0,0,0,0,0,3,1,"N","Prostate Cancer Patient Empowerment Program (PC-PEP)","Email with videos","Digital",26,"Lifestyle psychiatry","Lifestyle/behaviour change","Self","Self-guided","Individual",1,1,140,"Intervention: 66 (60–70); Control: 68 (61–72). [This is all that's reported]","N","0",0,"94.4% White","94.4% White x Canada","Predominantly White","baseline, 6 mo, and 12 mo","0.5","Anxiety","K10","K10","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","Waitlist control","Control","No",NA,NA,66,NA,NA,66,NA,NA,62,NA,NA,62,"Adjusted Odds Ratio",-1.1,-0.34,100,100,"Low","Some concerns","Low","Some concerns","Some concerns","Some concerns","anx x Email with videos x Control",0,-0.337971493820516,0.0317267377636237,"manual_conversion"
+"56",29,"Johnson_2015","Johnson_2015_1",2015,"Australia & New Zealand","Australia & New Zealand","RCT","Trial report",NA,"interviews with stakeholder groups",1,0,1,0,0,0,0,NA,NA,NA,1,0,0,0,0,0,0,0,0,1,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,NA,"Shared care model","Shared care model","Non-digital",NA,NA,"Multicomponent/Integrated care","Project coordinator and primary  care physician","Health workers / Facility","Individual",0,1,100,"Overall: 54.7 (range = 28-77)","N","86",86,NA,"NR x Australia & New Zealand",NA,"Baseline, mid-study, upon completion of treatment","NR / varied","Anxiety","Hospital Anxiety and Depression Scale - Anxiety","HADS","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",8.05,4.83,52,5.49,3.22,47,7.91,6.737339,47,5.24,4.328556,41,"None",NA,NA,90.38461538,87.2340425531915,"Low","Some concerns","Some concerns","Some concerns","High","High","anx x Shared care model x Control",0,0.0656229408836737,0.045691307660587,"computed_from_means"
+"57",30,"Johnson_2015","Johnson_2015_2",2015,"Australia & New Zealand","Australia & New Zealand","RCT","Trial report",NA,"interviews with stakeholder groups",1,0,1,0,0,0,0,NA,NA,NA,1,0,0,0,0,0,0,0,0,1,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,NA,"Shared care model","Shared care model","Non-digital",NA,NA,"Multicomponent/Integrated care","Project coordinator and primary  care physician","Health workers / Facility","Individual",0,1,100,"Overall: 54.7 (range = 28-77)","N","86",86,NA,"NR x Australia & New Zealand",NA,"Baseline, mid-study, upon completion of treatment","NR / varied","Depression","Hospital Anxiety and Depression Scale - Depression","HADS","Depression","dep","Participant","TAU","Control","No",4.09,2.78,52,4.04,2.69,47,3.66,3.88096,47,4.72,4.828984,41,"None",NA,NA,90.38461538,87.2340425531915,"Low","Some concerns","Some concerns","Some concerns","High","High","dep x Shared care model x Control",0,-0.175706855813648,0.0458422538470058,"computed_from_means"
+"58",31,"Karasz_2015","Karasz_2015_1",2015,"USA","North America","RCT","Trial report",NA,"academic– community partnership",1,0,1,1,1,0,0,NA,20,1,1,1,1,1,0,0,1,0,0,5,1,"2 advisor",0,1,1,0,0,0,0,0,0,3,1,NA,"The Action to Improve Self-esteem and Health through Asset
+
+
+building (ASHA)","Asset-building mental health intervention","Non-digital",26,NA,"Other","Peer health worker","Community-based / peer facilitator","Group",1,0,66,"Intervention: 40.4 (6.41)
+
+
+Control: 42.10 (2.49)","N","100",100,"Intervention for Bangladeshi / South Asian migrant women, so assumed 100% South Asian ethnicity. Primarily speaks Bengali at home:
+
+
+Intervention: 16 (50%) 
+
+
+Control: 8 (38.10%)","Intervention for Bangladeshi / South Asian migrant women, so assumed 100% South Asian ethnicity. Primarily speaks Bengali at home:
+
+
+Intervention: 16 (50%) 
+
+
+Control: 8 (38.10%) x USA","South Asians","Baseline, 26 weeks","0.5","Depressive symptoms","Patient Health Questionnaire–9 (PHQ–9)","PHQ-9","Depression","dep","Interviewer / Researcher","Waitlist control","Control","No",9.9,NA,NA,4.26,NA,32,10.1,NA,NA,7.95,NA,21,"None",NA,-0.6745,80,80,"Some concerns","Some concerns","Some concerns","Some concerns","Some concerns","Some concerns","dep x Asset-building mental health intervention x Control",0,-0.664523800835984,0.0830350087688354,"manual_conversion"
+"59",32,"Karasz_2015","Karasz_2015_2",2015,"USA","North America","RCT","Trial report",NA,"academic– community partnership",1,0,1,1,1,0,0,NA,20,1,1,1,1,1,0,0,1,0,0,5,1,"2 advisor",0,1,1,0,0,0,0,0,0,3,1,NA,"The Action to Improve Self-esteem and Health through Asset
+
+
+building (ASHA)","Asset-building mental health intervention","Non-digital",26,NA,"Other","Peer health worker","Community-based / peer facilitator","Group",1,0,66,"Intervention: 40.4 (6.41)
+
+
+Control: 42.10 (2.49)","N","100",100,"Intervention for Bangladeshi / South Asian migrant women, so assumed 100% South Asian ethnicity. Primarily speaks Bengali at home:
+
+
+Intervention: 16 (50%) 
+
+
+Control: 8 (38.10%)","Intervention for Bangladeshi / South Asian migrant women, so assumed 100% South Asian ethnicity. Primarily speaks Bengali at home:
+
+
+Intervention: 16 (50%) 
+
+
+Control: 8 (38.10%) x USA","South Asians","Baseline, 26 weeks","0.5","Indigenous distress","The Tension Scale","The Tension Scale","Cultural specific distress","distress-culture","Interviewer / Researcher","Waitlist control","Control","No",42.9,NA,NA,34.7,NA,32,38.8,NA,NA,45.1,NA,21,"None",NA,-0.8241,80,80,"Some concerns","Some concerns","Some concerns","Some concerns","Some concerns","Some concerns","distress-culture x Asset-building mental health intervention x Control",0,-0.811911140502498,0.0850879127140671,"manual_conversion"
+"60",33,"Karasz_2021","Karasz_2021_1",2021,"Bangladesh","Asia","RCT","Linked report","Karasz, A., Raghavan, S., Patel, V., Zaman, M., Akhter, L., & Kabita, M. (2015). ASHA: Using participatory methods to develop an asset-building mental health intervention for Bangladeshi immigrant women. Progress in community health partnerships: Research, Education, and Action, 9(4), 501-512.","academic– community partnership",1,0,1,1,1,0,0,NA,20,1,1,1,1,1,0,0,1,0,0,5,1,"2 advisor",0,1,1,0,0,0,0,0,0,3,1,NA,"The Action to Improve Self-esteem and Health through Asset
+
+
+building (ASHA)","Asset-building mental health intervention","Non-digital",28,NA,"Other","Peer health worker","Community-based / peer facilitator","Group",1,0,48,"Intervention: 26.0 (4.9)
+
+
+Control: 26.1 (4.4)","N","100",100,"Bangladeshi","Bangladeshi x Bangladesh","Bangladeshi","Baseline, 12 months",NA,"Depressive symptoms","Patient Health Questionnaire–9 (PHQ–9)","PHQ-9","Depression","dep","Interviewer / Researcher","No treatment","Control","No",14.5,2.5,24,5.5,2.8,24,14.5,3.6,24,14.9,2.8,24,"Beta",-0.8,NA,100,100,"Some concerns","Some concerns","Low","High","Some concerns","High","dep x Asset-building mental health intervention x Control",0,-3.30205737162156,0.196912321723753,"computed_from_means"
+"61",34,"Karasz_2021","Karasz_2021_2",2021,"Bangladesh","Asia","RCT","Linked report","Karasz, A., Raghavan, S., Patel, V., Zaman, M., Akhter, L., & Kabita, M. (2015). ASHA: Using participatory methods to develop an asset-building mental health intervention for Bangladeshi immigrant women. Progress in community health partnerships: Research, Education, and Action, 9(4), 501-512.","academic– community partnership",1,0,1,1,1,0,0,NA,20,1,1,1,1,1,0,0,1,0,0,5,1,"2 advisor",0,1,1,0,0,0,0,0,0,3,1,NA,"The Action to Improve Self-esteem and Health through Asset
+
+
+building (ASHA)","Asset-building mental health intervention","Non-digital",28,NA,"Other","Peer health worker","Community-based / peer facilitator","Group",1,0,48,"Intervention: 26.0 (4.9)
+
+
+Control: 26.1 (4.4)","N","100",100,"Bangladeshi","Bangladeshi x Bangladesh","Bangladeshi","Baseline, 12 months",NA,"Cultural expressions of distress","The Tension Scale","The Tension Scale","Cultural specific distress","distress-culture","Interviewer / Researcher","No treatment","Control","No",55,6.7,24,32.9,4.9,24,55.4,6.8,24,50,7.2,24,"Beta",-0.7,NA,100,100,"Some concerns","Some concerns","Low","High","Some concerns","High","distress-culture x Asset-building mental health intervention x Control",0,-2.73116606749563,0.161034042585829,"computed_from_means"
+"62",63,"Kendrick_2024","Kendrick_2024_1",2024,"UK","Europe","Cluster RCT","Linked report","Bowers  HM﻿, Kendrick  T﻿, Glowacka  M﻿,  et al.  Supporting antidepressant discontinuation: the development and optimisation of a digital intervention for patients in UK primary care using a theory, evidence and person-based approach. ﻿  BMJ Open. 2020;10(3):e032312. doi:10.1136/bmjopen-2019-032312
+
+
+Bowers, H., Kendrick, T., van Ginneken, N., Glowacka, M., Williams, S., Leydon, G. M., ... & Geraghty, A. W. (2021). A digital intervention for primary care practitioners to support antidepressant discontinuation (advisor for health professionals): development study. Journal of medical Internet research, 23(7), e25537.
+
+
+
+
+
+
+
+
+Bowers  H﻿, Kendrick  T﻿, van Ginneken  N﻿,  et al.  A digital intervention for primary care practitioners to support antidepressant discontinuation (Advisor for Health Professionals): development study. ﻿  J Med Internet Res. 2021;23(7):e25537. doi:10.2196/25537","person-based approach",1,0,1,0,0,0,0,NA,72,1,1,0,1,1,0,1,0,0,0,4,1,"1 co-thinker",0,1,0,0,0,0,1,0,1,4,1,"N","Advisor / ADvisor for Health Porfessionals","website","Digital",26,"CBT","Cognitive-behavioural therapy","self-guided","Self-guided","Individual",0,1,325,"54.0 (14.9)","N","68.599999999999994",68.6,"98.1% White","98.1% White x UK","Predominantly White","baseline
+
+
+3 month follow up
+
+
+6 month follow up
+
+
+9 month follow up 
+
+
+12 month follow up","1","Depression","PHQ-9 Scale","PHQ-9","Depression","dep","Participant","TAU+","Active control","No",4.2,3.6,145,4.2,4.2,132,4.3,3.2,129,4.8,4.7,108,"SMD",-0.7,NA,91.03448276,83.7209302325581,"Low","Some concerns","Some concerns","Some concerns","Low","Some concerns","dep x website x Active control",0,-0.13495877257126,0.0168729623981292,"computed_from_means"
+"63",64,"Kendrick_2024","Kendrick_2024_2",2024,"UK","Europe","Cluster RCT","Linked report","Bowers  HM﻿, Kendrick  T﻿, Glowacka  M﻿,  et al.  Supporting antidepressant discontinuation: the development and optimisation of a digital intervention for patients in UK primary care using a theory, evidence and person-based approach. ﻿  BMJ Open. 2020;10(3):e032312. doi:10.1136/bmjopen-2019-032312
+
+
+Bowers, H., Kendrick, T., van Ginneken, N., Glowacka, M., Williams, S., Leydon, G. M., ... & Geraghty, A. W. (2021). A digital intervention for primary care practitioners to support antidepressant discontinuation (advisor for health professionals): development study. Journal of medical Internet research, 23(7), e25537.
+
+
+
+
+
+
+
+
+Bowers  H﻿, Kendrick  T﻿, van Ginneken  N﻿,  et al.  A digital intervention for primary care practitioners to support antidepressant discontinuation (Advisor for Health Professionals): development study. ﻿  J Med Internet Res. 2021;23(7):e25537. doi:10.2196/25537","person-based approach",1,0,1,0,0,0,0,NA,72,1,1,0,1,1,0,1,0,0,0,4,1,"1 co-thinker",0,1,0,0,0,0,1,0,1,4,1,"N","Advisor / ADvisor for Health Porfessionals","website","Digital",26,"CBT","Cognitive-behavioural therapy","self-guided","Self-guided","Individual",0,1,325,"54.0 (14.9)","N","68.599999999999994",68.6,"98.1% White","98.1% White x UK","Predominantly White","baseline
+
+
+3 month follow up
+
+
+6 month follow up
+
+
+9 month follow up 
+
+
+12 month follow up","1","Anxiety","GAD-7","GAD-7","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU+","Active control","No",3.2,2.8,145,3.4,3.9,132,3.4,3.4,129,3.9,3.8,108,"SMD",0.2,NA,91.03448276,83.7209302325581,"Low","Some concerns","Some concerns","Some concerns","Low","Some concerns","anx x website x Active control",0,-0.129280288729645,0.0168698364038794,"computed_from_means"
+"64",65,"Kondylakis_2025","Kondylakis_2025_1",2025,"Spain & Italy","Europe","RCT","Linked report","Kondylakis H, Giglioli IAC, Katehakis DG, Aldemir H, Zikas P, Papagiannakis G, Hors-Fraile S, González-Sanz PL, Apostolakis KC, Stephanidis C, Núñez-Benjumea FJ, Baños-Rivera RM, Fernandez-Luque L, Kouroubali A. A digital health intervention for stress and anxiety relief in perioperative care: protocol for a feasibility randomized controlled trial. JMIR Res Protoc. 2022;11(11):e38536. doi: 10.2196/38536.
+
+
+
+
+
+Kouroubali A, Kondylakis H, Koumakis L, Papagiannakis G, Zikas P, Katehakis DG. iSupport: building a resilience support tool for improving the health condition of the patient during the care path. Stud Health Technol Inform. 2019;261:253–258 (text requested)","""involving end users""",1,0,1,0,0,0,0,NA,NA,1,0,1,0,1,0,0,0,0,0,2,1,"1 co-thinker",0,0,0,0,0,0,0,0,0,0,0,"N","CARINAE DH","Multimodal (app, website, VR headset)","Digital",2,"Health behaviour change theories (not specified)","Lifestyle/behaviour change","Self-guided","Self-guided","Individual",1,1,50,"intervention - 45.38(26.2)
+
+
+control - 56.66(27)","N","36",36,NA,"x Spain & Italy",NA,"initial visit
+
+
+hospital
+
+
+hospital discharge
+
+
+14 days post surgery","3.8461538461538464E-2","Anxiety","Hopsital Anxiety and Depression (HADS)","HADS","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",6.7,4.5,23,4.22,3.19,18,6.55,3.38,27,5,3.46,21,"None",NA,NA,78.26086957,77.7777777777778,"Some concerns","Some concerns","Low","Some concerns","Low","Some concerns","anx x Multimodal (app, website, VR headset) x Control",0,-0.228853440885045,0.103846063397743,"computed_from_means"
+"65",66,"Kondylakis_2025","Kondylakis_2025_2",2025,"Spain & Italy","Europe","RCT","Linked report","Kondylakis H, Giglioli IAC, Katehakis DG, Aldemir H, Zikas P, Papagiannakis G, Hors-Fraile S, González-Sanz PL, Apostolakis KC, Stephanidis C, Núñez-Benjumea FJ, Baños-Rivera RM, Fernandez-Luque L, Kouroubali A. A digital health intervention for stress and anxiety relief in perioperative care: protocol for a feasibility randomized controlled trial. JMIR Res Protoc. 2022;11(11):e38536. doi: 10.2196/38536.
+
+
+
+
+
+Kouroubali A, Kondylakis H, Koumakis L, Papagiannakis G, Zikas P, Katehakis DG. iSupport: building a resilience support tool for improving the health condition of the patient during the care path. Stud Health Technol Inform. 2019;261:253–258 (text requested)","""involving end users""",1,0,1,0,0,0,0,NA,NA,1,0,1,0,1,0,0,0,0,0,2,1,"1 co-thinker",0,0,0,0,0,0,0,0,0,0,0,"N","CARINAE DH","Multimodal (app, website, VR headset)","Digital",2,"Health behaviour change theories (not specified)","Lifestyle/behaviour change","Self-guided","Self-guided","Individual",1,1,50,"intervention - 45.38(26.2)
+
+
+control - 56.66(27)","N","36",36,NA,"x Spain & Italy",NA,"initial visit
+
+
+hospital
+
+
+hospital discharge
+
+
+14 days post surgery","3.8461538461538464E-2","Depression","Hopsital Anxiety and Depression (HADS)","HADS","Depression","dep","Participant","TAU","Control","No",5.16,4.59,23,4.44,3.73,18,5.2,4.86,27,4.57,3.12,21,"None",NA,NA,78.26086957,77.7777777777778,"Some concerns","Some concerns","Low","Some concerns","Low","Some concerns","dep x Multimodal (app, website, VR headset) x Control",0,-0.0373023337978789,0.103192442458023,"computed_from_means"
+"66",67,"Lawrence_2024","Lawrence_2024_1",2024,"Canada","North America","RCT","Linked report","Lackie ME, Parrilla JS, Lavery BM, Kennedy AL, Ryan D, Shulman B, Brotto LA (2021) Digital Health needs of women with Postpartum Depression: Focus Group Study. J Med Internet Res 23(1):18934.
+
+
+
+
+
+Siddhpuria S, Breau G, Lackie ME, Lavery BM, Ryan D, Shulman B, Kennedy AL, Brotto LA (2022) Women’s preferences and design recommendations for a Postpartum Depression psychoeducation intervention: user involvement study. JMIR Formative Res 6(6):e33411. 10.2196","co-create",1,0,1,1,1,0,0,NA,40,1,0,1,0,1,0,1,0,0,0,3,1,"2 advisor",0,1,0,0,0,0,0,0,0,3,1,"N","PostpartumCare.ca","website","Digital",4,"Psychoeducation","Family/Peer support","Self-guided","Self-guided","Individual",1,0,103,"32.91 (5.13)","N","100",100,"White 64.1%","White 64.1% x Canada","Predominantly White","Baseline
+
+
+after 4-week intervention/waitlist control period
+
+
+After 2 week follow-up","0.11538461538461539","Perinatal Depression","Edinburgh Postnatal Depression Scale (EPDS)","EPDS","Perinatal mental illness","peri","Participant","Waitlist control","Control","No",13.88,4.86,52,10.91,4.59,45,14.54,4.37,51,13.34,5.44,47,"Partial eta-squared",NA,NA,86.53846154,92.156862745098,"Low","Low","Some concerns","Some concerns","Low","Some concerns","peri x website x Control x dep",0,-0.477886436219443,0.0447399888686559,"computed_from_means"
+"67",68,"Lawrence_2024","Lawrence_2024_2",2024,"Canada","North America","RCT","Linked report","Lackie ME, Parrilla JS, Lavery BM, Kennedy AL, Ryan D, Shulman B, Brotto LA (2021) Digital Health needs of women with Postpartum Depression: Focus Group Study. J Med Internet Res 23(1):18934.
+
+
+
+
+
+Siddhpuria S, Breau G, Lackie ME, Lavery BM, Ryan D, Shulman B, Kennedy AL, Brotto LA (2022) Women’s preferences and design recommendations for a Postpartum Depression psychoeducation intervention: user involvement study. JMIR Formative Res 6(6):e33411. 10.2196","co-create",1,0,1,1,1,0,0,NA,40,1,0,1,0,1,0,1,0,0,0,3,1,"2 advisor",0,1,0,0,0,0,0,0,0,3,1,"N","PostpartumCare.ca","website","Digital",4,"Psychoeducation","Family/Peer support","Self-guided","Self-guided","Individual",1,0,103,"32.91 (5.13)","N","100",100,"White 64.1%","White 64.1% x Canada","Predominantly White","Baseline
+
+
+after 4-week intervention/waitlist control period
+
+
+After 2 week follow-up","0.11538461538461539","Perinatal Anxiety","Perinatal Anxiety Screening Scale (PASS)","Perinatal Anxiety Screening Scale","Perinatal mental illness","peri","Participant","Waitlist control","Control","No",40.43,13.81,52,32.57,14.08,45,46.74,15.78,51,41.08,16.52,47,"Partial eta-squared",NA,NA,86.53846154,92.156862745098,"Low","Low","Some concerns","Some concerns","Low","Some concerns","peri x website x Control x anx",0,-0.548848297751401,0.0451359617383412,"computed_from_means"
+"68",69,"MacKinnon_2022","MacKinnon_2022_1",2022,"Canada","North America","RCT","Trial report",NA,"co-develop",1,0,0,0,0,0,0,NA,10,1,0,0,1,1,0,0,0,0,0,2,1,"2 advisor",0,0,1,0,0,0,0,0,0,1,1,"N","Building Emotional Awareness & Mental Health (BEAM)","mobile app, telehealth, phone & email communication","Digital",10,"CBT","Multicomponent/Integrated care","Therapist and self-guided","Self-guided +","Mixed",1,0,65,"33.84 (5.34)","N","100",100,"European Canadian 70.8%","European Canadian 70.8% x Canada","Predominantly White","T1 = pre-intervention assessment; T2 = post-intervention assessment","0.19230769230769232","Depression","Patient Health Questionnaire (PHQ-9)","PHQ-9","Depression","dep","Participant","TAU","Control","No",16.27,4.27,33,NA,NA,33,15.69,3.8,32,NA,NA,32,"SMD",0.47,-0.47,100,100,"Low","Some concerns","Some concerns","Some concerns","Low","Some concerns","dep x mobile app, telehealth, phone & email communication x Control",0,-0.464378726749191,0.0632118580096241,"manual_conversion"
+"69",70,"MacKinnon_2022","MacKinnon_2022_2",2022,"Canada","North America","RCT","Trial report",NA,"co-develop",1,0,0,0,0,0,0,NA,10,1,0,0,1,1,0,0,0,0,0,2,1,"2 advisor",0,0,1,0,0,0,0,0,0,1,1,"N","Building Emotional Awareness & Mental Health (BEAM)","mobile app, telehealth, phone & email communication","Digital",10,"CBT","Multicomponent/Integrated care","Therapist and self-guided","Self-guided +","Mixed",1,0,65,"33.84 (5.34)","N","100",100,"European Canadian 70.8%","European Canadian 70.8% x Canada","Predominantly White","T1 = pre-intervention assessment; T2 = post-intervention assessment","0.19230769230769232","Anxiety","GAD-7","GAD-7","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",14.4,4.55,33,NA,NA,33,13.34,3.8,32,NA,NA,32,"Unstandardized beta",NA,-0.5378493,100,100,"Low","Some concerns","Some concerns","Some concerns","Low","Some concerns","anx x mobile app, telehealth, phone & email communication x Control",0,-0.531416538546689,0.0637253652064222,"manual_conversion"
+"70",71,"MacKinnon_2022","MacKinnon_2022_3",2022,"Canada","North America","RCT","Trial report",NA,"co-develop",1,0,0,0,0,0,0,NA,10,1,0,0,1,1,0,0,0,0,0,2,1,"2 advisor",0,0,1,0,0,0,0,0,0,1,1,"N","Building Emotional Awareness & Mental Health (BEAM)","mobile app, telehealth, phone & email communication","Digital",10,"CBT","Multicomponent/Integrated care","Therapist and self-guided","Self-guided +","Mixed",1,0,65,"33.84 (5.34)","N","100",100,"European Canadian 70.8%","European Canadian 70.8% x Canada","Predominantly White","T1 = pre-intervention assessment; T2 = post-intervention assessment","0.19230769230769232","Anger","PROMIS Anger 5a subscale","PROMIS","Emotional dysregulation","dysreg","Participant","TAU","Control","No",64.9,6.02,33,NA,NA,33,65.01,6.88,32,NA,NA,32,"Unstandardized beta",NA,-0.2174693,100,100,"Low","Some concerns","Some concerns","Some concerns","Low","Some concerns","dysreg x mobile app, telehealth, phone & email communication x Control",0,-0.214868333278804,0.0619081718464612,"manual_conversion"
+"71",72,"MacKinnon_2022","MacKinnon_2022_4",2022,"Canada","North America","RCT","Trial report",NA,"co-develop",1,0,0,0,0,0,0,NA,10,1,0,0,1,1,0,0,0,0,0,2,1,"2 advisor",0,0,1,0,0,0,0,0,0,1,1,"N","Building Emotional Awareness & Mental Health (BEAM)","mobile app, telehealth, phone & email communication","Digital",10,"CBT","Multicomponent/Integrated care","Therapist and self-guided","Self-guided +","Mixed",1,0,65,"33.84 (5.34)","N","100",100,"European Canadian 70.8%","European Canadian 70.8% x Canada","Predominantly White","T1 = pre-intervention assessment; T2 = post-intervention assessment","0.19230769230769232","Sleep disturbances","PROMIS Sleep Disturbance 8a subscale","PROMIS","Sleep problems","sleep","Participant","TAU","Control","No",58.71,5.67,33,NA,NA,33,58.18,6.17,32,NA,NA,32,"Unstandardized beta",NA,-0.6912439,100,100,"Low","Some concerns","Some concerns","Some concerns","Low","Some concerns","sleep x mobile app, telehealth, phone & email communication x Control",0,-0.682976515223713,0.0651411604595467,"manual_conversion"
+"72",73,"MacKinnon_2022","MacKinnon_2022_5",2022,"Canada","North America","RCT","Trial report",NA,"co-develop",1,0,0,0,0,0,0,NA,10,1,0,0,1,1,0,0,0,0,0,2,1,"2 advisor",0,0,1,0,0,0,0,0,0,1,1,"N","Building Emotional Awareness & Mental Health (BEAM)","mobile app, telehealth, phone & email communication","Digital",10,"CBT","Multicomponent/Integrated care","Therapist and self-guided","Self-guided +","Mixed",1,0,65,"33.84 (5.34)","N","100",100,"European Canadian 70.8%","European Canadian 70.8% x Canada","Predominantly White","T1 = pre-intervention assessment; T2 = post-intervention assessment","0.19230769230769232","Alcohol use disorder risk","AUDIT","AUDIT","Substance use","subuse","Participant","TAU","Control","No",3.38,4.03,33,NA,NA,33,4.82,4.65,32,NA,NA,32,"Unstandardized beta",NA,-0.3391731,100,100,"Low","Some concerns","Some concerns","Some concerns","Low","Some concerns","subuse x mobile app, telehealth, phone & email communication x Control",0,-0.335116536862928,0.0624169002513303,"manual_conversion"
+"73",74,"MacKinnon_2022","MacKinnon_2022_6",2022,"Canada","North America","RCT","Trial report",NA,"co-develop",1,0,0,0,0,0,0,NA,10,1,0,0,1,1,0,0,0,0,0,2,1,"2 advisor",0,0,1,0,0,0,0,0,0,1,1,"N","Building Emotional Awareness & Mental Health (BEAM)","mobile app, telehealth, phone & email communication","Digital",10,"CBT","Multicomponent/Integrated care","Therapist and self-guided","Self-guided +","Mixed",1,0,65,"33.84 (5.34)","N","100",100,"European Canadian 70.8%","European Canadian 70.8% x Canada","Predominantly White","T1 = pre-intervention assessment; T2 = post-intervention assessment","0.19230769230769232","Child psychological distress","Child Behaviour Checklist (CBCL)","Child Behaviour Checklist (CBCL)","General mental illness and psychological distress","distress","Participant","TAU","Control","No",38.81,23.13,33,NA,NA,33,40.41,25.15,32,NA,NA,32,"SMD",0.41,-0.41,100,100,"Low","Some concerns","Some concerns","Some concerns","Low","Some concerns","distress x mobile app, telehealth, phone & email communication x Control",0,-0.405096336100358,0.0628153613916606,"manual_conversion"
+"74",75,"Molton_2025","Molton_2025_1",2025,"USA","North America","RCT","Linked report","Molton, I., Rivera, M., Singsank, K., Flaster, A., Munroe, L., & Humbert, A. (2023). RCT of a behavioral, telehealth wellness promotion program for middle-aged adults with disabilities. Innovation in Aging, 7(Supplement_1), 1187. https://doi.org/10.1093/geroni/igad104.3802  --> This is an abstract from a conference, information pulled from RCT paper.","partnership",1,0,1,0,0,0,0,NA,NA,1,0,0,0,0,0,0,1,0,1,2,0,"1 co-thinker",0,1,1,0,0,0,0,0,0,4,1,"N","EnhanceWellness","telehealth","Digital",26,"Motivational interviewing","Lifestyle/behaviour change","Coach","Coach / personal trainer","Individual",1,0,505,"55.8 (5.6)","N","78.8",78.8,"White 89.3%","White 89.3% x USA","Predominantly White","baseline
+
+
+3 months
+
+
+6 months
+
+
+12 months","1","Depression","PROMIS Depression subscale","PROMIS","Depression","dep","Participant","Active control (e.g., education)","Active control","No",53.3,NA,183,NA,NA,183,52.3,NA,159,NA,NA,159,"Unstandardized beta",NA,-0.05571321,95.08196721,96.9325153374233,"Low","Low","Low","Low","Low","Low","dep x telehealth x Active control",0,-0.0555902076875301,0.0117583069907549,"manual_conversion"
+"75",76,"Molton_2025","Molton_2025_2",2025,"USA","North America","RCT","Linked report","Molton, I., Rivera, M., Singsank, K., Flaster, A., Munroe, L., & Humbert, A. (2023). RCT of a behavioral, telehealth wellness promotion program for middle-aged adults with disabilities. Innovation in Aging, 7(Supplement_1), 1187. https://doi.org/10.1093/geroni/igad104.3802  --> This is an abstract from a conference, information pulled from RCT paper.","partnership",1,0,1,0,0,0,0,NA,NA,1,0,0,0,0,0,0,1,0,1,2,0,"1 co-thinker",0,1,1,0,0,0,0,0,0,4,1,"N","EnhanceWellness","telehealth","Digital",26,"Motivational interviewing","Lifestyle/behaviour change","Coach","Coach / personal trainer","Individual",1,0,505,"55.8 (5.6)","N","78.8",78.8,"White 89.3%","White 89.3% x USA","Predominantly White","baseline
+
+
+3 months
+
+
+6 months
+
+
+12 months","1","Depression","PROMIS Depression subscale","PROMIS","Depression","dep","Participant","TAU","Control","No",53.3,NA,183,NA,NA,183,52.7,NA,163,NA,NA,163,"Unstandardized beta",NA,-0.28326771,95.59748428,96.9325153374233,"Low","Low","Low","Low","Low","Low","dep x telehealth x Control",0,-0.282649596392753,0.0117148993242405,"manual_conversion"
+"76",36,"Nguyen_2024","Nguyen_2024_1",2024,"Vietnam","Asia","RCT","Trial report",NA,"Developed through the combined input of …",1,0,1,0,0,0,0,NA,NA,NA,0,0,0,1,0,0,0,0,0,1,1,NA,0,0,0,0,0,0,0,0,0,0,0,NA,"Multi-intervention approach","Motivational interviewing, home-based rehabilitation program, periodic health check program","Non-digital",21,"Home-based rehabilitation program: principles of motor learning, the mirror neuron concept, and exercise physiology","Multicomponent/Integrated care","Nurse, social worker, physical therapist, doctor","Health workers / Facility","Individual",1,1,92,"72.2 (11.4)
+
+
+","N","47.8",47.8,"NR, presumed Vietnamese","NR, presumed Vietnamese x Vietnam",NA,"Baseline, after 1, 3, and 6 months","0.5","Depressive symptoms","Patient Health Questionnaire–9 (PHQ–9)","PHQ-9","Depression","dep","Participant","TAU","Control","No",10.9,6.5,46,1.8,1.9,37,10.3,5.9,46,25.6,2.9,46,"None",NA,NA,80.43478261,100,"Low","Some concerns","High","Some concerns","Low","High","dep x Motivational interviewing, home-based rehabilitation program, periodic health check program x Control",0,-9.41147674666447,0.582355883684738,"computed_from_means"
+"77",39,"Pedramrazi_2024","Pedramrazi_2024_3",2024,"Iran","Asia","RCT","Trial report",NA,"Collaboration",1,0,1,0,0,0,0,NA,2,NA,0,0,0,1,0,0,0,0,0,1,1,"1 co-thinker",0,0,0,0,0,0,0,1,1,1,0,NA,"Peer-based video education","Education","Digital",1,NA,"Multicomponent/Integrated care","Hospital","Health workers / Facility","Individual",1,1,114,"Peer-based = 55.58 (6.60)
+
+
+Conventional = 53.70 (7.39)","N","Peer-based = 55.9
+
+
+conventional = 50",52.95,"NR, presumed Iranian","NR, presumed Iranian x Iran",NA,"1 day before surgery, 1 hour before surgery, and 4 weeks after surgery","7.6899999999999996E-2","State anxiety","Spielberger State-Trait Anxiety Inventory (STAI)","Spielberger State-Trait Anxiety Inventory (STAI)","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",49.73,8.86,34,40.85,6.98,34,49.17,7.78,35,41.42,8.16,35,"None",NA,NA,100,100,"Some concerns","Some concerns","Some concerns","Some concerns","Some concerns","Some concerns","anx x Education x Control x Peer-based video education",0,-0.0741398839806444,0.0580230245990259,"computed_from_means"
+"78",40,"Pedramrazi_2024","Pedramrazi_2024_4",2024,"Iran","Asia","RCT","Trial report",NA,"Collaboration",1,0,1,0,0,0,0,NA,2,NA,0,0,0,1,0,0,0,0,0,1,1,"1 co-thinker",0,0,0,0,0,0,0,1,1,1,0,NA,"Peer-based video education","Education","Digital",1,NA,"Multicomponent/Integrated care","Hospital","Health workers / Facility","Individual",1,1,114,"Peer-based = 55.58 (6.60)
+
+
+Conventional = 53.70 (7.39)","N","Peer-based = 55.9
+
+
+conventional = 50",52.95,"NR, presumed Iranian","NR, presumed Iranian x Iran",NA,"1 day before surgery, 1 hour before surgery, and 4 weeks after surgery","7.6899999999999996E-2","Depression","Beck Depression Inventory-Short Form","BDI","Depression","dep","Participant","TAU","Control","No",8,3.79,34,6.05,3.32,34,8.97,4.94,35,6.48,3.77,35,"None",NA,NA,100,100,"Some concerns","Some concerns","Some concerns","Some concerns","Some concerns","Some concerns","dep x Education x Control x Peer-based video education",0,-0.119580239192802,0.0580868123614081,"computed_from_means"
+"79",41,"Pedramrazi_2024","Pedramrazi_2024_5",2024,"Iran","Asia","RCT","Trial report",NA,"Collaboration",0,0,1,0,0,0,0,NA,1,NA,0,0,0,1,0,0,0,0,0,1,1,"1 co-thinker",0,0,0,0,0,0,0,1,1,1,0,NA,"Conventional video education","Education","Digital",1,NA,"Psychoeducation","Hospital","Health workers / Facility","Individual",1,1,114,"Conventional = 53.70 (7.39)
+
+
+Control = 54.45 (8.30)","N","Conventional = 50
+
+
+Control = 48.6",49.3,"NR, presumed Iranian","NR, presumed Iranian x Iran",NA,"1 day before surgery, 1 hour before surgery, and 4 weeks after surgery","7.6899999999999996E-2","State anxiety","Spielberger State-Trait Anxiety Inventory (STAI)","Spielberger State-Trait Anxiety Inventory (STAI)","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",49.88,10.02,34,41.41,9.14,34,49.17,7.78,35,41.42,8.16,35,"None",NA,NA,100,100,"Some concerns","Some concerns","Some concerns","Some concerns","Some concerns","Some concerns","anx x Education x Control x Conventional video education",0,-0.00114220510262709,0.0579832027311696,"computed_from_means"
+"80",42,"Pedramrazi_2024","Pedramrazi_2024_6",2024,"Iran","Asia","RCT","Trial report",NA,"Collaboration",0,0,1,0,0,0,0,NA,1,NA,0,0,0,1,0,0,0,0,0,1,1,"1 co-thinker",0,0,0,0,0,0,0,1,1,1,0,NA,"Conventional video education","Education","Digital",1,NA,"Psychoeducation","Hospital","Health workers / Facility","Individual",1,1,114,"Conventional = 53.70 (7.39)
+
+
+Control = 54.45 (8.30)","N","Conventional = 50
+
+
+Control = 48.6",49.3,"NR, presumed Iranian","NR, presumed Iranian x Iran",NA,"1 day before surgery, 1 hour before surgery, and 4 weeks after surgery","7.6899999999999996E-2","Depression","Beck Depression Inventory-Short Form","BDI","Depression","dep","Participant","TAU","Control","No",7.47,4.03,34,5.79,3.61,34,8.97,4.94,35,6.48,3.77,35,"None",NA,NA,100,100,"Some concerns","Some concerns","Some concerns","Some concerns","Some concerns","Some concerns","dep x Education x Control x Conventional video education",0,-0.184786328692774,0.058230627967686,"computed_from_means"
+"81",43,"Pile_2021","Pile_2021_1",2021,"UK","Europe","RCT","Trial report",NA,"Co-design, consultation, involvement",1,1,0,0,1,0,0,NA,30,1,1,1,1,1,1,1,0,0,0,6,1,"1 co-thinker",0,1,0,0,0,0,0,1,1,4,1,NA,"My Memory Forest","Parent-led storybook intervention","Non-digital",3,"Affect-regulation hypothesis, whereby a function of overgeneral memory is to minimise negative affect associated with negative memories","Other","Parents","Parents","Family",1,0,56,"Intervention: 
+
+
+7.73 (1.22) 
+
+
+Control:
+
+
+7.79 (1.21)","Y","Intervention 59%; Control  67%",63,"Of those who reported ethnicity-- 13 of 18 in intervention were White/Caucasian; 12 of 21 in control were White/Caucasian","Of those who reported ethnicity-- 13 of 18 in intervention were White/Caucasian; 12 of 21 in control were White/Caucasian x UK","Predominantly White","Baseline, week 3 (post-intervention)","5.769230769E-2","Anxiety","Spence Children’s Anxiety Scale (SCAS)","Spence Children’s Anxiety Scale (SCAS)","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","Active control (e.g., education)","Active control","No",16.9,9.23,29,15.2,9.1,29,21.07,10.13,27,18.36,9.93,27,"Cohen's d",0.05,NA,100,100,"Some concerns","Low","High","Low","Some concerns","High","anx x Parent-led storybook intervention x Active control",1,-0.327687271669808,0.0724785362649981,"computed_from_means"
+"82",44,"Pile_2021","Pile_2021_2",2021,"UK","Europe","RCT","Trial report",NA,"Co-design, consultation, involvement",1,1,0,0,1,0,0,NA,30,1,1,1,1,1,1,1,0,0,0,6,1,"1 co-thinker",0,1,0,0,0,0,0,1,1,4,1,NA,"My Memory Forest","Parent-led storybook intervention","Non-digital",3,"Affect-regulation hypothesis, whereby a function of overgeneral memory is to minimise negative affect associated with negative memories","Other","Parents","Parents","Family",1,0,56,"Intervention: 
+
+
+7.73 (1.22) 
+
+
+Control:
+
+
+7.79 (1.21)","Y","Intervention 59%; Control  67%",63,"Of those who reported ethnicity-- 13 of 18 in intervention were White/Caucasian; 12 of 21 in control were White/Caucasian","Of those who reported ethnicity-- 13 of 18 in intervention were White/Caucasian; 12 of 21 in control were White/Caucasian x UK","Predominantly White","Baseline, week 3 (post-intervention)","5.769230769E-2","Depression","Center for Epidemiological Studies Depression Scale for Children (CES-DC)","Center for Epidemiologic Studies Depression Scale for Children (CES-DC)","Depression","dep","Participant","Active control (e.g., education)","Active control","No",22.84,7.75,29,20.17,9.27,29,24.56,9.29,27,22.09,9.34,27,"Cohen's d",-0.07,NA,100,100,"Some concerns","Low","High","Low","Some concerns","High","dep x Parent-led storybook intervention x Active control",1,-0.203486174133321,0.0718894976493643,"computed_from_means"
+"83",77,"Possemato_2023","Possemato_2023_1",2023,"USA","North America","RCT","Linked report","Possemato K, Kuhn E, Johnson EM, Hoffman JE, Brooks E. Development and refinement of a clinician intervention to facilitate primary care patient use of the PTSD Coach app. Transl Behav Med. 2017;7(1):116–126. doi: 10.1007/s13142-016-0393-9.","CFIR",1,0,1,0,0,0,0,NA,21,1,0,0,0,1,1,0,0,0,0,2,1,"1 co-thinker",1,1,0,0,0,0,0,0,0,4,1,"N","Clinician-Supported PTSD Coach (COACH)","mobile app","Digital",8,"CBT","Cognitive-behavioural therapy","Self-guided with clinician support","Self-guided +","Individual",1,1,234,"50.92 (15.43)","N","9.7999999999999972",9.8,"Caucasian 75.6%","Caucasian 75.6% x USA","Predominantly White","0 weeks
+
+
+8weeks 
+
+
+16 weeks
+
+
+24 weeks","0.15384615384615385","PTSD","Clinician Administered PTSD Scale-5 (CAPS-5)","Clinician Administered PTSD Scale-5 (CAPS-5)","PTSD","ptsd","Participant","TAU","Control","No",28.52,1.04020911359207,115,24.69,9.16515138991168,84,30.01,10.3632765089039,119,26.19,9.6,100,"SMD",0.01,NA,73.04347826,84.0336134453782,"Some concerns","Some concerns","High","Some concerns","Low","High","ptsd x mobile app x Control",0,-0.158845118188555,0.0219733265014259,"computed_from_means"
+"84",78,"Possemato_2023","Possemato_2023_2",2023,"USA","North America","RCT","Linked report","Possemato K, Kuhn E, Johnson EM, Hoffman JE, Brooks E. Development and refinement of a clinician intervention to facilitate primary care patient use of the PTSD Coach app. Transl Behav Med. 2017;7(1):116–126. doi: 10.1007/s13142-016-0393-9.","CFIR",1,0,1,0,0,0,0,NA,21,1,0,0,0,1,1,0,0,0,0,2,1,"1 co-thinker",1,1,0,0,0,0,0,0,0,4,1,"N","Clinician-Supported PTSD Coach (COACH)","mobile app","Digital",8,"CBT","Cognitive-behavioural therapy","Self-guided with clinician support","Self-guided +","Individual",1,1,234,"50.92 (15.43)","N","9.7999999999999972",9.8,"Caucasian 75.6%","Caucasian 75.6% x USA","Predominantly White","0 weeks
+
+
+8weeks 
+
+
+16 weeks
+
+
+24 weeks","0.46153846153846156","PTSD","PTSD Checklist-5 (PCL-5)","PTSD Checklist (PCL-5)","PTSD","ptsd","Participant","TAU","Control","No",46.3,11.2599955595018,115,34.61,15.4891058489507,84,47.18,11.2359734780748,119,38.05,15.8,100,"None",NA,NA,73.04347826,84.0336134453782,"Some concerns","Some concerns","High","Some concerns","Low","High","ptsd x mobile app x Control",0,-0.218775456308015,0.0220348235903129,"computed_from_means"
+"85",79,"Possemato_2023","Possemato_2023_3",2023,"USA","North America","RCT","Linked report","Possemato K, Kuhn E, Johnson EM, Hoffman JE, Brooks E. Development and refinement of a clinician intervention to facilitate primary care patient use of the PTSD Coach app. Transl Behav Med. 2017;7(1):116–126. doi: 10.1007/s13142-016-0393-9.","CFIR",1,0,1,0,0,0,0,NA,21,1,0,0,0,1,1,0,0,0,0,2,1,"1 co-thinker",1,1,0,0,0,0,0,0,0,4,1,"N","Clinician-Supported PTSD Coach (COACH)","mobile app","Digital",8,"CBT","Cognitive-behavioural therapy","Self-guided with clinician support","Self-guided +","Individual",1,1,234,"50.92 (15.43)","N","9.7999999999999972",9.8,"Caucasian 75.6%","Caucasian 75.6% x USA","Predominantly White","0 weeks
+
+
+8weeks 
+
+
+16 weeks
+
+
+24 weeks","0.15384615384615385","Depression","PHQ-9","PHQ-9","Depression","dep","Participant","TAU","Control","No",12.51,5.14742654148653,115,10.22,5.59074234784612,84,13.63,5.12709469387879,119,11.39,5.7,100,"SMD",0.01,NA,73.04347826,84.0336134453782,"Some concerns","Some concerns","High","Some concerns","Low","High","dep x mobile app x Control",0,-0.206209022191894,0.0220203112548525,"computed_from_means"
+"86",80,"Prakash_2025","Prakash_2025_1",2025,"India","Asia","Quasi-experimental","Trial report",NA,"user-centred design",1,0,1,0,0,0,0,NA,NA,1,0,0,0,0,1,1,0,0,0,2,0,"1 co-thinker",0,0,0,0,0,0,0,0,0,0,0,"N","AikyaMind mobile app","mobile app","Digital",1,"Psychoeducation, mindfulness, telehealth with counsellors","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,0,60,"13-17 years","Y","48.33",48.33,NA,"NR x India",NA,"baseline 
+
+
+1 month","8.3333333333333329E-2","Depression","Youth Depression Scale, an Anxiety Scale, and a Stress Scale, all embedded within the app.","Youth Depression, Anxiety and Stress Scale","Depression","dep","Participant","True control","Control","No",3.83,3.24,30,5.2,4.58,30,4.87,4.54,30,6.07,5.61,30,"Chi-square",1.039,NA,100,100,"Some concerns","Some concerns","Low","Some concerns","Some concerns","Some concerns","dep x mobile app x Control",1,-0.167681999017628,0.0669009771066212,"computed_from_means"
+"87",81,"Prakash_2025","Prakash_2025_2",2025,"India","Asia","Quasi-experimental","Trial report",NA,"user-centred design",1,0,1,0,0,0,0,NA,NA,1,0,0,0,0,1,1,0,0,0,2,0,"1 co-thinker",0,0,0,0,0,0,0,0,0,0,0,"N","AikyaMind mobile app","mobile app","Digital",1,"Psychoeducation, mindfulness, telehealth with counsellors","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,0,60,"13-17 years","Y","intervention - M17 F13
+
+
+control - M14 F16",NA,NA,"NR x India",NA,"baseline 
+
+
+1 month","8.3333333333333329E-2","Anxiety","Youth Depression Scale, an Anxiety Scale, and a Stress Scale, all embedded within the app.","Youth Depression, Anxiety and Stress Scale","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","True control","Control","No",5.5,4.88,30,5.3,4.75,30,6.17,5.38,30,5.57,5.46,30,"Chi-square",3.7,NA,100,100,"Some concerns","Some concerns","Low","Some concerns","Some concerns","Some concerns","anx x mobile app x Control",1,-0.0520761901152733,0.0666892660798077,"computed_from_means"
+"88",82,"Prakash_2025","Prakash_2025_3",2025,"India","Asia","Quasi-experimental","Trial report",NA,"user-centred design",1,0,1,0,0,0,0,NA,NA,1,0,0,0,0,1,1,0,0,0,2,0,"1 co-thinker",0,0,0,0,0,0,0,0,0,0,0,"N","AikyaMind mobile app","mobile app","Digital",1,"Psychoeducation, mindfulness, telehealth with counsellors","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,0,60,"13-17 years","Y","intervention - M17 F13
+
+
+control - M14 F16",NA,NA,"NR x India",NA,"baseline 
+
+
+1 month","8.3333333333333329E-2","Stress","Youth Depression Scale, an Anxiety Scale, and a Stress Scale, all embedded within the app.","Youth Depression, Anxiety and Stress Scale","General mental illness and psychological distress","distress","Participant","True control","Control","No",8.2,6.32,30,7.75,5.93,30,8.65,6.67,30,9.1,6.96,30,"Chi-square",7.89,NA,100,100,"Some concerns","Some concerns","Low","Some concerns","Some concerns","Some concerns","distress x mobile app x Control",1,-0.206085517516261,0.0670205936710829,"computed_from_means"
+"89",83,"Romano_2024","Romano_2024_1",2024,"Australia & New Zealand","Australia & New Zealand","RCT","Linked report","Dober, M., Mikocka-Walus, A., Evans, S., Beswick, L., Emerson, C., & Olive, L. (2020). Perspective on an Acceptance and Commitment Therapy (ACT) based program for patients with inflammatory bowel disease and comorbid anxiety and/or depressive symptoms. Psychotherapy Research, 31(5), https://doi.org/10.1080/10503307.2020.1813915","co-design",1,0,1,0,0,0,0,NA,19,1,0,0,0,0,1,1,0,0,0,2,0,"1 co-thinker",0,1,0,0,0,0,0,0,0,3,1,"N","ACTforIBD","website","Digital",8,"ACT","Third-wave psychotherapies","Therapist and self-guided","Self-guided +","Individual",1,1,62,"Int: 34 (10.2); Ctrl: 32 (8.5)","N","89",89,NA,"NR x Australia & New Zealand",NA,"allocation 
+
+
+
+
+
+post-intervention (8 weeks)","0.15384615384615385","Depression","DASS-21","DASS-21","Depression","dep","Participant","Active control (e.g., education)","Active control","No",3.85,3.06,31,3.74,4.3,26,5.55,3.11,31,4.81,3.66,29,"SMD",0.13,NA,83.87096774,93.5483870967742,"Some concerns","Some concerns","Low","Some concerns","Low","Some concerns","dep x website x Active control",0,-0.265368963436366,0.0735844851436399,"computed_from_means"
+"90",84,"Romano_2024","Romano_2024_2",2024,"Australia & New Zealand","Australia & New Zealand","RCT","Linked report","Dober, M., Mikocka-Walus, A., Evans, S., Beswick, L., Emerson, C., & Olive, L. (2020). Perspective on an Acceptance and Commitment Therapy (ACT) based program for patients with inflammatory bowel disease and comorbid anxiety and/or depressive symptoms. Psychotherapy Research, 31(5), https://doi.org/10.1080/10503307.2020.1813915","co-design",1,0,1,0,0,0,0,NA,19,1,0,0,0,0,1,1,0,0,0,2,0,"1 co-thinker",0,1,0,0,0,0,0,0,0,3,1,"N","ACTforIBD","website","Digital",8,"ACT","Third-wave psychotherapies","Therapist and self-guided","Self-guided +","Individual",1,1,62,"control - 34
+
+
+intervention - 32","N","89",89,NA,"NR x Australia & New Zealand",NA,"allocation 
+
+
+
+
+
+post-intervention (8 weeks)","0.15384615384615385","Anxiety","DASS-21","DASS-21","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","Active control (e.g., education)","Active control","No",3.92,2.73,31,2.48,2.21,26,2.83,2.27,31,3.26,2.86,29,"SMD",-0.76,NA,83.87096774,93.5483870967742,"Some concerns","Some concerns","Low","Some concerns","Low","Some concerns","anx x website x Active control",0,-0.298726449218793,0.0737555470046178,"computed_from_means"
+"91",85,"Romano_2024","Romano_2024_3",2024,"Australia & New Zealand","Australia & New Zealand","RCT","Linked report","Dober, M., Mikocka-Walus, A., Evans, S., Beswick, L., Emerson, C., & Olive, L. (2020). Perspective on an Acceptance and Commitment Therapy (ACT) based program for patients with inflammatory bowel disease and comorbid anxiety and/or depressive symptoms. Psychotherapy Research, 31(5), https://doi.org/10.1080/10503307.2020.1813915","co-design",1,0,1,0,0,0,0,NA,19,1,0,0,0,0,1,1,0,0,0,2,0,"1 co-thinker",0,1,0,0,0,0,0,0,0,3,1,"N","ACTforIBD","website","Digital",8,"ACT","Third-wave psychotherapies","Therapist and self-guided","Self-guided +","Individual",1,1,62,"control - 34
+
+
+intervention - 32","N","89",89,NA,"NR x Australia & New Zealand",NA,"allocation 
+
+
+
+
+
+post-intervention (8 weeks)","0.15384615384615385","Stress","DASS-21","DASS-21","Stress","stress","Participant","Active control (e.g., education)","Active control","No",8,3.34,31,7.13,4.22,26,7.1,3.51,31,6.59,3.41,29,"SMD",-0.15,NA,83.87096774,93.5483870967742,"Some concerns","Some concerns","Low","Some concerns","Low","Some concerns","stress x website x Active control",0,0.139584647624165,0.0731214232081587,"computed_from_means"
+"92",45,"Sanfilippo_2020","Sanfilippo_2020_1",2020,"Gambia","Africa","Cluster RCT","Trial report",NA,"collaboration, engagement",1,0,0,0,1,1,0,NA,NA,1,0,0,0,1,1,0,1,0,0,3,1,"2 advisor",0,1,0,0,0,0,0,0,0,2,1,"Dissemination of findings in the community","Community Health Intervention through Musical Engagement (CHIME)","Music-based psychosocial support sessions","Non-digital",6,"Cognitive behavioural therapy principles from the Towards Parenthood and ACORN interventions","Other","Local group leaders (Kanyeleng)","Community leader","Group",1,1,124,"26.95 (5.72)","N","100",100,"Madinka (78%); Wolof (22%)","Madinka (78%); Wolof (22%) x Gambia","Gambians","Baseline, post-intervention, week 4
+
+
+follow-up","0.192307692","Psychiatric disturbance","Self-Reporting Questionnaire (SRQ-20)","Self-Reporting Questionnaire (SRQ-20)","General mental illness and psychological distress","distress","Participant","TAU","Control","No",6.22,3.83,50,2.7,3.03,33,7.97,3.99,74,5.28,3.12,50,"SMD",2.13,NA,66,67.5675675675676,"Low","Some concerns","High","Some concerns","Some concerns","High","distress x Music-based psychosocial support sessions x Control",0,-0.828598081878942,0.0544390229614247,"computed_from_means"
+"93",46,"Sanfilippo_2020","Sanfilippo_2020_2",2020,"Gambia","Africa","Cluster RCT","Trial report",NA,"collaboration, engagement",1,0,0,0,1,1,0,NA,NA,1,0,0,0,1,1,0,1,0,0,3,1,"2 advisor",0,1,0,0,0,0,0,0,0,2,1,"Dissemination of findings in the community","Community Health Intervention through Musical Engagement (CHIME)","Music-based psychosocial support sessions","Non-digital",6,"Cognitive behavioural therapy principles from the Towards Parenthood and ACORN interventions","Other","Local group leaders (Kanyeleng)","Community leader","Group",1,1,124,"26.95 (5.72)","N","100",100,"Madinka (78%); Wolof (22%)","Madinka (78%); Wolof (22%) x Gambia","Gambians","Baseline, post-intervention, week 4
+
+
+follow-up","0.192307692","Postnatal Depression","Edinburgh Postnatal Depression Scale (EPDS)","EPDS","Perinatal mental illness","peri","Participant","TAU","Control","No",2.9,3.07,50,0.94,1.73,33,5.16,4.46,74,2.36,2.36,50,"SMD",1.98,NA,66,67.5675675675676,"Low","Some concerns","High","Some concerns","Some concerns","High","peri x Music-based psychosocial support sessions x Control",0,-0.659400889734835,0.0529223648414827,"computed_from_means"
+"94",86,"Sheriff_2023","Sheriff_2023_1",2023,"UK","Europe","RCT","Linked report","Sheriff, R. J. S., Sinclair, E., Young, J., Bhamra, S., Chandler, L., Arachchige, T., ... & Geddes, J. (2025). Co-design of ‘Ways of Being’, a web-based experience to optimise online arts and culture for mental health in young people. BJPsych Bulletin, 49(1), 41-48.","co-produce",1,0,0,1,1,0,1,"1 - Industry partners; digital technologists",1087,1,1,1,1,1,1,1,1,0,0,7,1,"3 partner",1,1,0,0,0,0,0,0,0,3,1,"N","Ways of Being (WoB)","website","Digital",1,"Study derived","Other","Self-guided","Self-guided","Individual",1,0,463,"NR as mean and SD; 91% were aged 18-24","N","60",60,"British white ethnicity (78%)","British white ethnicity (78%) x UK","Predominantly White","baseline
+
+
+day 5
+
+
+6 weeks","0.11538461538461539","Psychological distress","K10","K10","General mental illness and psychological distress","distress","Participant","Active control (e.g., education)","Active control","No",NA,NA,231,NA,NA,191,NA,NA,232,NA,NA,206,"None",NA,-0.401,82.68398268,88.7931034482759,"Some concerns","Low","Some concerns","Some concerns","Low","Some concerns","distress x website x Active control",0,-0.400238044928288,0.0102917222764157,"manual_conversion"
+"95",118,"Spanhel_2022","Spanhel_2022_1",2022,"Germany","Europe","RCT","Linked report","Spanhel K, Schweizer JS, Wirsching D, Lehr D, Baumeister H, Bengel J et al. Cultural adaptation of internet interventions for refugees: results from a user experience study in Germany. Internet Interv. (2019) 18:100252. doi: 10.1016/j.invent.2019.100252","User experience study; cultural adaptation",1,0,1,0,0,0,0,"Co-design checklist Barrera & Castro, 2006",12,1,0,0,0,0,0,0,0,0,1,1,0,"2 advisor",0,0,0,0,0,0,1,1,1,3,0,"N","eSano Sleep-e","Online program","Digital",4,"CBT","Cognitive-behavioural therapy","Website","Self-guided","Individual",1,0,66,"28.5 (6.8)","N","27.3",27.3,"Participants were from 14 nationalities, with the majority coming from Syria (n = 39, 59.1%). In total, 58 (87.9%) of the participants were from countries in the orient, the remaining 8 (12.1%) from sub-Saharan African countries. Participants spoke 15 different native languages, with 43 (65.2%) having Arabic as (one of) their native language.","Participants were from 14 nationalities, with the majority coming from Syria (n = 39, 59.1%). In total, 58 (87.9%) of the participants were from countries in the orient, the remaining 8 (12.1%) from sub-Saharan African countries. Participants spoke 15 different native languages, with 43 (65.2%) having Arabic as (one of) their native language. x Germany","Predominantly Syrian","baseline; 1 month; 3 months","0.25","Insomnia","Insomnia Severity Index (ISI)","Insomnia Severity Index","Sleep problems","sleep","Participant","Waitlist control","Control","No",14.7,5.2,33,11.5,5,28,15.2,5.2,33,12.9,5,29,NA,NA,NA,84.84848485,87.8787878787879,"Low","Some concerns","Some concerns","Some concerns","Some concerns","Some concerns","sleep x Online program x Control",0,-0.276161452829783,0.070866036861546,"computed_from_means"
+"96",119,"Spanhel_2022","Spanhel_2022_2",2022,"Germany","Europe","RCT","Linked report","Spanhel K, Schweizer JS, Wirsching D, Lehr D, Baumeister H, Bengel J et al. Cultural adaptation of internet interventions for refugees: results from a user experience study in Germany. Internet Interv. (2019) 18:100252. doi: 10.1016/j.invent.2019.100252","User experience study; cultural adaptation",1,0,1,0,0,0,0,"Co-design checklist Barrera & Castro, 2006",12,1,0,0,0,0,0,0,0,0,1,1,0,"2 advisor",0,0,0,0,0,0,1,1,1,3,0,"N","eSano Sleep-e","Online program","Digital",4,"CBT","Cognitive-behavioural therapy","Website","Self-guided","Individual",1,0,66,"28.5 (6.8)","N","27.3",27.3,"Participants were from 14 nationalities, with the majority coming from Syria (n = 39, 59.1%). In total, 58 (87.9%) of the participants were from countries in the orient, the remaining 8 (12.1%) from sub-Saharan African countries. Participants spoke 15 different native languages, with 43 (65.2%) having Arabic as (one of) their native language.","Participants were from 14 nationalities, with the majority coming from Syria (n = 39, 59.1%). In total, 58 (87.9%) of the participants were from countries in the orient, the remaining 8 (12.1%) from sub-Saharan African countries. Participants spoke 15 different native languages, with 43 (65.2%) having Arabic as (one of) their native language. x Germany","Predominantly Syrian","baseline; 1 month; 3 months","0.25","Depression","PHQ-9","PHQ-9","Depression","dep","Participant","Waitlist control","Control","No",12.3,6.2,33,8.6,6.4,28,11.8,6.4,33,10.9,5.9,28,NA,NA,NA,84.84848485,84.8484848484848,"Low","Some concerns","Some concerns","Some concerns","Some concerns","Some concerns","dep x Online program x Control",0,-0.368456996610666,0.0726407192709942,"computed_from_means"
+"97",87,"Stallard_2024","Stallard_2024_1",2024,"UK","Europe","RCT","Linked report","Stallard, P., Porter, J., & Grist, R. (2016). Safety, acceptability, and use of a smartphone app, BlueIce, for young people who self-harm: protocol for an open phase I trial. JMIR research protocols, 5(4), e6525.
+
+
+Grist, R., Porter, J., & Stallard, P. (2018). Acceptability, use, and safety of a mobile phone app (BlueIce) for young people who self-harm: qualitative study of service users’ experience. JMIR mental health, 5(1), e8779.","co-design",1,0,1,0,0,0,0,NA,NA,1,1,1,1,1,0,1,0,0,0,5,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","BlueIce","mobile app","Digital",12,"CBT; DBT","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,1,170,"15.6 (1.4)","Y","91",91,"British white ethnicity (89%)","British white ethnicity (89%) x UK","Predominantly White","baseline; 12 week post-intervention; 6-month followup","0.5","Self-harm","Risk Taking and Self Harm Inventory (RTSHIA)","Risk Taking and Self Harm Inventory (RTSHIA)","Self-harm","selfharm","Participant","TAU","Control","No",20.65,8.86,85,15.27,10.34,61,23.18,8.95,85,18.7,10.95,68,"None",NA,NA,71.76470588,80,"Low","Some concerns","Low","Some concerns","Low","Some concerns","selfharm x mobile app x Control",1,-0.31967433868211,0.0314954167697364,"computed_from_means"
+"98",96,"Stallard_2024","Stallard_2024_10",2024,"UK","Europe","RCT","Linked report","Stallard, P., Porter, J., & Grist, R. (2016). Safety, acceptability, and use of a smartphone app, BlueIce, for young people who self-harm: protocol for an open phase I trial. JMIR research protocols, 5(4), e6525.
+
+
+Grist, R., Porter, J., & Stallard, P. (2018). Acceptability, use, and safety of a mobile phone app (BlueIce) for young people who self-harm: qualitative study of service users’ experience. JMIR mental health, 5(1), e8779.","co-design",1,0,1,0,0,0,0,NA,NA,1,1,1,1,1,0,1,0,0,0,5,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","BlueIce","mobile app","Digital",12,"CBT; DBT","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,1,170,"15.6 (1.4)","Y","91",91,"British white ethnicity (89%)","British white ethnicity (89%) x UK","Predominantly White","baseline; 12 week post-intervention; 6-month followup","0.5","Psychological distress","Revised Child Anxiety and Depression Scale (RCADS)","Revised Child Anxiety and Depression Scale (RCADS)","General mental illness and psychological distress","distress","Participant","TAU","Control","No",81.69,18.93,85,68.53,21.21,61,80.41,23.9,85,73.99,25.2,68,"None",NA,NA,71.76470588,80,"Low","Some concerns","Low","Some concerns","Low","Some concerns","distress x mobile app x Control",1,-0.231953198659365,0.0313078609695676,"computed_from_means"
+"99",97,"Stallard_2024","Stallard_2024_11",2024,"UK","Europe","RCT","Linked report","Stallard, P., Porter, J., & Grist, R. (2016). Safety, acceptability, and use of a smartphone app, BlueIce, for young people who self-harm: protocol for an open phase I trial. JMIR research protocols, 5(4), e6525.
+
+
+Grist, R., Porter, J., & Stallard, P. (2018). Acceptability, use, and safety of a mobile phone app (BlueIce) for young people who self-harm: qualitative study of service users’ experience. JMIR mental health, 5(1), e8779.","co-design",1,0,1,0,0,0,0,NA,NA,1,1,1,1,1,0,1,0,0,0,5,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","BlueIce","mobile app","Digital",12,"CBT; DBT","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,1,170,"15.6 (1.4)","Y","91",91,"British white ethnicity (89%)","British white ethnicity (89%) x UK","Predominantly White","baseline; 12 week post-intervention; 6-month followup","0.5","Sleep disturbances","Sleep Condition Indicator (SCI)","Sleep Condition Indicator (SCI)","Sleep problems","sleep","Participant","TAU","Control","No",11.8,7.55,85,13.22,8.6,61,10.24,7.38,85,11.76,7.02,68,"None",NA,NA,71.76470588,80,"Low","Some concerns","Low","Some concerns","Low","Some concerns","sleep x mobile app x Control",1,0.185918739287961,0.031233300858134,"computed_from_means"
+"100",98,"Stallard_2024","Stallard_2024_12",2024,"UK","Europe","RCT","Linked report","Stallard, P., Porter, J., & Grist, R. (2016). Safety, acceptability, and use of a smartphone app, BlueIce, for young people who self-harm: protocol for an open phase I trial. JMIR research protocols, 5(4), e6525.
+
+
+Grist, R., Porter, J., & Stallard, P. (2018). Acceptability, use, and safety of a mobile phone app (BlueIce) for young people who self-harm: qualitative study of service users’ experience. JMIR mental health, 5(1), e8779.","co-design",1,0,1,0,0,0,0,NA,NA,1,1,1,1,1,0,1,0,0,0,5,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","BlueIce","mobile app","Digital",12,"CBT; DBT","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,1,170,"15.6 (1.4)","Y","91",91,"British white ethnicity (89%)","British white ethnicity (89%) x UK","Predominantly White","baseline; 12 week post-intervention; 6-month followup","0.5","Child psychological distress","Strengths and Difficulties Questionnaire  (SDQ)","SDQ","General mental illness and psychological distress","distress","Participant","TAU","Control","No",21.33,4.8,85,20.05,5.81,61,22.7,5.42,85,21.17,6.49,68,"None",NA,NA,71.76470588,80,"Low","Some concerns","Low","Some concerns","Low","Some concerns","distress x mobile app x Control",1,-0.180213205107088,0.0312252040429268,"computed_from_means"
+"101",99,"Stallard_2024","Stallard_2024_13",2024,"UK","Europe","RCT","Linked report","Stallard, P., Porter, J., & Grist, R. (2016). Safety, acceptability, and use of a smartphone app, BlueIce, for young people who self-harm: protocol for an open phase I trial. JMIR research protocols, 5(4), e6525.
+
+
+Grist, R., Porter, J., & Stallard, P. (2018). Acceptability, use, and safety of a mobile phone app (BlueIce) for young people who self-harm: qualitative study of service users’ experience. JMIR mental health, 5(1), e8779.","co-design",1,0,1,0,0,0,0,NA,NA,1,1,1,1,1,0,1,0,0,0,5,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","BlueIce","mobile app","Digital",12,"CBT; DBT","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,1,170,"15.6 (1.4)","Y","91",91,"British white ethnicity (89%)","British white ethnicity (89%) x UK","Predominantly White","baseline; 12 week post-intervention; 6-month followup","0.5","Hopelessness","Beck Hopelessness Scale (BHS)","Beck Hopelessness Scale (BHS)","Emotional dysregulation","dysreg","Participant","TAU","Control","No",9.47,4.62,85,7.88,5.08,61,10.02,4.65,85,8.41,5.01,68,"None",NA,NA,71.76470588,80,"Low","Some concerns","Low","Some concerns","Low","Some concerns","dysreg x mobile app x Control",1,-0.104470120856955,0.0311416273253178,"computed_from_means"
+"102",88,"Stallard_2024","Stallard_2024_2",2024,"UK","Europe","RCT","Linked report","Stallard, P., Porter, J., & Grist, R. (2016). Safety, acceptability, and use of a smartphone app, BlueIce, for young people who self-harm: protocol for an open phase I trial. JMIR research protocols, 5(4), e6525.
+
+
+Grist, R., Porter, J., & Stallard, P. (2018). Acceptability, use, and safety of a mobile phone app (BlueIce) for young people who self-harm: qualitative study of service users’ experience. JMIR mental health, 5(1), e8779.","co-design",1,0,1,0,0,0,0,NA,NA,1,1,1,1,1,0,1,0,0,0,5,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","BlueIce","mobile app","Digital",12,"CBT; DBT","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,1,170,"15.6 (1.4)","Y","91",91,"British white ethnicity (89%)","British white ethnicity (89%) x UK","Predominantly White","baseline; 12 week post-intervention; 6-month followup","0.5","Depression","Mood and Feelings Questionnaire (MFQ)","Mood and Feelings Questionnaire","Depression","dep","Participant","TAU","Control","No",45.99,10.52,85,37.05,14.5,61,45.12,12.2,85,40.49,14.1,68,"None",NA,NA,71.76470588,80,"Low","Some concerns","Low","Some concerns","Low","Some concerns","dep x mobile app x Control",1,-0.239296662766039,0.0313212741728337,"computed_from_means"
+"103",89,"Stallard_2024","Stallard_2024_3",2024,"UK","Europe","RCT","Linked report","Stallard, P., Porter, J., & Grist, R. (2016). Safety, acceptability, and use of a smartphone app, BlueIce, for young people who self-harm: protocol for an open phase I trial. JMIR research protocols, 5(4), e6525.
+
+
+Grist, R., Porter, J., & Stallard, P. (2018). Acceptability, use, and safety of a mobile phone app (BlueIce) for young people who self-harm: qualitative study of service users’ experience. JMIR mental health, 5(1), e8779.","co-design",1,0,1,0,0,0,0,NA,NA,1,1,1,1,1,0,1,0,0,0,5,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","BlueIce","mobile app","Digital",12,"CBT; DBT","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,1,170,"15.6 (1.4)","Y","91",91,"British white ethnicity (89%)","British white ethnicity (89%) x UK","Predominantly White","baseline; 12 week post-intervention; 6-month followup","0.5","Social anxiety","Revised Child Anxiety and Depression Scale (RCADS)","Revised Child Anxiety and Depression Scale (RCADS)","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",19.89,5.33,85,17.58,6.09,61,19.39,6.34,85,18.27,6.35,68,"None",NA,NA,71.76470588,80,"Low","Some concerns","Low","Some concerns","Low","Some concerns","anx x mobile app x Control",1,-0.110125042650657,0.0311463308868176,"computed_from_means"
+"104",90,"Stallard_2024","Stallard_2024_4",2024,"UK","Europe","RCT","Linked report","Stallard, P., Porter, J., & Grist, R. (2016). Safety, acceptability, and use of a smartphone app, BlueIce, for young people who self-harm: protocol for an open phase I trial. JMIR research protocols, 5(4), e6525.
+
+
+Grist, R., Porter, J., & Stallard, P. (2018). Acceptability, use, and safety of a mobile phone app (BlueIce) for young people who self-harm: qualitative study of service users’ experience. JMIR mental health, 5(1), e8779.","co-design",1,0,1,0,0,0,0,NA,NA,1,1,1,1,1,0,1,0,0,0,5,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","BlueIce","mobile app","Digital",12,"CBT; DBT","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,1,170,"15.6 (1.4)","Y","91",91,"British white ethnicity (89%)","British white ethnicity (89%) x UK","Predominantly White","baseline; 12 week post-intervention; 6-month followup","0.5","Panic","Revised Child Anxiety and Depression Scale (RCADS)","Revised Child Anxiety and Depression Scale (RCADS)","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",13.64,5.68,85,11.55,5.43,61,13.87,5.89,85,12.84,6.12,68,"None",NA,NA,71.76470588,80,"Low","Some concerns","Low","Some concerns","Low","Some concerns","anx x mobile app x Control",1,-0.220935528003839,0.031288520741529,"computed_from_means"
+"105",91,"Stallard_2024","Stallard_2024_5",2024,"UK","Europe","RCT","Linked report","Stallard, P., Porter, J., & Grist, R. (2016). Safety, acceptability, and use of a smartphone app, BlueIce, for young people who self-harm: protocol for an open phase I trial. JMIR research protocols, 5(4), e6525.
+
+
+Grist, R., Porter, J., & Stallard, P. (2018). Acceptability, use, and safety of a mobile phone app (BlueIce) for young people who self-harm: qualitative study of service users’ experience. JMIR mental health, 5(1), e8779.","co-design",1,0,1,0,0,0,0,NA,NA,1,1,1,1,1,0,1,0,0,0,5,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","BlueIce","mobile app","Digital",12,"CBT; DBT","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,1,170,"15.6 (1.4)","Y","91",91,"British white ethnicity (89%)","British white ethnicity (89%) x UK","Predominantly White","baseline; 12 week post-intervention; 6-month followup","0.5","Depression","Revised Child Anxiety and Depression Scale (RCADS)","Revised Child Anxiety and Depression Scale (RCADS)","Depression","dep","Participant","TAU","Control","No",19.89,5.44,85,16.31,5.91,61,19.52,5.39,85,17.88,6.3,68,"None",NA,NA,71.76470588,80,"Low","Some concerns","Low","Some concerns","Low","Some concerns","dep x mobile app x Control",1,-0.255065555129289,0.0313514894619905,"computed_from_means"
+"106",92,"Stallard_2024","Stallard_2024_6",2024,"UK","Europe","RCT","Linked report","Stallard, P., Porter, J., & Grist, R. (2016). Safety, acceptability, and use of a smartphone app, BlueIce, for young people who self-harm: protocol for an open phase I trial. JMIR research protocols, 5(4), e6525.
+
+
+Grist, R., Porter, J., & Stallard, P. (2018). Acceptability, use, and safety of a mobile phone app (BlueIce) for young people who self-harm: qualitative study of service users’ experience. JMIR mental health, 5(1), e8779.","co-design",1,0,1,0,0,0,0,NA,NA,1,1,1,1,1,0,1,0,0,0,5,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","BlueIce","mobile app","Digital",12,"CBT; DBT","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,1,170,"15.6 (1.4)","Y","91",91,"British white ethnicity (89%)","British white ethnicity (89%) x UK","Predominantly White","baseline; 12 week post-intervention; 6-month followup","0.5","Separation anxiety","Revised Child Anxiety and Depression Scale (RCADS)","Revised Child Anxiety and Depression Scale (RCADS)","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",8.56,3.33,85,7.11,3.71,61,8.54,4.21,85,7.25,3.59,68,"None",NA,NA,71.76470588,80,"Low","Some concerns","Low","Some concerns","Low","Some concerns","anx x mobile app x Control",1,-0.0381585594428383,0.0311049686799957,"computed_from_means"
+"107",93,"Stallard_2024","Stallard_2024_7",2024,"UK","Europe","RCT","Linked report","Stallard, P., Porter, J., & Grist, R. (2016). Safety, acceptability, and use of a smartphone app, BlueIce, for young people who self-harm: protocol for an open phase I trial. JMIR research protocols, 5(4), e6525.
+
+
+Grist, R., Porter, J., & Stallard, P. (2018). Acceptability, use, and safety of a mobile phone app (BlueIce) for young people who self-harm: qualitative study of service users’ experience. JMIR mental health, 5(1), e8779.","co-design",1,0,1,0,0,0,0,NA,NA,1,1,1,1,1,0,1,0,0,0,5,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","BlueIce","mobile app","Digital",12,"CBT; DBT","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,1,170,"15.6 (1.4)","Y","91",91,"British white ethnicity (89%)","British white ethnicity (89%) x UK","Predominantly White","baseline; 12 week post-intervention; 6-month followup","0.5","Generalised anxiety","Revised Child Anxiety and Depression Scale (RCADS)","Revised Child Anxiety and Depression Scale (RCADS)","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",10.85,3.18,85,8.92,3.45,61,10.89,4.03,85,10.06,3.78,68,"None",NA,NA,71.76470588,80,"Low","Some concerns","Low","Some concerns","Low","Some concerns","anx x mobile app x Control",1,-0.312376806499044,0.0314775391977468,"computed_from_means"
+"108",94,"Stallard_2024","Stallard_2024_8",2024,"UK","Europe","RCT","Linked report","Stallard, P., Porter, J., & Grist, R. (2016). Safety, acceptability, and use of a smartphone app, BlueIce, for young people who self-harm: protocol for an open phase I trial. JMIR research protocols, 5(4), e6525.
+
+
+Grist, R., Porter, J., & Stallard, P. (2018). Acceptability, use, and safety of a mobile phone app (BlueIce) for young people who self-harm: qualitative study of service users’ experience. JMIR mental health, 5(1), e8779.","co-design",1,0,1,0,0,0,0,NA,NA,1,1,1,1,1,0,1,0,0,0,5,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","BlueIce","mobile app","Digital",12,"CBT; DBT","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,1,170,"15.6 (1.4)","Y","91",91,"British white ethnicity (89%)","British white ethnicity (89%) x UK","Predominantly White","baseline; 12 week post-intervention; 6-month followup","0.5","OCD","Revised Child Anxiety and Depression Scale (RCADS)","Revised Child Anxiety and Depression Scale (RCADS)","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",8.86,4.37,85,7.06,4.27,61,8.2,4.45,85,7.69,4.65,68,"None",NA,NA,71.76470588,80,"Low","Some concerns","Low","Some concerns","Low","Some concerns","anx x mobile app x Control",1,-0.139964582827692,0.0311752555357607,"computed_from_means"
+"109",95,"Stallard_2024","Stallard_2024_9",2024,"UK","Europe","RCT","Linked report","Stallard, P., Porter, J., & Grist, R. (2016). Safety, acceptability, and use of a smartphone app, BlueIce, for young people who self-harm: protocol for an open phase I trial. JMIR research protocols, 5(4), e6525.
+
+
+Grist, R., Porter, J., & Stallard, P. (2018). Acceptability, use, and safety of a mobile phone app (BlueIce) for young people who self-harm: qualitative study of service users’ experience. JMIR mental health, 5(1), e8779.","co-design",1,0,1,0,0,0,0,NA,NA,1,1,1,1,1,0,1,0,0,0,5,1,"1 co-thinker",0,1,0,0,0,0,0,0,0,2,1,"N","BlueIce","mobile app","Digital",12,"CBT; DBT","Multicomponent/Integrated care","Self-guided","Self-guided","Individual",1,1,170,"15.6 (1.4)","Y","91",91,"British white ethnicity (89%)","British white ethnicity (89%) x UK","Predominantly White","baseline; 12 week post-intervention; 6-month followup","0.5","Anxiety","Revised Child Anxiety and Depression Scale (RCADS)","Revised Child Anxiety and Depression Scale (RCADS)","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",61.8,16.2,85,52.22,17.54,61,60.89,20.32,85,56.1,20.46,68,"None",NA,NA,71.76470588,80,"Low","Some concerns","Low","Some concerns","Low","Some concerns","anx x mobile app x Control",1,-0.201558202369965,0.0312567889640417,"computed_from_means"
+"110",103,"Vereschagin_2024","Vereschagin_2024_1",2024,"Canada","North America","RCT","Linked report","Vereschagin M, Wang AY, Leung C, Richardson CG, Hudec KL, Doan Q et al. Co-developing tools to support student
+
+
+mental health and substance use: minder app development from conceptualization to realization. J Behav Cogn Ther. Mar 2023;33(1):35-49. [doi: 10.1016/j.jbct.2023.02.002]","co-develop",1,0,1,0,0,0,0,NA,269,1,0,0,1,1,0,1,1,0,0,4,1,"3 partner",1,1,1,0,0,0,0,0,0,4,1,"N","Minder","mobile app","Digital",4,"CBT","Cognitive-behavioural therapy","Self-guided with peer facilitation","Self-guided +","Individual",1,0,1489,"20 (NR)","N","70.3",70.3,"overall - 18 black, 479 east or southeast asian, 46 hispanic or latino, 28 indigenous or first nations, 198 south asian, 58 west or central asian, 436 white, 187 multiracial, 4 other
+
+
+
+
+
+intervention - 7 black, 240 east or southeast asian, 24 hispanic or latino, 14 indigenous or first nations, 102 south asian, 30 west or central asian, 210 white, 95 multiracial, 4 other
+
+
+
+
+
+control - 11 black, 239 east or southeast asian, 22 hispanic or latino, 14 indigenous or first nations, 96 south asian, 28 west or central asian, 226 white, 92 multiracial, 0 other","overall - 18 black, 479 east or southeast asian, 46 hispanic or latino, 28 indigenous or first nations, 198 south asian, 58 west or central asian, 436 white, 187 multiracial, 4 other
+
+
+
+
+
+intervention - 7 black, 240 east or southeast asian, 24 hispanic or latino, 14 indigenous or first nations, 102 south asian, 30 west or central asian, 210 white, 95 multiracial, 4 other
+
+
+
+
+
+control - 11 black, 239 east or southeast asian, 22 hispanic or latino, 14 indigenous or first nations, 96 south asian, 28 west or central asian, 226 white, 92 multiracial, 0 other x Canada","Predominantly Asians","baseline; 30 days","8.2191780821917804E-2","Anxiety","GAD-7","GAD-7","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","Waitlist control","Control","No",9,5,741,7.7,5.1,575,8.4,5,740,8.2,5.1,589,"None",NA,NA,77.59784076,79.5945945945946,"Some concerns","Some concerns","Low","Some concerns","Low","Some concerns","anx x mobile app x Control",0,-0.0979759214753246,0.00344104670662513,"computed_from_means"
+"111",104,"Vereschagin_2024","Vereschagin_2024_2",2024,"Canada","North America","RCT","Linked report","Vereschagin M, Wang AY, Leung C, Richardson CG, Hudec KL, Doan Q et al. Co-developing tools to support student
+
+
+mental health and substance use: minder app development from conceptualization to realization. J Behav Cogn Ther. Mar 2023;33(1):35-49. [doi: 10.1016/j.jbct.2023.02.002]","co-develop",1,0,1,0,0,0,0,NA,269,1,0,0,1,1,0,1,1,0,0,4,1,"3 partner",1,1,1,0,0,0,0,0,0,4,1,"N","Minder","mobile app","Digital",4,"CBT","Cognitive-behavioural therapy","Self-guided with peer facilitation","Self-guided +","Individual",1,0,1489,"20 (NR)","N","70.3",70.3,"overall - 18 black, 479 east or southeast asian, 46 hispanic or latino, 28 indigenous or first nations, 198 south asian, 58 west or central asian, 436 white, 187 multiracial, 4 other
+
+
+
+
+
+intervention - 7 black, 240 east or southeast asian, 24 hispanic or latino, 14 indigenous or first nations, 102 south asian, 30 west or central asian, 210 white, 95 multiracial, 4 other
+
+
+
+
+
+control - 11 black, 239 east or southeast asian, 22 hispanic or latino, 14 indigenous or first nations, 96 south asian, 28 west or central asian, 226 white, 92 multiracial, 0 other","overall - 18 black, 479 east or southeast asian, 46 hispanic or latino, 28 indigenous or first nations, 198 south asian, 58 west or central asian, 436 white, 187 multiracial, 4 other
+
+
+
+
+
+intervention - 7 black, 240 east or southeast asian, 24 hispanic or latino, 14 indigenous or first nations, 102 south asian, 30 west or central asian, 210 white, 95 multiracial, 4 other
+
+
+
+
+
+control - 11 black, 239 east or southeast asian, 22 hispanic or latino, 14 indigenous or first nations, 96 south asian, 28 west or central asian, 226 white, 92 multiracial, 0 other x Canada","Predominantly Asians","baseline; 30 days","8.2191780821917804E-2","Depression","PHQ-9","PHQ-9","Depression","dep","Participant","Waitlist control","Control","No",9.6,5.9,732,8.6,6.2,563,8.9,5.6,742,8.8,5.8,587,"None",NA,NA,76.91256831,79.1105121293801,"Some concerns","Some concerns","Low","Some concerns","Low","Some concerns","dep x mobile app x Control",0,-0.0333162590006588,0.00348025904406347,"computed_from_means"
+"112",105,"Vereschagin_2024","Vereschagin_2024_3",2024,"Canada","North America","RCT","Linked report","Vereschagin M, Wang AY, Leung C, Richardson CG, Hudec KL, Doan Q et al. Co-developing tools to support student
+
+
+mental health and substance use: minder app development from conceptualization to realization. J Behav Cogn Ther. Mar 2023;33(1):35-49. [doi: 10.1016/j.jbct.2023.02.002]","co-develop",1,0,1,0,0,0,0,NA,269,1,0,0,1,1,0,1,1,0,0,4,1,"3 partner",1,1,1,0,0,0,0,0,0,4,1,"N","Minder","mobile app","Digital",4,"CBT","Cognitive-behavioural therapy","Self-guided with peer facilitation","Self-guided +","Individual",1,0,1489,"20 (NR)","N","70.3",70.3,"overall - 18 black, 479 east or southeast asian, 46 hispanic or latino, 28 indigenous or first nations, 198 south asian, 58 west or central asian, 436 white, 187 multiracial, 4 other
+
+
+
+
+
+intervention - 7 black, 240 east or southeast asian, 24 hispanic or latino, 14 indigenous or first nations, 102 south asian, 30 west or central asian, 210 white, 95 multiracial, 4 other
+
+
+
+
+
+control - 11 black, 239 east or southeast asian, 22 hispanic or latino, 14 indigenous or first nations, 96 south asian, 28 west or central asian, 226 white, 92 multiracial, 0 other","overall - 18 black, 479 east or southeast asian, 46 hispanic or latino, 28 indigenous or first nations, 198 south asian, 58 west or central asian, 436 white, 187 multiracial, 4 other
+
+
+
+
+
+intervention - 7 black, 240 east or southeast asian, 24 hispanic or latino, 14 indigenous or first nations, 102 south asian, 30 west or central asian, 210 white, 95 multiracial, 4 other
+
+
+
+
+
+control - 11 black, 239 east or southeast asian, 22 hispanic or latino, 14 indigenous or first nations, 96 south asian, 28 west or central asian, 226 white, 92 multiracial, 0 other x Canada","Predominantly Asians","baseline; 30 days","8.2191780821917804E-2","Alcohol consumption risk","USAUDIT-C","AUDIT","Substance use","subuse","Participant","Waitlist control","Control","No",3.6,3.2,740,3.1,3,559,3.4,3.3,743,3.1,3.1,590,"None",NA,NA,75.54054054,79.4078061911171,"Some concerns","Some concerns","Low","Some concerns","Low","Some concerns","subuse x mobile app x Control",0,0,0.00348382401989024,"computed_from_means"
+"113",106,"Williamson_2020","Williamson_2020_1",2020,"UK","Europe","RCT","Linked report","Williamson H, Griffiths C, Harcourt D. Developing young person's Face IT: Online psychosocial support for adolescents struggling with conditions or injuries affecting their appearance. Health Psychol Open. 2015 Jul;2(2):2055102915619092. doi: 10.1177/2055102915619092. http://europepmc.org/abstract/MED/28070380","partnership; participatory",1,1,1,0,1,0,0,NA,117,1,0,1,0,1,1,1,1,0,0,5,1,"2 advisor",0,1,0,0,0,0,1,0,1,4,1,"N","YP Face IT (YPF)","website","Digital",7,"CBT","Psychoeducation","Self-guided","Self-guided","Individual",1,0,47,"14 (1.95)","Y","74.459999999999994",74.46,"91.5% White","91.5% White x UK","Predominantly White","baseline; 13 weeks; 26 weeks; 52 weeks","1","Social anxiety","Social Anxiety Scale (SAS)","Social Anxiety Scale (SAS)","Anxiety (inc GA, OCD, panic, separation anxiety)","anx","Participant","TAU","Control","No",45.71,13.03,23,37.94,11.74,16,42.47,14.01,24,38.7,14.61,20,"None",NA,NA,69.56521739,83.3333333333333,"Some concerns","Some concerns","High","Some concerns","Low","High","anx x website x Control",1,-0.055373080847875,0.112542585806703,"computed_from_means"
